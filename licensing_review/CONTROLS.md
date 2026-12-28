@@ -1,6 +1,6 @@
 # Human review and delivery evidence
 
-The [current command map](../README.md) and these controls supersede the historical [operator demonstration](../evidence_lab/OPERATOR.md). Keep public research, simulated outcomes and test receipts outside operator feedback. A saved lead represents a research hypothesis. Only a human can confirm the buyer, authority, permission to approach, terms, signature, technical quality and final disposition.
+The [current command map](../acquisition_flow/README.md#command-map) and these controls supersede the historical [operator demonstration](../evidence_lab/OPERATOR.md). Keep public research, simulated outcomes and test receipts outside operator feedback. A saved lead represents a research hypothesis. Only a human can confirm the buyer, authority, permission to approach, terms, signature, technical quality and final disposition.
 
 ## One opportunity, three decisions
 
