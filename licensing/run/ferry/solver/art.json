@@ -1,0 +1,24 @@
+{
+  "original": {
+    "left": 0,
+    "rows": [
+      "....CCCC...........................................",
+      "....CCCC...........................................",
+      "..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC....",
+      "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH",
+      ".HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH.",
+      "..HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH.."
+    ]
+  },
+  "reported": {
+    "left": 0,
+    "rows": [
+      "....CCCC...............................................",
+      "....CCCC...............................................",
+      "..CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC........",
+      "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH....",
+      ".HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH.....",
+      "..HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH......"
+    ]
+  }
+}

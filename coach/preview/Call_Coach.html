@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Call coach · Studio Scout</title>
+<style>
+:root{--ink:#133c35;--muted:#526962;--paper:#f6f7ef;--line:#d4ded2;--leaf:#c3f790;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main,footer{width:min(93%,1120px);margin:auto}
+header,.row,footer,.heading,.summary,.tags,.seg,.brand{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:20px 0;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:700;letter-spacing:-.7px;gap:10px}
+.logo{display:flex;align-items:center;gap:3px;background:var(--ink);border-radius:9px;padding:0 9px;height:36px}
+.logo b{width:3px;height:8px;background:var(--leaf)}
+.logo b:nth-child(2){height:15px}.logo b:nth-child(3){height:21px}.logo b:nth-child(4){height:12px}
+.tag,.kicker,.num,th,footer{font:600 11px/1.5 var(--mono);letter-spacing:1px;text-transform:uppercase}
+.tag{color:#22523f;padding:6px 10px;background:#e2f2d5;border-radius:6px}
+.tag:first-child{background:#ffe8c7;color:#7c450e}
+.heading{margin:30px 0 23px;gap:18px}
+h1,h2,h3,p,blockquote{margin:0}
+h1{font-size:clamp(38px,5vw,54px);line-height:1.06;letter-spacing:-2px}
+.heading p{margin-top:8px;color:var(--muted);font-size:16px}
+h2{font-size:21px;letter-spacing:-.6px;line-height:1.25}
+button,summary{font:inherit;cursor:pointer;color:inherit}
+button{border:none;background:none;border-radius:8px;padding:9px 14px;font-size:14px;font-weight:600}
+button:focus-visible,summary:focus-visible{outline:3px solid #db7912;outline-offset:3px}
+button:hover{background:#e6eee1}
+button[aria-pressed=true]{color:white;background:var(--ink)}
+.seg{flex-wrap:nowrap;gap:3px;background:#fffef9;padding:4px;border:1px solid var(--line);border-radius:12px}
+.seg button{white-space:nowrap}
+.layout{display:grid;grid-template-columns:minmax(290px, .8fr) minmax(0,1.4fr);gap:18px}
+.panel,.card,details,dialog{background:#fffefa;border:1px solid var(--line);border-radius:17px;padding:24px}
+.panel{display:flex;flex-direction:column}
+.kicker,.num,.note,th,footer{color:var(--muted)}
+.note{font-size:13px;line-height:1.48}
+.ranklist{display:grid;gap:6px;margin:17px -9px 15px}
+.rank{padding:14px 12px;text-align:left;width:100%;border:1px solid transparent;display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px}
+.rank span:first-child{line-height:1.3;font-size:15px;letter-spacing:-.22px}
+.rank[aria-pressed=true]{background:#e6f4dc;border-color:#c0dfb5;color:var(--ink)}
+.rank[aria-pressed=true] .num{color:var(--ink)}
+.track{grid-column:1/-1;display:block;height:6px;border-radius:5px;background:#dfe7dc;overflow:hidden}
+.track b{display:block;height:100%;background:#72a18a;border-radius:5px}
+.rank[aria-pressed=true] .track b{background:#17745a}
+.caption{border-top:1px solid var(--line);padding-top:14px;margin-top:auto}
+.card{color:#fffef9;background:#103b35;border-color:#103b35;padding:24px 28px}
+.card .kicker{color:var(--leaf)}
+.card h2{font-size:clamp(25px,3vw,32px);letter-spacing:-.9px;margin:17px 0 15px;line-height:1.13}
+.card .note{color:#c4d9d0}
+.card button,.practice{padding:7px 12px;color:#f5f9f3;border:1px solid #54786e;font-size:13px}
+.card button:hover{background:#28574e}
+.card button[aria-pressed=true]{background:var(--leaf);color:#103b35;border-color:var(--leaf)}
+.options{display:flex;flex-wrap:wrap;gap:8px}
+blockquote{font-size:20px;line-height:1.42;letter-spacing:-.25px;padding:14px 0 18px}
+.coach{border-top:1px solid #38605a;padding-top:14px;display:grid;gap:7px}
+.coach b{color:var(--leaf);font-size:13px;margin-right:6px}
+.coach p:last-child b{color:#ffcd9e}
+.results{margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.results>div+div{padding-left:28px;border-left:1px solid var(--line)}
+.results .kicker{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:9px 6px 9px 0;border-bottom:1px solid var(--line)}
+th{letter-spacing:.6px;font-size:10px}
+th:first-child,td:first-child{text-align:left}
+td:first-child{font-weight:600}
+td{font-size:14px}
+.results .note{margin-top:10px}
+.pulse{display:flex;gap:8px;align-items:baseline;margin:9px 0}
+.pulse strong{font-size:31px;font-weight:650;letter-spacing:-1.5px;white-space:nowrap}
+.pulse span{font-weight:500}
+.resultline{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.resultline span{background:#edf3e6;font-size:13px;border-radius:6px;padding:6px 8px;font-weight:600}
+details{margin-top:18px;padding:18px 24px}
+summary{font-weight:600}
+.details{overflow:auto}
+details p{margin:10px 0}
+footer{margin:22px auto 38px;letter-spacing:.35px}
+[hidden]{display:none!important}
+dialog{color:var(--ink);max-width:min(500px,94%);max-height:88vh}
+dialog::backdrop{background:#0f332eca}
+dialog h2{font-size:28px;line-height:1.18;margin:10px 0}
+dialog #reveal{color:var(--ink);background:var(--leaf);margin-top:16px}
+dialog #solution{background:#edf4e4;padding:16px;border-radius:12px;margin-top:18px}
+dialog #solution p{margin-top:10px}
+@media(max-width:800px){
+.layout,.results{grid-template-columns:1fr;gap:14px}
+.results>div+div{padding:15px 0 0;border:0;border-top:1px solid var(--line)}
+.heading{margin:21px 0 15px}
+.panel,.card,details{padding:18px}
+.rank{padding:9px 10px;gap:6px}.ranklist{margin:10px -6px}
+.seg{width:100%}.seg button{flex:1}
+header{padding:12px 0}.tag{font-size:10px}.tags{gap:5px}
+th{font-size:9px}td{font-size:13px}blockquote{font-size:18px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><span class="logo" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span>Studio Scout</div>
+<div class="tags"><span id="namespace" class="tag"></span><span class="tag" id="engine"></span></div>
+</header>
+<main>
+<div class="heading">
+<div><h1>Call coach</h1><p>Find the recurring objection. Rehearse a better reply.</p></div>
+<div class="seg" role="group" aria-label="Call type"><button id="growth">Growth calls</button><button id="publisher">Publishers</button></div>
+</div>
+<div class="layout">
+<section class="panel">
+<h2>Top objections</h2>
+<p class="note" id="coverage"></p>
+<div id="ranks" class="ranklist" role="group" aria-label="Choose a battlecard"></div>
+<p class="caption note">Each company counts once per objection. One call can raise several concerns.</p>
+</section>
+<section class="card" aria-live="polite">
+<div class="row"><div class="kicker" id="number"></div><button id="practice">Rehearse ↗</button></div>
+<h2 id="title"></h2>
+<div class="options" id="options" role="group" aria-label="Responses"></div>
+<blockquote id="response"></blockquote>
+<div class="coach" id="coach"></div>
+</section>
+</div>
+<section class="panel results" id="results">
+<div>
+<div class="kicker">Reviewed outcomes</div>
+<h2 id="decision"></h2>
+<table aria-label="Objection outcomes by response strategy">
+<thead><tr><th>Approach</th><th>Cleared</th><th>Blocked</th><th>Pending</th></tr></thead>
+<tbody id="outcomes"></tbody></table>
+<p class="note" id="minimum"></p>
+</div>
+<div>
+<div class="kicker">Next rep response</div>
+<div class="pulse"><strong id="gaps"></strong><span>with no follow-up question recorded</span></div>
+<p class="note">This check looks for a question mark. A question alone cannot show that the concern was resolved.</p>
+<div id="stages" class="resultline"></div>
+<p class="note" id="boundary"></p>
+</div>
+</section>
+<details>
+<summary id="summary"></summary>
+<p class="note">Each reference points to a local call and statement. Corrections preserve the original prediction. This view omits transcript text and identities.</p>
+<div class="details"><table aria-label="Prospect statement audit">
+<thead><tr><th>Source</th><th>Call</th><th>Unit</th><th>Detected</th><th>Reviewed / used</th><th>Rep response</th></tr></thead>
+<tbody id="audit"></tbody></table></div>
+</details>
+</main>
+<footer><span id="footer"></span><span>Local preview · No messages sent</span></footer>
+<dialog id="dialog" aria-labelledby="challenge">
+<div class="row"><span class="kicker">Practice · Fictional prompt</span><button id="close">Close ×</button></div>
+<h2 id="challenge"></h2>
+<p>Answer aloud in 20 seconds. Ask one specific question and respect the stated limit.</p>
+<button id="reveal">Reveal the coaching notes</button>
+<div id="solution" hidden></div>
+</dialog>
+<script type="application/json" id="data">{"namespace": "simulation", "engine": "apple", "held": 1, "motions": {"growth": {"companies": 7, "calls": 7, "cards": [{"topic": "proof", "companies": 4, "calls": 4, "question_gaps": 2, "unreviewed": 0, "scores": {"ask": {"initial": {"cleared": 1, "blocked": 1, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 0}}, "show": {"initial": {"cleared": 1, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 1, "pending": 0}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 2, "blocked": 2, "pending": 0}, "stages": {"open": 2, "next_step": 2}, "draft": "What is the added value of the proposed solution?", "title": "What will this test catch?", "ask": "Which failure would your current benchmark miss? Let\u2019s make that the pass condition.", "show": "In the fictional ferry test, a one-line fix passes one of three checks. The corrected bow passes all three. Would that distinction change a decision?", "drill": "Ask for one failure mode, then run the docking test against it.", "avoid": "Never present the ferry result as model performance or customer evidence."}, {"topic": "budget", "companies": 2, "calls": 2, "question_gaps": 0, "unreviewed": 0, "scores": {"ask": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 1}}, "show": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 1, "pending": 0}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 0, "blocked": 1, "pending": 1}, "stages": {"open": 2}, "draft": "What is the most difficult part of pricing the files?", "title": "The cost is unclear", "ask": "Which part is hardest to price, the work to prepare the files or the right to use them?", "show": "We can sketch two separate lines for preparation and a limited license. Which one needs review first?", "drill": "Separate the two costs and identify who reviews the estimate.", "avoid": "Do not name a rate, promise payment or imply a purchase."}, {"topic": "adoption", "companies": 1, "calls": 1, "question_gaps": 1, "unreviewed": 1, "scores": {"ask": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 0}}, "show": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 0}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 0, "blocked": 0, "pending": 0}, "stages": {}, "draft": null, "title": "It won\u2019t fit our workflow", "ask": "What\u2019s the smallest input your existing evaluation harness can run?", "show": "The mock task pairs one input trace with one expected frame. Which field would your harness need next?", "drill": "Map one input and one expected output before discussing scale.", "avoid": "Avoid promising compatibility or access to any partner files."}]}, "publisher": {"companies": 8, "calls": 8, "cards": [{"topic": "isolation", "companies": 4, "calls": 4, "question_gaps": 1, "unreviewed": 0, "scores": {"ask": {"initial": {"cleared": 1, "blocked": 1, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 0}}, "show": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 1, "blocked": 0, "pending": 1}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 2, "blocked": 1, "pending": 1}, "stages": {"open": 2, "qualified_quote": 1, "accepted": 1}, "draft": null, "title": "Pulling one piece is too much work", "ask": "Could a closed bug ticket identify a replay, the matching sprite and one routine from the same build?", "show": "The ferry brief pairs one move with one visual check. Could we start with a list of what exists, without any files?", "drill": "Start with a resolved defect. Ask for an inventory and a separate effort estimate.", "avoid": "Do not request an entire repository or assume extraction is free."}, {"topic": "scope", "companies": 2, "calls": 2, "question_gaps": 1, "unreviewed": 0, "scores": {"ask": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 1, "blocked": 0, "pending": 0}}, "show": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 1, "blocked": 0, "pending": 0}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 2, "blocked": 0, "pending": 0}, "stages": {"signed": 1, "qualified_quote": 1}, "draft": null, "title": "Where will the data go?", "ask": "Which uses must be excluded before your team can consider an evaluation?", "show": "Our proposed scope is 90 days of internal evaluation only. Training and onward sharing are excluded. What else needs review?", "drill": "Restate the proposed purpose and ask what must be excluded.", "avoid": "Any expanded use needs separate review. Never imply a license exists."}, {"topic": "authority", "companies": 1, "calls": 1, "question_gaps": 0, "unreviewed": 0, "scores": {"ask": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 1, "pending": 0}}, "show": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 0}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 0, "blocked": 1, "pending": 0}, "stages": {"open": 1}, "draft": "What is the chain of title for the artwork, and who is the decision maker for approval of the matching routine?", "title": "Who can authorize this?", "ask": "Who controls the original art, and who can approve use of the matching routine?", "show": "We can mark code, art and third-party material separately on a blank checklist. Which line needs a different reviewer?", "drill": "Map the rights holder for each component before requesting files.", "avoid": "A publisher credit or a verbal yes cannot clear rights."}, {"topic": "security", "companies": 1, "calls": 1, "question_gaps": 0, "unreviewed": 0, "scores": {"ask": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 1}}, "show": {"initial": {"cleared": 0, "blocked": 0, "pending": 0}, "repeat": {"cleared": 0, "blocked": 0, "pending": 0}}}, "preferred": "ask", "decision": "Insufficient reviewed outcomes", "outcomes": {"cleared": 0, "blocked": 0, "pending": 1}, "stages": {"open": 1}, "draft": "What metadata, if any, could you discuss without exposing source code?", "title": "Source code cannot leave", "ask": "Which metadata, if any, could you discuss without exposing source code?", "show": "The fictional example uses a file inventory first. Would an empty checklist be appropriate for your security reviewer?", "drill": "Keep files in place and ask whether a metadata review is permissible.", "avoid": "Never request credentials, bypass controls or promise secure transfer."}]}}, "evidence": [{"call": 1, "motion": "growth", "source": "gong", "unit": 2, "detected": "proof", "topic": "proof", "reply": "question", "corrected": false}, {"call": 2, "motion": "growth", "source": "chorus", "unit": 2, "detected": "proof", "topic": "proof", "reply": "question", "corrected": false}, {"call": 3, "motion": "growth", "source": "gong", "unit": 2, "detected": "proof", "topic": "proof", "reply": "no_question", "corrected": false}, {"call": 3, "motion": "growth", "source": "gong", "unit": 4, "detected": "none", "topic": "none", "reply": "no_reply", "corrected": false}, {"call": 4, "motion": "growth", "source": "chorus", "unit": 2, "detected": "proof", "topic": "proof", "reply": "no_question", "corrected": false}, {"call": 5, "motion": "growth", "source": "gong", "unit": 2, "detected": "budget", "topic": "budget", "reply": "question", "corrected": false}, {"call": 6, "motion": "growth", "source": "chorus", "unit": 2, "detected": "authority", "topic": "adoption", "reply": "no_question", "corrected": true}, {"call": 7, "motion": "growth", "source": "gong", "unit": 2, "detected": "budget", "topic": "budget", "reply": "question", "corrected": false}, {"call": 8, "motion": "publisher", "source": "chorus", "unit": 2, "detected": "isolation", "topic": "isolation", "reply": "question", "corrected": false}, {"call": 9, "motion": "publisher", "source": "gong", "unit": 2, "detected": "isolation", "topic": "isolation", "reply": "question", "corrected": false}, {"call": 10, "motion": "publisher", "source": "chorus", "unit": 2, "detected": "isolation", "topic": "isolation", "reply": "no_question", "corrected": false}, {"call": 11, "motion": "publisher", "source": "gong", "unit": 2, "detected": "isolation", "topic": "isolation", "reply": "question", "corrected": false}, {"call": 12, "motion": "publisher", "source": "chorus", "unit": 2, "detected": "authority", "topic": "scope", "reply": "no_question", "corrected": true}, {"call": 13, "motion": "publisher", "source": "gong", "unit": 2, "detected": "scope", "topic": "scope", "reply": "question", "corrected": false}, {"call": 14, "motion": "publisher", "source": "chorus", "unit": 2, "detected": "authority", "topic": "authority", "reply": "question", "corrected": false}, {"call": 15, "motion": "publisher", "source": "gong", "unit": 2, "detected": "security", "topic": "security", "reply": "question", "corrected": false}]}</script>
+<script>
+const data=JSON.parse(document.getElementById('data').textContent);
+const $=id=>document.getElementById(id);
+const put=(id,text)=>$(id).textContent=text;
+function add(parent,type,text,cls){
+  const item=document.createElement(type);
+  item.textContent=text;
+  if(cls)item.className=cls;
+  parent.append(item);
+  return item
+}
+function tableRow(id,items){const r=add($(id),'tr','');items.forEach(t=>add(r,'td',t))}
+const names={ask:'Ask a question',show:'Show an example',draft:'AI practice question'};
+const prompts={proof:'We already run our own benchmarks. What does this add?',budget:'I can’t price this without knowing how much work is involved.',adoption:'Our harness expects a different input format.',timing:'We’re in the middle of a release. We have no time for this.',authority:'We published the game but the developer owns the code.',scope:'We cannot have our art used to train a model.',isolation:'It could take weeks to pull one move out of our game.',security:'Our source code cannot leave our studio.',other:'I still have a concern we haven’t covered.'};
+let motion='growth',card;
+const simulation=data.namespace==='simulation';
+put('namespace',simulation?'Synthetic rehearsal':'Operator snapshot');
+put('engine',data.engine==='apple'?'On-device LLM':'Offline rules');
+put('footer',(simulation?'All outcomes are fictional':'Human-reviewed outcomes only')+' · '+data.held+' held outside analysis');
+function chooseMotion(which){
+  motion=which;
+  const group=data.motions[motion];
+  ['growth','publisher'].forEach(m=>$(m).setAttribute('aria-pressed',m===motion));
+  put('coverage',group.calls+(group.calls===1?' call':' calls')+' across '+group.companies+(group.companies===1?' company':' companies'));
+  $('ranks').replaceChildren();
+  group.cards.forEach((c,i)=>{
+    const b=add($('ranks'),'button','','rank');
+    add(b,'span',c.title);add(b,'span',c.companies+' / '+group.companies,'num');
+    const fill=add(add(b,'span','','track'),'b','');fill.style.width=(100*c.companies/group.companies)+'%';
+    b.onclick=()=>select(i)
+  });
+  const traces=data.evidence.filter(e=>e.motion===motion);
+  const corrected=traces.filter(e=>e.corrected).length;
+  put('summary','Review '+traces.length+' prospect statement'+(traces.length===1?'':'s')+'  ·  '+corrected+' reviewed label'+(corrected===1?'':'s'));
+  $('audit').replaceChildren();
+  traces.forEach(e=>tableRow('audit',[e.source,e.call,e.unit,e.detected,e.topic+(e.corrected?' *':''),e.reply.replaceAll('_',' ')]));
+  select(0)
+}
+function respond(key){
+  for(const btn of $('options').children)btn.setAttribute('aria-pressed',btn.dataset.key===key);
+  put('response','“'+card[key]+'”')
+}
+function select(i){
+  card=data.motions[motion].cards[i];
+  [...$('ranks').children].forEach((el,idx)=>el.setAttribute('aria-pressed',idx===i));
+  $('results').hidden=!card;
+  $('practice').hidden=!card;
+  put('number',card?'Battlecard '+String(i+1).padStart(2,'0')+' / '+card.topic:'No battlecard');
+  put('title',card?card.title:'No classified objections');
+  $('options').replaceChildren();$('coach').replaceChildren();put('response','');
+  if(!card)return;
+  for(const key of Object.keys(names)){
+    if(!card[key])continue;
+    const b=add($('options'),'button',names[key]);b.dataset.key=key;b.onclick=()=>respond(key)
+  }
+  respond(card.preferred);
+  for(const [name,copy] of [['Next call',card.drill],['Boundary',card.avoid]]){
+    const line=add($('coach'),'p','');add(line,'b',name);line.append(copy)
+  }
+  put('decision',card.decision);
+  $('outcomes').replaceChildren();
+  for(const key of ['ask','show']){
+    const scores=card.scores[key];
+    tableRow('outcomes',[key==='ask'?'Ask first':'Show first',...['cleared','blocked','pending'].map(k=>scores.initial[k]+scores.repeat[k])])
+  }
+  put('minimum',card.unreviewed+' unreviewed. Reorder replies only with complete outcomes, at least five companies per approach in each of two groups, and a consistent lead of 20 percentage points or more.');
+  put('gaps',card.question_gaps+' / '+card.companies);
+  $('stages').replaceChildren();
+  const pub=motion==='publisher';
+  for(const k of pub?['qualified_quote','signed','accepted']:['next_step','open']){
+    const n=card.stages[k]||0;
+    add($('stages'),'span',n+' '+k.replace('_',' ')+(n!==1&&['next_step','qualified_quote'].includes(k)?'s':''))
+  }
+  put('boundary',pub?'Latest reviewed stage per company. A quote, a signature and acceptance are separate milestones.':'Latest reviewed stage per company. Agreeing on a next step does not establish a sale.')
+}
+$('growth').onclick=()=>chooseMotion('growth');
+$('publisher').onclick=()=>chooseMotion('publisher');
+$('practice').onclick=()=>{
+  put('challenge','“'+prompts[card.topic]+'”');
+  $('solution').replaceChildren();
+  add($('solution'),'b',card.drill);
+  add($('solution'),'p',card[card.preferred]);
+  add($('solution'),'p',card.avoid,'note');
+  $('solution').hidden=true;$('reveal').hidden=false;$('dialog').showModal()
+};
+$('reveal').onclick=()=>{$('solution').hidden=false;$('reveal').hidden=true;$('close').focus()};
+$('close').onclick=()=>$('dialog').close();
+chooseMotion('growth')
+</script>
+</body>
+</html>

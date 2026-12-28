@@ -1,0 +1,2 @@
+Host: Is this about the castle?
+Tavi Orel: We run the same crossing twice to test replay drift.

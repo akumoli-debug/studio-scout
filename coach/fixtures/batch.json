@@ -1,0 +1,348 @@
+{
+  "namespace": "simulation",
+  "calls": [
+    {
+      "source": "gong",
+      "id": "demo-1",
+      "file": "gong.json",
+      "company": "fiction-1",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "proof",
+        "strategy": "ask",
+        "result": "blocked",
+        "stage": "open",
+        "wave": "initial"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-2",
+      "file": "chorus.json",
+      "company": "fiction-2",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "proof",
+        "strategy": "ask",
+        "result": "cleared",
+        "stage": "next_step",
+        "wave": "initial"
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-3",
+      "file": "gong.json",
+      "company": "fiction-3",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "proof",
+        "strategy": "show",
+        "result": "cleared",
+        "stage": "next_step",
+        "wave": "initial"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-4",
+      "file": "chorus.json",
+      "company": "fiction-4",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "proof",
+        "strategy": "show",
+        "result": "blocked",
+        "stage": "open",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-5",
+      "file": "gong.json",
+      "company": "fiction-5",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "budget",
+        "strategy": "ask",
+        "result": "pending",
+        "stage": "open",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-6",
+      "file": "chorus.json",
+      "company": "fiction-6",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "corrections": {
+        "2": {
+          "reviewed": true,
+          "label": "adoption"
+        }
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-7",
+      "file": "gong.json",
+      "company": "fiction-7",
+      "motion": "growth",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "budget",
+        "strategy": "show",
+        "result": "blocked",
+        "stage": "open",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-8",
+      "file": "chorus.json",
+      "company": "fiction-8",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "isolation",
+        "strategy": "ask",
+        "result": "blocked",
+        "stage": "open",
+        "wave": "initial"
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-9",
+      "file": "gong.json",
+      "company": "fiction-9",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "isolation",
+        "strategy": "ask",
+        "result": "cleared",
+        "stage": "qualified_quote",
+        "wave": "initial"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-10",
+      "file": "chorus.json",
+      "company": "fiction-10",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "isolation",
+        "strategy": "show",
+        "result": "pending",
+        "stage": "open",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-11",
+      "file": "gong.json",
+      "company": "fiction-11",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "isolation",
+        "strategy": "show",
+        "result": "cleared",
+        "stage": "accepted",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-12",
+      "file": "chorus.json",
+      "company": "fiction-12",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "scope",
+        "strategy": "show",
+        "result": "cleared",
+        "stage": "signed",
+        "wave": "repeat"
+      },
+      "corrections": {
+        "2": {
+          "reviewed": true,
+          "label": "scope"
+        }
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-13",
+      "file": "gong.json",
+      "company": "fiction-13",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "scope",
+        "strategy": "ask",
+        "result": "cleared",
+        "stage": "qualified_quote",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-14",
+      "file": "chorus.json",
+      "company": "fiction-14",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "authority",
+        "strategy": "ask",
+        "result": "blocked",
+        "stage": "open",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "gong",
+      "id": "demo-15",
+      "file": "gong.json",
+      "company": "fiction-15",
+      "motion": "publisher",
+      "speakers": {
+        "1": "rep",
+        "2": "prospect"
+      },
+      "consent": true,
+      "redacted": true,
+      "suppressed": false,
+      "feedback": {
+        "reviewed": true,
+        "topic": "security",
+        "strategy": "ask",
+        "result": "pending",
+        "stage": "open",
+        "wave": "repeat"
+      }
+    },
+    {
+      "source": "chorus",
+      "id": "demo-held",
+      "company": "fiction-16",
+      "motion": "growth",
+      "consent": false,
+      "redacted": false,
+      "suppressed": true
+    }
+  ]
+}

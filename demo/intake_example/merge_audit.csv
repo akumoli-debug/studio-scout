@@ -1,0 +1,5 @@
+﻿Input,Studio label,Title,Publishers,Entity supplied,Group,Action,Reason,Source,Contact page,Evidence date,Provenance
+csv-2,Fir Path,Garden Crossing,Juniper Press|Sunline,Fir Path LLC,entity/firpathllc,Representative,Supplied contracting entity,https://store.steampowered.com/app/11111111/example,https://fir.example/contact,2026-01-01,Operator-supplied public export. No fresh checks.
+csv-3,Fir Path Tools,Dune Rider,Fir Path Tools,Fir Path LLC,entity/firpathllc,Merged,Supplied contracting entity,https://store.epicgames.com/en-US/p/example-dune,https://fir.example/contact,2026-01-01,Operator-supplied public export. No fresh checks.
+csv-4,Cloud Cup,Pool Paths,Juniper Press,,label/cloudcup/cloud.example,Representative,Provisional studio and domain match,https://cloud.example/catalog,https://cloud.example/contact,2026-01-01,Operator-supplied public export. No fresh checks.
+csv-5,Elm Walk,Cloud Cycle,Elm Walk,,label/elmwalk/elm.example,Representative,Provisional studio and domain match,https://elm.example/licenses,https://elm.example/contact,2026-01-01,Operator-supplied public export. No fresh checks.

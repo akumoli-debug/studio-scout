@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "found": false,
+    "note": "Unobserved. The 1.50 notes describe rendering upgrades, but no specific corrected visual defect was identified.",
+    "url": "https://blog.scssoft.com/2024/05/euro-truck-simulator-2-150-update.html",
+    "queries": 2
+  },
+  {
+    "id": 2,
+    "found": true,
+    "note": "The female survivor's equipment view no longer omits the rabbit-skin hat.",
+    "url": "https://store.steampowered.com/news/posts/?appids=305620&enddate=1557337633&feed=steam_community_announcements",
+    "queries": 2
+  },
+  {
+    "id": 3,
+    "found": true,
+    "note": "The patch restored weapon animations for the Drifter loadout with several character skins.",
+    "url": "https://store.steampowered.com/news/posts/?appids=588650&enddate=1641399052&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 4,
+    "found": true,
+    "note": "Opening controls through the pause menu now shows the right controller button prompts.",
+    "url": "https://steamcommunity.com/app/361420/discussions/0/152392549355919736",
+    "queries": 2
+  },
+  {
+    "id": 5,
+    "found": true,
+    "note": "A fireball staff skin regained its missing glow in first-person view.",
+    "url": "https://store.steampowered.com/news/posts/?appids=552500&enddate=1720450817&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 6,
+    "found": true,
+    "note": "The patch corrected buildings showing the wrong status icons.",
+    "url": "https://store.steampowered.com/news/posts/?appids=323190&enddate=1533576118",
+    "queries": 1
+  },
+  {
+    "id": 7,
+    "found": true,
+    "note": "The game now validates lighting settings to prevent visible artifacts.",
+    "url": "https://store.steampowered.com/news/posts/?appids=244850&enddate=1764931804&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 8,
+    "found": true,
+    "note": "The brazier panel stopped overlapping the construction menu.",
+    "url": "https://store.steampowered.com/news/posts/?appids=466560&enddate=1752042005&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 9,
+    "found": true,
+    "note": "Update 1.11.2 cleared obsolete micro slots when a replacement bioticum provided fewer slots.",
+    "url": "https://steamcommunity.com/app/1875060/announcements/?l=brazilian",
+    "queries": 1
+  },
+  {
+    "id": 10,
+    "found": true,
+    "note": "Quick Build stopped displaying a fallback sprite for the Utilities Room.",
+    "url": "https://www.introversion.co.uk/prisonarchitect/builds",
+    "queries": 2
+  },
+  {
+    "id": 11,
+    "found": true,
+    "note": "The update corrected terrain shaders producing black rectangles or washed-out textures at lower quality settings.",
+    "url": "https://steamcommunity.com/app/219990/discussions/0/583929293210440775/",
+    "queries": 1
+  },
+  {
+    "id": 12,
+    "found": true,
+    "note": "A character animation was fixed at the end of a late-game cutscene.",
+    "url": "https://store.steampowered.com/news/posts/?appgroupname=Hollow+Knight&appids=367520&enddate=1509040257&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 13,
+    "found": true,
+    "note": "Sloped Rainbow Bricks now use the proper sprite.",
+    "url": "https://steamcommunity.com/app/105600/discussions/0/694251506632870036/?ctp=9&l=english",
+    "queries": 2
+  },
+  {
+    "id": 14,
+    "found": true,
+    "note": "Large fonts no longer disrupt the layout of the new-game selection window.",
+    "url": "https://store.steampowered.com/news/posts/?appids=233860&enddate=1688736215&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 15,
+    "found": true,
+    "note": "The update fixed depth clipping on some world-object textures.",
+    "url": "https://store.steampowered.com/oldnews/?appgroupname=RimWorld&appids=294100&enddate=1767254400&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 16,
+    "found": true,
+    "note": "The December 2024 co-op patch corrected which teammate the camera follows while a player awaits respawn.",
+    "url": "https://steamcommunity.com/app/1029690/allnews/?l=schinese",
+    "queries": 1
+  },
+  {
+    "id": 17,
+    "found": true,
+    "note": "The Origins update corrected excessive brightness on submerged objects.",
+    "url": "https://www.nomanssky.com/origins-update/",
+    "queries": 2
+  },
+  {
+    "id": 18,
+    "found": true,
+    "note": "Contested Territory interface elements were realigned for affected screen resolutions.",
+    "url": "https://store.steampowered.com/news/posts/?appids=960090&enddate=1664920833&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 19,
+    "found": true,
+    "note": "Party graphics no longer disappear during hostile conversations on the campaign map.",
+    "url": "https://store.steampowered.com/news/posts/?appgroupname=Mount+%26+Blade+II%3A+Bannerlord&appids=261550&enddate=1776705223&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 20,
+    "found": true,
+    "note": "Player characters' eyes stopped appearing closed at the wrong time.",
+    "url": "https://store.steampowered.com/news/posts/?appgroupname=Rust&appids=252490&enddate=1766430050&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 21,
+    "found": true,
+    "note": "A September 2022 fix delayed the fall animation for enemies pushed into water or pits until the correct moment.",
+    "url": "https://store.steampowered.com/oldnews/?appgroupname=Into+the+Breach&appids=590380&enddate=1785567600&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 22,
+    "found": true,
+    "note": "The key-binding prompt replaced a blank options screen when changing controls.",
+    "url": "https://store.steampowered.com/news/posts/?appgroupname=Stardew+Valley&appids=413150&enddate=1475337632",
+    "queries": 1
+  },
+  {
+    "id": 23,
+    "found": true,
+    "note": "The January 2019 patch kept lobby entries within their list window.",
+    "url": "https://steamcommunity.com/app/274190/announcements/",
+    "queries": 1
+  },
+  {
+    "id": 24,
+    "found": false,
+    "note": "Unobserved in play. Version 1.0.4 discusses smoother animation and possible Mac screenshot corruption repair without specifying a corrected in-game visual defect.",
+    "url": "https://www.spiderwebsoftware.com/geneforge2/support.html",
+    "queries": 2
+  },
+  {
+    "id": 25,
+    "found": true,
+    "note": "The Hawthorn patch fixed background brightness and opacity changes triggered by double-clicking a room.",
+    "url": "https://steamcommunity.com/app/1028310/allnews/",
+    "queries": 1
+  },
+  {
+    "id": 26,
+    "found": true,
+    "note": "During gifting, Rowan no longer appears in two places simultaneously.",
+    "url": "https://store.steampowered.com/news/posts/?appgroupname=Boyfriend+Dungeon&appids=674930&enddate=1664293740&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 27,
+    "found": true,
+    "note": "The developer corrected an effects display that could extend beyond its intended range.",
+    "url": "https://steamcommunity.com/app/1410710/discussions/0/2972897380389818377/?ctp=2",
+    "queries": 1
+  },
+  {
+    "id": 28,
+    "found": true,
+    "note": "An iPhone 7 Plus orientation defect that forced landscape display was corrected.",
+    "url": "https://apps.apple.com/us/app/reigns/id1114127463?platform=mac",
+    "queries": 2
+  },
+  {
+    "id": 29,
+    "found": true,
+    "note": "The post-prologue title animation was brought back into sync.",
+    "url": "https://store.steampowered.com/news/posts/?appids=1043810&enddate=1717780221&feed=steam_community_announcements",
+    "queries": 1
+  },
+  {
+    "id": 30,
+    "found": true,
+    "note": "Patch 3.3 restored arena banners that disappeared with custom skins in Beefy mode.",
+    "url": "https://steamcommunity.com/app/204360/allnews?l=english",
+    "queries": 1
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "id": "one-move-eval-v1",
+  "allowed_uses": [
+    "evaluation"
+  ],
+  "min_days": 90,
+  "max_days": 90,
+  "required_kinds": [
+    "code",
+    "art",
+    "layout",
+    "trace"
+  ],
+  "access": "recipient_only",
+  "windows": [
+    60,
+    180,
+    365
+  ],
+  "privacy_required": false,
+  "provisional": false,
+  "phrase": "one piece of source code, its original art, level layout and an input trace"
+}

@@ -1,0 +1,4646 @@
+{
+  "namespace": "simulation",
+  "synthetic": true,
+  "automatic_activation": false,
+  "sending_enabled": false,
+  "approved_for_contact": false,
+  "clearance_granted": false,
+  "purchasing_enabled": false,
+  "human_review_only": true,
+  "learning_enabled": false,
+  "profiles_as_of": "2026-12-26",
+  "seed": 41,
+  "runs": 1000,
+  "total": 30,
+  "eligible": 25,
+  "holds": 5,
+  "methods": {
+    "direct": 13,
+    "publisher": 5,
+    "desk": 2,
+    "partner": 2,
+    "inbound": 3
+  },
+  "labels": {
+    "legacy": "Original all-channel workflow",
+    "tracked": "Document authority on the call",
+    "direct": "Studio title and entity check",
+    "desk": "Licensing desk and standard terms",
+    "publisher": "Publisher and developer mandate split",
+    "partner": "Studio-approved intermediary",
+    "inbound": "Private seller nomination",
+    "archive": "Reverted title and current holder",
+    "gaps": "Research unresolved routes only",
+    "routed": "Research the relevant holder first",
+    "terms": "Narrow scope and commercial terms only",
+    "gap_terms": "Unresolved routes plus narrower terms",
+    "combined": "Holder research plus narrower terms"
+  },
+  "diagnosis": {
+    "stage_totals": {
+      "contacted": 19228,
+      "called": 4052,
+      "scoped": 1410,
+      "quoted": 1036,
+      "signed": 487,
+      "delivered": 455,
+      "accepted": 343
+    },
+    "reasons": {
+      "manual_final_hold": 24,
+      "no_scope": 834,
+      "fit_unverified": 1808,
+      "no_response": 15176,
+      "no_route": 3826,
+      "failed_reproduction": 88,
+      "accepted": 343,
+      "manual_hold": 1946,
+      "commercial_decline": 306,
+      "rights_or_recipient_hold": 144,
+      "no_qualified_quote": 374,
+      "manual_terms_hold": 99,
+      "delivery_failed": 32
+    },
+    "zero_reasons": {
+      "no_response": 10917,
+      "no_route": 2732,
+      "manual_terms_hold": 72,
+      "manual_hold": 1384,
+      "no_scope": 597,
+      "commercial_decline": 212,
+      "fit_unverified": 1311,
+      "failed_reproduction": 66,
+      "rights_or_recipient_hold": 102,
+      "no_qualified_quote": 272,
+      "delivery_failed": 20,
+      "manual_final_hold": 15
+    },
+    "zero_farthest": {
+      "quoted": 272,
+      "delivered": 78,
+      "scoped": 103,
+      "called": 227,
+      "signed": 17,
+      "contacted": 11
+    },
+    "zero_with_rights_hold": 95,
+    "histogram": {
+      "0": 708,
+      "1": 244,
+      "2": 45,
+      "3": 3
+    },
+    "expected_accepted": 0.3386299578912325,
+    "probability_zero": 0.7109483427376273,
+    "median_campaign_day": 111
+  },
+  "ceiling": {
+    "180": {
+      "day": 180,
+      "counts": {
+        "contacted": 23054,
+        "new_contacts": 3826,
+        "called": 4874,
+        "scoped": 1698,
+        "quoted": 1251,
+        "signed": 582,
+        "delivered": 518,
+        "accepted": 380,
+        "open": 44
+      },
+      "verified": null,
+      "accepted_per_batch": 0.38,
+      "zero_batches": 688,
+      "zero_rate": 0.688,
+      "per100_contacted": 1.648303981955409,
+      "vs_original": {
+        "accepted_delta": 57,
+        "rescued": 35,
+        "lost": 0,
+        "paired_mc95": [
+          0.04184185991584684,
+          0.07215814008415317
+        ]
+      }
+    },
+    "365": {
+      "day": 365,
+      "counts": {
+        "contacted": 23054,
+        "new_contacts": 3826,
+        "called": 4874,
+        "scoped": 1698,
+        "quoted": 1251,
+        "signed": 584,
+        "delivered": 546,
+        "accepted": 406,
+        "open": 0
+      },
+      "verified": null,
+      "accepted_per_batch": 0.406,
+      "zero_batches": 668,
+      "zero_rate": 0.668,
+      "per100_contacted": 1.7610826754576212,
+      "hours_per_batch": 12.6471,
+      "hours_per_accepted": 31.15049261083744,
+      "vs_original": {
+        "accepted_delta": 63,
+        "rescued": 40,
+        "lost": 0,
+        "paired_mc95": [
+          0.04718629825870101,
+          0.078813701741299
+        ]
+      }
+    }
+  },
+  "worlds": {
+    "pilot": {
+      "assumptions": {
+        "label": "Possible benefit",
+        "availability": 0.35,
+        "response": 0.31,
+        "scope_delta": 0.08,
+        "quote_delta": 0.06,
+        "buyer_delta": 0.05,
+        "receipt": 0.9,
+        "extra_days": 3
+      },
+      "options": {
+        "legacy": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 485,
+              "delivered": 433,
+              "accepted": 323,
+              "open": 35
+            },
+            "verified": null,
+            "accepted_per_batch": 0.323,
+            "zero_batches": 723,
+            "zero_rate": 0.723,
+            "per100_contacted": 1.6798418972332017
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 487,
+              "delivered": 455,
+              "accepted": 343,
+              "open": 0
+            },
+            "verified": null,
+            "accepted_per_batch": 0.343,
+            "zero_batches": 708,
+            "zero_rate": 0.708,
+            "per100_contacted": 1.783856875390056,
+            "hours_per_batch": 10.699266666666666,
+            "hours_per_accepted": 31.193197278911565
+          }
+        },
+        "tracked": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.31775,
+            "hours_per_accepted": 36.15894568690096,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            }
+          }
+        },
+        "direct": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19736,
+              "new_contacts": 508,
+              "called": 4453,
+              "scoped": 1558,
+              "quoted": 1068,
+              "signed": 497,
+              "delivered": 441,
+              "accepted": 329,
+              "open": 37
+            },
+            "verified": 4114,
+            "accepted_per_batch": 0.329,
+            "zero_batches": 718,
+            "zero_rate": 0.718,
+            "per100_contacted": 1.6670044588569113,
+            "vs_original": {
+              "accepted_delta": 6,
+              "rescued": 22,
+              "lost": 17,
+              "paired_mc95": [
+                -0.008669918503826424,
+                0.020669918503826424
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 35,
+              "rescued": 27,
+              "lost": 0,
+              "paired_mc95": [
+                0.02294754374819383,
+                0.04705245625180618
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19736,
+              "new_contacts": 508,
+              "called": 4453,
+              "scoped": 1558,
+              "quoted": 1068,
+              "signed": 501,
+              "delivered": 463,
+              "accepted": 354,
+              "open": 0
+            },
+            "verified": 4114,
+            "accepted_per_batch": 0.354,
+            "zero_batches": 701,
+            "zero_rate": 0.701,
+            "per100_contacted": 1.7936765301986217,
+            "hours_per_batch": 13.2559,
+            "hours_per_accepted": 37.44604519774011,
+            "vs_original": {
+              "accepted_delta": 11,
+              "rescued": 24,
+              "lost": 17,
+              "paired_mc95": [
+                -0.004300551404223094,
+                0.02630055140422309
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 41,
+              "rescued": 29,
+              "lost": 0,
+              "paired_mc95": [
+                0.028394843897818628,
+                0.053605156102181375
+              ]
+            }
+          }
+        },
+        "desk": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19299,
+              "new_contacts": 71,
+              "called": 4109,
+              "scoped": 1442,
+              "quoted": 964,
+              "signed": 447,
+              "delivered": 398,
+              "accepted": 301,
+              "open": 30
+            },
+            "verified": 3716,
+            "accepted_per_batch": 0.301,
+            "zero_batches": 739,
+            "zero_rate": 0.739,
+            "per100_contacted": 1.5596663039535728,
+            "vs_original": {
+              "accepted_delta": -22,
+              "rescued": 6,
+              "lost": 22,
+              "paired_mc95": [
+                -0.0336865238818239,
+                -0.010313476118176094
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 7,
+              "rescued": 6,
+              "lost": 0,
+              "paired_mc95": [
+                0.0018299234733621895,
+                0.012170076526637812
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19299,
+              "new_contacts": 71,
+              "called": 4109,
+              "scoped": 1442,
+              "quoted": 964,
+              "signed": 448,
+              "delivered": 416,
+              "accepted": 320,
+              "open": 0
+            },
+            "verified": 3716,
+            "accepted_per_batch": 0.32,
+            "zero_batches": 724,
+            "zero_rate": 0.724,
+            "per100_contacted": 1.6581170008808745,
+            "hours_per_batch": 11.62165,
+            "hours_per_accepted": 36.31765625,
+            "vs_original": {
+              "accepted_delta": -23,
+              "rescued": 6,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03484260278996306,
+                -0.011157397210036939
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 7,
+              "rescued": 6,
+              "lost": 0,
+              "paired_mc95": [
+                0.0018299234733621895,
+                0.012170076526637812
+              ]
+            }
+          }
+        },
+        "publisher": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19406,
+              "new_contacts": 178,
+              "called": 4189,
+              "scoped": 1455,
+              "quoted": 977,
+              "signed": 451,
+              "delivered": 402,
+              "accepted": 299,
+              "open": 31
+            },
+            "verified": 3805,
+            "accepted_per_batch": 0.299,
+            "zero_batches": 744,
+            "zero_rate": 0.744,
+            "per100_contacted": 1.5407605895083996,
+            "vs_original": {
+              "accepted_delta": -24,
+              "rescued": 3,
+              "lost": 24,
+              "paired_mc95": [
+                -0.03567137778753903,
+                -0.01232862221246097
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 5,
+              "rescued": 3,
+              "lost": 2,
+              "paired_mc95": [
+                -0.0008747657717455316,
+                0.010874765771745532
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19406,
+              "new_contacts": 178,
+              "called": 4189,
+              "scoped": 1455,
+              "quoted": 977,
+              "signed": 452,
+              "delivered": 420,
+              "accepted": 320,
+              "open": 0
+            },
+            "verified": 3805,
+            "accepted_per_batch": 0.32,
+            "zero_batches": 727,
+            "zero_rate": 0.727,
+            "per100_contacted": 1.6489745439554777,
+            "hours_per_batch": 12.009716666666666,
+            "hours_per_accepted": 37.53036458333333,
+            "vs_original": {
+              "accepted_delta": -23,
+              "rescued": 3,
+              "lost": 22,
+              "paired_mc95": [
+                -0.034513311858451065,
+                -0.011486688141548932
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 7,
+              "rescued": 3,
+              "lost": 0,
+              "paired_mc95": [
+                0.0018299234733621895,
+                0.012170076526637812
+              ]
+            }
+          }
+        },
+        "partner": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19293,
+              "new_contacts": 65,
+              "called": 4117,
+              "scoped": 1425,
+              "quoted": 951,
+              "signed": 441,
+              "delivered": 390,
+              "accepted": 295,
+              "open": 29
+            },
+            "verified": 3729,
+            "accepted_per_batch": 0.295,
+            "zero_batches": 744,
+            "zero_rate": 0.744,
+            "per100_contacted": 1.529051987767584,
+            "vs_original": {
+              "accepted_delta": -28,
+              "rescued": 1,
+              "lost": 22,
+              "paired_mc95": [
+                -0.0385994591434721,
+                -0.017400540856527907
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 1,
+              "rescued": 1,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0009599999999999999,
+                0.00296
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19293,
+              "new_contacts": 65,
+              "called": 4117,
+              "scoped": 1425,
+              "quoted": 951,
+              "signed": 442,
+              "delivered": 409,
+              "accepted": 314,
+              "open": 0
+            },
+            "verified": 3729,
+            "accepted_per_batch": 0.314,
+            "zero_batches": 729,
+            "zero_rate": 0.729,
+            "per100_contacted": 1.6275333022339709,
+            "hours_per_batch": 11.59055,
+            "hours_per_accepted": 36.912579617834396,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 1,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03976915916816114,
+                -0.01823084083183886
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 1,
+              "rescued": 1,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0009599999999999999,
+                0.00296
+              ]
+            }
+          }
+        },
+        "inbound": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19351,
+              "new_contacts": 123,
+              "called": 4149,
+              "scoped": 1433,
+              "quoted": 960,
+              "signed": 447,
+              "delivered": 398,
+              "accepted": 298,
+              "open": 30
+            },
+            "verified": 3768,
+            "accepted_per_batch": 0.298,
+            "zero_batches": 741,
+            "zero_rate": 0.741,
+            "per100_contacted": 1.5399720944654023,
+            "vs_original": {
+              "accepted_delta": -25,
+              "rescued": 3,
+              "lost": 21,
+              "paired_mc95": [
+                -0.0361577908340449,
+                -0.013842209165955105
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 4,
+              "rescued": 4,
+              "lost": 0,
+              "paired_mc95": [
+                -0.000796993386022701,
+                0.008796993386022701
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19351,
+              "new_contacts": 123,
+              "called": 4149,
+              "scoped": 1433,
+              "quoted": 960,
+              "signed": 448,
+              "delivered": 416,
+              "accepted": 318,
+              "open": 0
+            },
+            "verified": 3768,
+            "accepted_per_batch": 0.318,
+            "zero_batches": 726,
+            "zero_rate": 0.726,
+            "per100_contacted": 1.6433259263087179,
+            "hours_per_batch": 11.7429,
+            "hours_per_accepted": 36.927358490566036,
+            "vs_original": {
+              "accepted_delta": -25,
+              "rescued": 3,
+              "lost": 21,
+              "paired_mc95": [
+                -0.0361577908340449,
+                -0.013842209165955105
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 5,
+              "rescued": 4,
+              "lost": 0,
+              "paired_mc95": [
+                0.0006260897253040172,
+                0.009373910274695984
+              ]
+            }
+          }
+        },
+        "gaps": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4347,
+              "scoped": 1533,
+              "quoted": 1031,
+              "signed": 471,
+              "delivered": 419,
+              "accepted": 315,
+              "open": 31
+            },
+            "verified": 3949,
+            "accepted_per_batch": 0.315,
+            "zero_batches": 732,
+            "zero_rate": 0.732,
+            "per100_contacted": 1.5614930848163386,
+            "vs_original": {
+              "accepted_delta": -8,
+              "rescued": 13,
+              "lost": 22,
+              "paired_mc95": [
+                -0.02185735053189331,
+                0.00585735053189331
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 21,
+              "rescued": 13,
+              "lost": 0,
+              "paired_mc95": [
+                0.012108514583439228,
+                0.029891485416560774
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4347,
+              "scoped": 1533,
+              "quoted": 1031,
+              "signed": 472,
+              "delivered": 437,
+              "accepted": 335,
+              "open": 0
+            },
+            "verified": 3949,
+            "accepted_per_batch": 0.335,
+            "zero_batches": 716,
+            "zero_rate": 0.716,
+            "per100_contacted": 1.6606355028999158,
+            "hours_per_batch": 12.3776,
+            "hours_per_accepted": 36.94805970149254,
+            "vs_original": {
+              "accepted_delta": -8,
+              "rescued": 14,
+              "lost": 22,
+              "paired_mc95": [
+                -0.02213212845450588,
+                0.006132128454505876
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 22,
+              "rescued": 14,
+              "lost": 0,
+              "paired_mc95": [
+                0.01290392369182161,
+                0.031096076308178386
+              ]
+            }
+          }
+        },
+        "routed": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4809,
+              "scoped": 1673,
+              "quoted": 1152,
+              "signed": 527,
+              "delivered": 469,
+              "accepted": 346,
+              "open": 41
+            },
+            "verified": 4516,
+            "accepted_per_batch": 0.346,
+            "zero_batches": 707,
+            "zero_rate": 0.707,
+            "per100_contacted": 1.7151638328458831,
+            "vs_original": {
+              "accepted_delta": 23,
+              "rescued": 34,
+              "lost": 18,
+              "paired_mc95": [
+                0.005851674756447534,
+                0.04014832524355247
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 52,
+              "rescued": 40,
+              "lost": 2,
+              "paired_mc95": [
+                0.03664713629240381,
+                0.06735286370759618
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4809,
+              "scoped": 1673,
+              "quoted": 1152,
+              "signed": 531,
+              "delivered": 492,
+              "accepted": 374,
+              "open": 0
+            },
+            "verified": 4516,
+            "accepted_per_batch": 0.374,
+            "zero_batches": 688,
+            "zero_rate": 0.688,
+            "per100_contacted": 1.853963218162891,
+            "hours_per_batch": 14.949716666666667,
+            "hours_per_accepted": 39.97250445632798,
+            "vs_original": {
+              "accepted_delta": 31,
+              "rescued": 36,
+              "lost": 16,
+              "paired_mc95": [
+                0.013676757892440654,
+                0.048323242107559346
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 61,
+              "rescued": 42,
+              "lost": 0,
+              "paired_mc95": [
+                0.045649265442609874,
+                0.07635073455739012
+              ]
+            }
+          }
+        },
+        "terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1599,
+              "quoted": 1143,
+              "signed": 585,
+              "delivered": 518,
+              "accepted": 383,
+              "open": 36
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.383,
+            "zero_batches": 675,
+            "zero_rate": 0.675,
+            "per100_contacted": 1.9918868317037652,
+            "vs_original": {
+              "accepted_delta": 60,
+              "rescued": 65,
+              "lost": 17,
+              "paired_mc95": [
+                0.03939570003185798,
+                0.08060429996814202
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 89,
+              "rescued": 70,
+              "lost": 0,
+              "paired_mc95": [
+                0.07070088679897454,
+                0.10729911320102545
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1599,
+              "quoted": 1143,
+              "signed": 587,
+              "delivered": 539,
+              "accepted": 407,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.407,
+            "zero_batches": 657,
+            "zero_rate": 0.657,
+            "per100_contacted": 2.116704805491991,
+            "hours_per_batch": 12.51525,
+            "hours_per_accepted": 30.75,
+            "vs_original": {
+              "accepted_delta": 64,
+              "rescued": 68,
+              "lost": 17,
+              "paired_mc95": [
+                0.04270696358431236,
+                0.08529303641568764
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 94,
+              "rescued": 73,
+              "lost": 0,
+              "paired_mc95": [
+                0.0748702333947753,
+                0.1131297666052247
+              ]
+            }
+          }
+        },
+        "gap_terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4347,
+              "scoped": 1729,
+              "quoted": 1243,
+              "signed": 624,
+              "delivered": 552,
+              "accepted": 408,
+              "open": 38
+            },
+            "verified": 3949,
+            "accepted_per_batch": 0.408,
+            "zero_batches": 663,
+            "zero_rate": 0.663,
+            "per100_contacted": 2.022505328904972,
+            "vs_original": {
+              "accepted_delta": 85,
+              "rescued": 77,
+              "lost": 17,
+              "paired_mc95": [
+                0.061650738169526056,
+                0.10834926183047396
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 114,
+              "rescued": 82,
+              "lost": 0,
+              "paired_mc95": [
+                0.09278838764028301,
+                0.13521161235971701
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4347,
+              "scoped": 1729,
+              "quoted": 1243,
+              "signed": 626,
+              "delivered": 573,
+              "accepted": 433,
+              "open": 0
+            },
+            "verified": 3949,
+            "accepted_per_batch": 0.433,
+            "zero_batches": 644,
+            "zero_rate": 0.644,
+            "per100_contacted": 2.1464333515094434,
+            "hours_per_batch": 13.6486,
+            "hours_per_accepted": 31.521016166281754,
+            "vs_original": {
+              "accepted_delta": 90,
+              "rescued": 81,
+              "lost": 17,
+              "paired_mc95": [
+                0.06599099601665508,
+                0.11400900398334492
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 120,
+              "rescued": 86,
+              "lost": 0,
+              "paired_mc95": [
+                0.09802301321955287,
+                0.14197698678044712
+              ]
+            }
+          }
+        },
+        "combined": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4809,
+              "scoped": 1892,
+              "quoted": 1393,
+              "signed": 693,
+              "delivered": 611,
+              "accepted": 444,
+              "open": 51
+            },
+            "verified": 4516,
+            "accepted_per_batch": 0.444,
+            "zero_batches": 636,
+            "zero_rate": 0.636,
+            "per100_contacted": 2.2009616814554107,
+            "vs_original": {
+              "accepted_delta": 121,
+              "rescued": 101,
+              "lost": 14,
+              "paired_mc95": [
+                0.09525515330145601,
+                0.14674484669854398
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 150,
+              "rescued": 111,
+              "lost": 2,
+              "paired_mc95": [
+                0.12507933709871585,
+                0.17492066290128414
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4809,
+              "scoped": 1892,
+              "quoted": 1393,
+              "signed": 698,
+              "delivered": 639,
+              "accepted": 479,
+              "open": 0
+            },
+            "verified": 4516,
+            "accepted_per_batch": 0.479,
+            "zero_batches": 613,
+            "zero_rate": 0.613,
+            "per100_contacted": 2.3744609131016707,
+            "hours_per_batch": 16.360883333333334,
+            "hours_per_accepted": 34.15633263743911,
+            "vs_original": {
+              "accepted_delta": 136,
+              "rescued": 107,
+              "lost": 12,
+              "paired_mc95": [
+                0.10958099679908173,
+                0.1624190032009183
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 166,
+              "rescued": 117,
+              "lost": 0,
+              "paired_mc95": [
+                0.1403985722370118,
+                0.19160142776298822
+              ]
+            }
+          }
+        }
+      }
+    },
+    "access": {
+      "assumptions": {
+        "label": "Better access only",
+        "availability": 0.35,
+        "response": 0.21,
+        "scope_delta": 0,
+        "quote_delta": 0,
+        "buyer_delta": 0,
+        "receipt": 0.9,
+        "extra_days": 3
+      },
+      "options": {
+        "legacy": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 485,
+              "delivered": 433,
+              "accepted": 323,
+              "open": 35
+            },
+            "verified": null,
+            "accepted_per_batch": 0.323,
+            "zero_batches": 723,
+            "zero_rate": 0.723,
+            "per100_contacted": 1.6798418972332017
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 487,
+              "delivered": 455,
+              "accepted": 343,
+              "open": 0
+            },
+            "verified": null,
+            "accepted_per_batch": 0.343,
+            "zero_batches": 708,
+            "zero_rate": 0.708,
+            "per100_contacted": 1.783856875390056,
+            "hours_per_batch": 10.699266666666666,
+            "hours_per_accepted": 31.193197278911565
+          }
+        },
+        "tracked": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.31775,
+            "hours_per_accepted": 36.15894568690096,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            }
+          }
+        },
+        "direct": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19736,
+              "new_contacts": 508,
+              "called": 4156,
+              "scoped": 1452,
+              "quoted": 992,
+              "signed": 459,
+              "delivered": 406,
+              "accepted": 304,
+              "open": 34
+            },
+            "verified": 3817,
+            "accepted_per_batch": 0.304,
+            "zero_batches": 736,
+            "zero_rate": 0.736,
+            "per100_contacted": 1.5403323875152006,
+            "vs_original": {
+              "accepted_delta": -19,
+              "rescued": 4,
+              "lost": 17,
+              "paired_mc95": [
+                -0.029854519934248726,
+                -0.008145480065751273
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 10,
+              "rescued": 9,
+              "lost": 0,
+              "paired_mc95": [
+                0.0026889336146023344,
+                0.017311066385397665
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19736,
+              "new_contacts": 508,
+              "called": 4156,
+              "scoped": 1452,
+              "quoted": 992,
+              "signed": 462,
+              "delivered": 427,
+              "accepted": 326,
+              "open": 0
+            },
+            "verified": 3817,
+            "accepted_per_batch": 0.326,
+            "zero_batches": 720,
+            "zero_rate": 0.72,
+            "per100_contacted": 1.651803810295906,
+            "hours_per_batch": 12.833166666666667,
+            "hours_per_accepted": 39.36554192229039,
+            "vs_original": {
+              "accepted_delta": -17,
+              "rescued": 5,
+              "lost": 17,
+              "paired_mc95": [
+                -0.027867266219021004,
+                -0.006132733780978996
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 13,
+              "rescued": 10,
+              "lost": 0,
+              "paired_mc95": [
+                0.0059756914567688215,
+                0.020024308543231176
+              ]
+            }
+          }
+        },
+        "desk": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19299,
+              "new_contacts": 71,
+              "called": 4067,
+              "scoped": 1422,
+              "quoted": 954,
+              "signed": 444,
+              "delivered": 395,
+              "accepted": 299,
+              "open": 30
+            },
+            "verified": 3674,
+            "accepted_per_batch": 0.299,
+            "zero_batches": 740,
+            "zero_rate": 0.74,
+            "per100_contacted": 1.5493030726980672,
+            "vs_original": {
+              "accepted_delta": -24,
+              "rescued": 5,
+              "lost": 22,
+              "paired_mc95": [
+                -0.035337114649176334,
+                -0.01266288535082367
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 5,
+              "rescued": 5,
+              "lost": 0,
+              "paired_mc95": [
+                0.0006260897253040172,
+                0.009373910274695984
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19299,
+              "new_contacts": 71,
+              "called": 4067,
+              "scoped": 1422,
+              "quoted": 954,
+              "signed": 445,
+              "delivered": 413,
+              "accepted": 318,
+              "open": 0
+            },
+            "verified": 3674,
+            "accepted_per_batch": 0.318,
+            "zero_batches": 725,
+            "zero_rate": 0.725,
+            "per100_contacted": 1.6477537696253692,
+            "hours_per_batch": 11.560416666666667,
+            "hours_per_accepted": 36.35351153039832,
+            "vs_original": {
+              "accepted_delta": -25,
+              "rescued": 5,
+              "lost": 22,
+              "paired_mc95": [
+                -0.036497268683786915,
+                -0.013502731316213091
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 5,
+              "rescued": 5,
+              "lost": 0,
+              "paired_mc95": [
+                0.0006260897253040172,
+                0.009373910274695984
+              ]
+            }
+          }
+        },
+        "publisher": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19406,
+              "new_contacts": 178,
+              "called": 4090,
+              "scoped": 1424,
+              "quoted": 954,
+              "signed": 443,
+              "delivered": 394,
+              "accepted": 294,
+              "open": 31
+            },
+            "verified": 3706,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 747,
+            "zero_rate": 0.747,
+            "per100_contacted": 1.514995362259095,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 24,
+              "paired_mc95": [
+                -0.03976915916816114,
+                -0.01823084083183886
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 2,
+              "paired_mc95": [
+                -0.003921961471226073,
+                0.003921961471226073
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19406,
+              "new_contacts": 178,
+              "called": 4090,
+              "scoped": 1424,
+              "quoted": 954,
+              "signed": 444,
+              "delivered": 412,
+              "accepted": 315,
+              "open": 0
+            },
+            "verified": 3706,
+            "accepted_per_batch": 0.315,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6232093167061734,
+            "hours_per_batch": 11.880916666666666,
+            "hours_per_accepted": 37.71719576719577,
+            "vs_original": {
+              "accepted_delta": -28,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.0385994591434721,
+                -0.017400540856527907
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 2,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0007704709182933338,
+                0.004770470918293334
+              ]
+            }
+          }
+        },
+        "partner": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19293,
+              "new_contacts": 65,
+              "called": 4071,
+              "scoped": 1415,
+              "quoted": 945,
+              "signed": 439,
+              "delivered": 389,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3683,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5238687606904058,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19293,
+              "new_contacts": 65,
+              "called": 4071,
+              "scoped": 1415,
+              "quoted": 945,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3683,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6223500751567925,
+            "hours_per_batch": 11.541016666666666,
+            "hours_per_accepted": 36.87225772097977,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "inbound": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19351,
+              "new_contacts": 123,
+              "called": 4068,
+              "scoped": 1415,
+              "quoted": 950,
+              "signed": 443,
+              "delivered": 394,
+              "accepted": 296,
+              "open": 30
+            },
+            "verified": 3687,
+            "accepted_per_batch": 0.296,
+            "zero_batches": 743,
+            "zero_rate": 0.743,
+            "per100_contacted": 1.5296367112810707,
+            "vs_original": {
+              "accepted_delta": -27,
+              "rescued": 1,
+              "lost": 21,
+              "paired_mc95": [
+                -0.037789137086860984,
+                -0.016210862913139015
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 2,
+              "rescued": 2,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0019199999999999998,
+                0.00592
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19351,
+              "new_contacts": 123,
+              "called": 4068,
+              "scoped": 1415,
+              "quoted": 950,
+              "signed": 444,
+              "delivered": 412,
+              "accepted": 316,
+              "open": 0
+            },
+            "verified": 3687,
+            "accepted_per_batch": 0.316,
+            "zero_batches": 728,
+            "zero_rate": 0.728,
+            "per100_contacted": 1.6329905431243863,
+            "hours_per_batch": 11.6552,
+            "hours_per_accepted": 36.88354430379747,
+            "vs_original": {
+              "accepted_delta": -27,
+              "rescued": 1,
+              "lost": 21,
+              "paired_mc95": [
+                -0.037789137086860984,
+                -0.016210862913139015
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 3,
+              "rescued": 2,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0003914196625200081,
+                0.006391419662520008
+              ]
+            }
+          }
+        },
+        "gaps": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 999,
+              "signed": 463,
+              "delivered": 411,
+              "accepted": 308,
+              "open": 31
+            },
+            "verified": 3846,
+            "accepted_per_batch": 0.308,
+            "zero_batches": 735,
+            "zero_rate": 0.735,
+            "per100_contacted": 1.5267932384870866,
+            "vs_original": {
+              "accepted_delta": -15,
+              "rescued": 10,
+              "lost": 22,
+              "paired_mc95": [
+                -0.027825323735833296,
+                -0.0021746762641667045
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 14,
+              "rescued": 10,
+              "lost": 0,
+              "paired_mc95": [
+                0.00671422420541718,
+                0.02128577579458282
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 999,
+              "signed": 464,
+              "delivered": 429,
+              "accepted": 328,
+              "open": 0
+            },
+            "verified": 3846,
+            "accepted_per_batch": 0.328,
+            "zero_batches": 719,
+            "zero_rate": 0.719,
+            "per100_contacted": 1.6259356565706637,
+            "hours_per_batch": 12.2245,
+            "hours_per_accepted": 37.269817073170735,
+            "vs_original": {
+              "accepted_delta": -15,
+              "rescued": 11,
+              "lost": 22,
+              "paired_mc95": [
+                -0.028121730824087948,
+                -0.001878269175912049
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 15,
+              "rescued": 11,
+              "lost": 0,
+              "paired_mc95": [
+                0.007462330833974175,
+                0.022537669166025825
+              ]
+            }
+          }
+        },
+        "routed": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 1027,
+              "signed": 472,
+              "delivered": 418,
+              "accepted": 311,
+              "open": 38
+            },
+            "verified": 3951,
+            "accepted_per_batch": 0.311,
+            "zero_batches": 731,
+            "zero_rate": 0.731,
+            "per100_contacted": 1.5416646011996233,
+            "vs_original": {
+              "accepted_delta": -12,
+              "rescued": 10,
+              "lost": 18,
+              "paired_mc95": [
+                -0.02437998682041599,
+                0.00037998682041599265
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 17,
+              "rescued": 16,
+              "lost": 2,
+              "paired_mc95": [
+                0.0068651248999657966,
+                0.027134875100034206
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 1027,
+              "signed": 475,
+              "delivered": 440,
+              "accepted": 336,
+              "open": 0
+            },
+            "verified": 3951,
+            "accepted_per_batch": 0.336,
+            "zero_batches": 713,
+            "zero_rate": 0.713,
+            "per100_contacted": 1.6655926238040946,
+            "hours_per_batch": 14.199716666666667,
+            "hours_per_accepted": 42.26106150793651,
+            "vs_original": {
+              "accepted_delta": -7,
+              "rescued": 11,
+              "lost": 16,
+              "paired_mc95": [
+                -0.0189202791349303,
+                0.0049202791349303
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 23,
+              "rescued": 17,
+              "lost": 0,
+              "paired_mc95": [
+                0.013704248034472701,
+                0.032295751965527295
+              ]
+            }
+          }
+        },
+        "terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.993083333333333,
+            "hours_per_accepted": 38.316560170394034,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "gap_terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 999,
+              "signed": 463,
+              "delivered": 411,
+              "accepted": 308,
+              "open": 31
+            },
+            "verified": 3846,
+            "accepted_per_batch": 0.308,
+            "zero_batches": 735,
+            "zero_rate": 0.735,
+            "per100_contacted": 1.5267932384870866,
+            "vs_original": {
+              "accepted_delta": -15,
+              "rescued": 10,
+              "lost": 22,
+              "paired_mc95": [
+                -0.027825323735833296,
+                -0.0021746762641667045
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 14,
+              "rescued": 10,
+              "lost": 0,
+              "paired_mc95": [
+                0.00671422420541718,
+                0.02128577579458282
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 999,
+              "signed": 464,
+              "delivered": 429,
+              "accepted": 328,
+              "open": 0
+            },
+            "verified": 3846,
+            "accepted_per_batch": 0.328,
+            "zero_batches": 719,
+            "zero_rate": 0.719,
+            "per100_contacted": 1.6259356565706637,
+            "hours_per_batch": 12.931833333333334,
+            "hours_per_accepted": 39.426321138211385,
+            "vs_original": {
+              "accepted_delta": -15,
+              "rescued": 11,
+              "lost": 22,
+              "paired_mc95": [
+                -0.028121730824087948,
+                -0.001878269175912049
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 15,
+              "rescued": 11,
+              "lost": 0,
+              "paired_mc95": [
+                0.007462330833974175,
+                0.022537669166025825
+              ]
+            }
+          }
+        },
+        "combined": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 1027,
+              "signed": 472,
+              "delivered": 418,
+              "accepted": 311,
+              "open": 38
+            },
+            "verified": 3951,
+            "accepted_per_batch": 0.311,
+            "zero_batches": 731,
+            "zero_rate": 0.731,
+            "per100_contacted": 1.5416646011996233,
+            "vs_original": {
+              "accepted_delta": -12,
+              "rescued": 10,
+              "lost": 18,
+              "paired_mc95": [
+                -0.02437998682041599,
+                0.00037998682041599265
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 17,
+              "rescued": 16,
+              "lost": 2,
+              "paired_mc95": [
+                0.0068651248999657966,
+                0.027134875100034206
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20173,
+              "new_contacts": 945,
+              "called": 4244,
+              "scoped": 1488,
+              "quoted": 1027,
+              "signed": 475,
+              "delivered": 440,
+              "accepted": 336,
+              "open": 0
+            },
+            "verified": 3951,
+            "accepted_per_batch": 0.336,
+            "zero_batches": 713,
+            "zero_rate": 0.713,
+            "per100_contacted": 1.6655926238040946,
+            "hours_per_batch": 14.90705,
+            "hours_per_accepted": 44.36622023809524,
+            "vs_original": {
+              "accepted_delta": -7,
+              "rescued": 11,
+              "lost": 16,
+              "paired_mc95": [
+                -0.0189202791349303,
+                0.0049202791349303
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 23,
+              "rescued": 17,
+              "lost": 0,
+              "paired_mc95": [
+                0.013704248034472701,
+                0.032295751965527295
+              ]
+            }
+          }
+        }
+      }
+    },
+    "flat": {
+      "assumptions": {
+        "label": "No incremental access or response",
+        "availability": 0,
+        "response": 0.21,
+        "scope_delta": 0,
+        "quote_delta": 0,
+        "buyer_delta": 0,
+        "receipt": 0.9,
+        "extra_days": 3
+      },
+      "options": {
+        "legacy": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 485,
+              "delivered": 433,
+              "accepted": 323,
+              "open": 35
+            },
+            "verified": null,
+            "accepted_per_batch": 0.323,
+            "zero_batches": 723,
+            "zero_rate": 0.723,
+            "per100_contacted": 1.6798418972332017
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 487,
+              "delivered": 455,
+              "accepted": 343,
+              "open": 0
+            },
+            "verified": null,
+            "accepted_per_batch": 0.343,
+            "zero_batches": 708,
+            "zero_rate": 0.708,
+            "per100_contacted": 1.783856875390056,
+            "hours_per_batch": 10.699266666666666,
+            "hours_per_accepted": 31.193197278911565
+          }
+        },
+        "tracked": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.31775,
+            "hours_per_accepted": 36.15894568690096,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            }
+          }
+        },
+        "direct": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 438,
+              "delivered": 388,
+              "accepted": 292,
+              "open": 31
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.292,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.518618681090077,
+            "vs_original": {
+              "accepted_delta": -31,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.04174771304677119,
+                -0.020252286953228806
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -2,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                -0.004770470918293334,
+                0.0007704709182933338
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 12.51445,
+            "hours_per_accepted": 39.98226837060703,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "desk": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.50225,
+            "hours_per_accepted": 36.748402555910545,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "publisher": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 292,
+              "open": 31
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.292,
+            "zero_batches": 747,
+            "zero_rate": 0.747,
+            "per100_contacted": 1.518618681090077,
+            "vs_original": {
+              "accepted_delta": -31,
+              "rescued": 0,
+              "lost": 24,
+              "paired_mc95": [
+                -0.04174771304677119,
+                -0.020252286953228806
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -2,
+              "rescued": 0,
+              "lost": 2,
+              "paired_mc95": [
+                -0.004770470918293334,
+                0.0007704709182933338
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.77865,
+            "hours_per_accepted": 37.6314696485623,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "partner": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 389,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.50355,
+            "hours_per_accepted": 36.75255591054313,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "inbound": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 293,
+              "open": 30
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.293,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5238194299979197,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -1,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                -0.00296,
+                0.0009599999999999999
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.59525,
+            "hours_per_accepted": 37.04552715654952,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "gaps": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.70035,
+            "hours_per_accepted": 37.381309904153355,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "routed": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 438,
+              "delivered": 387,
+              "accepted": 289,
+              "open": 34
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.289,
+            "zero_batches": 747,
+            "zero_rate": 0.747,
+            "per100_contacted": 1.5030164343665489,
+            "vs_original": {
+              "accepted_delta": -34,
+              "rescued": 0,
+              "lost": 24,
+              "paired_mc95": [
+                -0.04523831883380296,
+                -0.022761681166197048
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -5,
+              "rescued": 0,
+              "lost": 2,
+              "paired_mc95": [
+                -0.009373910274695984,
+                -0.0006260897253040172
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 13.62315,
+            "hours_per_accepted": 43.52444089456869,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.993083333333333,
+            "hours_per_accepted": 38.316560170394034,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "gap_terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 12.375683333333333,
+            "hours_per_accepted": 39.53892438764643,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "combined": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 438,
+              "delivered": 387,
+              "accepted": 289,
+              "open": 34
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.289,
+            "zero_batches": 747,
+            "zero_rate": 0.747,
+            "per100_contacted": 1.5030164343665489,
+            "vs_original": {
+              "accepted_delta": -34,
+              "rescued": 0,
+              "lost": 24,
+              "paired_mc95": [
+                -0.04523831883380296,
+                -0.022761681166197048
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -5,
+              "rescued": 0,
+              "lost": 2,
+              "paired_mc95": [
+                -0.009373910274695984,
+                -0.0006260897253040172
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 14.298483333333333,
+            "hours_per_accepted": 45.68205537806177,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "burden": {
+      "assumptions": {
+        "label": "Extra paperwork deters sellers",
+        "availability": 0.15,
+        "response": 0.16,
+        "scope_delta": -0.05,
+        "quote_delta": -0.05,
+        "buyer_delta": -0.03,
+        "receipt": 0.75,
+        "extra_days": 14
+      },
+      "options": {
+        "legacy": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 485,
+              "delivered": 433,
+              "accepted": 323,
+              "open": 35
+            },
+            "verified": null,
+            "accepted_per_batch": 0.323,
+            "zero_batches": 723,
+            "zero_rate": 0.723,
+            "per100_contacted": 1.6798418972332017
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 487,
+              "delivered": 455,
+              "accepted": 343,
+              "open": 0
+            },
+            "verified": null,
+            "accepted_per_batch": 0.343,
+            "zero_batches": 708,
+            "zero_rate": 0.708,
+            "per100_contacted": 1.783856875390056,
+            "hours_per_batch": 10.699266666666666,
+            "hours_per_accepted": 31.193197278911565
+          }
+        },
+        "tracked": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 784,
+              "signed": 373,
+              "delivered": 337,
+              "accepted": 256,
+              "open": 20
+            },
+            "verified": 3069,
+            "accepted_per_batch": 0.256,
+            "zero_batches": 770,
+            "zero_rate": 0.77,
+            "per100_contacted": 1.3313917204077388,
+            "vs_original": {
+              "accepted_delta": -67,
+              "rescued": 0,
+              "lost": 47,
+              "paired_mc95": [
+                -0.08323130656826225,
+                -0.05076869343173777
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 784,
+              "signed": 374,
+              "delivered": 348,
+              "accepted": 270,
+              "open": 0
+            },
+            "verified": 3069,
+            "accepted_per_batch": 0.27,
+            "zero_batches": 759,
+            "zero_rate": 0.759,
+            "per100_contacted": 1.404202205117537,
+            "hours_per_batch": 11.018666666666666,
+            "hours_per_accepted": 40.809876543209874,
+            "vs_original": {
+              "accepted_delta": -73,
+              "rescued": 0,
+              "lost": 51,
+              "paired_mc95": [
+                -0.09005839096463386,
+                -0.05594160903536613
+              ]
+            }
+          }
+        },
+        "direct": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19443,
+              "new_contacts": 215,
+              "called": 4040,
+              "scoped": 1410,
+              "quoted": 795,
+              "signed": 376,
+              "delivered": 332,
+              "accepted": 254,
+              "open": 29
+            },
+            "verified": 3108,
+            "accepted_per_batch": 0.254,
+            "zero_batches": 768,
+            "zero_rate": 0.768,
+            "per100_contacted": 1.3063827598621611,
+            "vs_original": {
+              "accepted_delta": -69,
+              "rescued": 0,
+              "lost": 45,
+              "paired_mc95": [
+                -0.0856670673345233,
+                -0.052332932665476714
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -2,
+              "rescued": 5,
+              "lost": 3,
+              "paired_mc95": [
+                -0.009336269791553092,
+                0.005336269791553092
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19443,
+              "new_contacts": 215,
+              "called": 4040,
+              "scoped": 1410,
+              "quoted": 795,
+              "signed": 379,
+              "delivered": 353,
+              "accepted": 274,
+              "open": 0
+            },
+            "verified": 3108,
+            "accepted_per_batch": 0.274,
+            "zero_batches": 755,
+            "zero_rate": 0.755,
+            "per100_contacted": 1.4092475441032764,
+            "hours_per_batch": 12.282383333333334,
+            "hours_per_accepted": 44.826216545012166,
+            "vs_original": {
+              "accepted_delta": -69,
+              "rescued": 1,
+              "lost": 48,
+              "paired_mc95": [
+                -0.08612229293393019,
+                -0.051877707066069825
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 4,
+              "rescued": 6,
+              "lost": 2,
+              "paired_mc95": [
+                -0.0021962026538297893,
+                0.01019620265382979
+              ]
+            }
+          }
+        },
+        "desk": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19255,
+              "new_contacts": 27,
+              "called": 4046,
+              "scoped": 1408,
+              "quoted": 785,
+              "signed": 372,
+              "delivered": 337,
+              "accepted": 255,
+              "open": 23
+            },
+            "verified": 3069,
+            "accepted_per_batch": 0.255,
+            "zero_batches": 771,
+            "zero_rate": 0.771,
+            "per100_contacted": 1.3243313425084393,
+            "vs_original": {
+              "accepted_delta": -68,
+              "rescued": 0,
+              "lost": 48,
+              "paired_mc95": [
+                -0.08433345105062685,
+                -0.051666548949373156
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -1,
+              "rescued": 0,
+              "lost": 1,
+              "paired_mc95": [
+                -0.00296,
+                0.0009599999999999999
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19255,
+              "new_contacts": 27,
+              "called": 4046,
+              "scoped": 1408,
+              "quoted": 785,
+              "signed": 374,
+              "delivered": 348,
+              "accepted": 271,
+              "open": 0
+            },
+            "verified": 3069,
+            "accepted_per_batch": 0.271,
+            "zero_batches": 758,
+            "zero_rate": 0.758,
+            "per100_contacted": 1.4074266424305375,
+            "hours_per_batch": 11.20705,
+            "hours_per_accepted": 41.35442804428044,
+            "vs_original": {
+              "accepted_delta": -72,
+              "rescued": 1,
+              "lost": 51,
+              "paired_mc95": [
+                -0.08918696416873373,
+                -0.05481303583126626
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 1,
+              "rescued": 1,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0009599999999999999,
+                0.00296
+              ]
+            }
+          }
+        },
+        "publisher": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19300,
+              "new_contacts": 72,
+              "called": 4046,
+              "scoped": 1411,
+              "quoted": 787,
+              "signed": 373,
+              "delivered": 331,
+              "accepted": 251,
+              "open": 29
+            },
+            "verified": 3081,
+            "accepted_per_batch": 0.251,
+            "zero_batches": 774,
+            "zero_rate": 0.774,
+            "per100_contacted": 1.3005181347150259,
+            "vs_original": {
+              "accepted_delta": -72,
+              "rescued": 0,
+              "lost": 51,
+              "paired_mc95": [
+                -0.08873349800715784,
+                -0.05526650199284215
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -5,
+              "rescued": 1,
+              "lost": 5,
+              "paired_mc95": [
+                -0.010178994302177015,
+                0.00017899430217701434
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19300,
+              "new_contacts": 72,
+              "called": 4046,
+              "scoped": 1411,
+              "quoted": 787,
+              "signed": 374,
+              "delivered": 349,
+              "accepted": 272,
+              "open": 0
+            },
+            "verified": 3081,
+            "accepted_per_batch": 0.272,
+            "zero_batches": 757,
+            "zero_rate": 0.757,
+            "per100_contacted": 1.4093264248704662,
+            "hours_per_batch": 11.501033333333334,
+            "hours_per_accepted": 42.283210784313724,
+            "vs_original": {
+              "accepted_delta": -71,
+              "rescued": 0,
+              "lost": 49,
+              "paired_mc95": [
+                -0.08786432031537884,
+                -0.054135679684621144
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 2,
+              "rescued": 2,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0007704709182933338,
+                0.004770470918293334
+              ]
+            }
+          }
+        },
+        "partner": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19251,
+              "new_contacts": 23,
+              "called": 4051,
+              "scoped": 1408,
+              "quoted": 782,
+              "signed": 373,
+              "delivered": 335,
+              "accepted": 255,
+              "open": 22
+            },
+            "verified": 3074,
+            "accepted_per_batch": 0.255,
+            "zero_batches": 771,
+            "zero_rate": 0.771,
+            "per100_contacted": 1.3246065139473273,
+            "vs_original": {
+              "accepted_delta": -68,
+              "rescued": 0,
+              "lost": 48,
+              "paired_mc95": [
+                -0.08433345105062685,
+                -0.051666548949373156
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -1,
+              "rescued": 0,
+              "lost": 1,
+              "paired_mc95": [
+                -0.00296,
+                0.0009599999999999999
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19251,
+              "new_contacts": 23,
+              "called": 4051,
+              "scoped": 1408,
+              "quoted": 782,
+              "signed": 374,
+              "delivered": 348,
+              "accepted": 270,
+              "open": 0
+            },
+            "verified": 3074,
+            "accepted_per_batch": 0.27,
+            "zero_batches": 759,
+            "zero_rate": 0.759,
+            "per100_contacted": 1.402524544179523,
+            "hours_per_batch": 11.20585,
+            "hours_per_accepted": 41.50314814814815,
+            "vs_original": {
+              "accepted_delta": -73,
+              "rescued": 0,
+              "lost": 51,
+              "paired_mc95": [
+                -0.09005839096463386,
+                -0.05594160903536613
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "inbound": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19280,
+              "new_contacts": 52,
+              "called": 4048,
+              "scoped": 1407,
+              "quoted": 786,
+              "signed": 372,
+              "delivered": 336,
+              "accepted": 255,
+              "open": 21
+            },
+            "verified": 3083,
+            "accepted_per_batch": 0.255,
+            "zero_batches": 770,
+            "zero_rate": 0.77,
+            "per100_contacted": 1.3226141078838174,
+            "vs_original": {
+              "accepted_delta": -68,
+              "rescued": 0,
+              "lost": 47,
+              "paired_mc95": [
+                -0.08433345105062685,
+                -0.051666548949373156
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -1,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                -0.00296,
+                0.0009599999999999999
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19280,
+              "new_contacts": 52,
+              "called": 4048,
+              "scoped": 1407,
+              "quoted": 786,
+              "signed": 374,
+              "delivered": 348,
+              "accepted": 270,
+              "open": 0
+            },
+            "verified": 3083,
+            "accepted_per_batch": 0.27,
+            "zero_batches": 759,
+            "zero_rate": 0.759,
+            "per100_contacted": 1.400414937759336,
+            "hours_per_batch": 11.3067,
+            "hours_per_accepted": 41.876666666666665,
+            "vs_original": {
+              "accepted_delta": -73,
+              "rescued": 0,
+              "lost": 51,
+              "paired_mc95": [
+                -0.09005839096463386,
+                -0.05594160903536613
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 0,
+              "rescued": 0,
+              "lost": 0,
+              "paired_mc95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "gaps": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4116,
+              "scoped": 1437,
+              "quoted": 802,
+              "signed": 381,
+              "delivered": 344,
+              "accepted": 259,
+              "open": 22
+            },
+            "verified": 3133,
+            "accepted_per_batch": 0.259,
+            "zero_batches": 768,
+            "zero_rate": 0.768,
+            "per100_contacted": 1.3202834276392925,
+            "vs_original": {
+              "accepted_delta": -64,
+              "rescued": 0,
+              "lost": 45,
+              "paired_mc95": [
+                -0.08015924278942325,
+                -0.04784075721057675
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 3,
+              "rescued": 2,
+              "lost": 0,
+              "paired_mc95": [
+                -0.0003914196625200081,
+                0.006391419662520008
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4116,
+              "scoped": 1437,
+              "quoted": 802,
+              "signed": 382,
+              "delivered": 356,
+              "accepted": 275,
+              "open": 0
+            },
+            "verified": 3133,
+            "accepted_per_batch": 0.275,
+            "zero_batches": 755,
+            "zero_rate": 0.755,
+            "per100_contacted": 1.401845338227048,
+            "hours_per_batch": 11.59465,
+            "hours_per_accepted": 42.16236363636364,
+            "vs_original": {
+              "accepted_delta": -68,
+              "rescued": 2,
+              "lost": 49,
+              "paired_mc95": [
+                -0.08524949816043316,
+                -0.05075050183956685
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 5,
+              "rescued": 4,
+              "lost": 0,
+              "paired_mc95": [
+                0.0006260897253040172,
+                0.009373910274695984
+              ]
+            }
+          }
+        },
+        "routed": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4023,
+              "scoped": 1404,
+              "quoted": 799,
+              "signed": 374,
+              "delivered": 323,
+              "accepted": 246,
+              "open": 44
+            },
+            "verified": 3139,
+            "accepted_per_batch": 0.246,
+            "zero_batches": 775,
+            "zero_rate": 0.775,
+            "per100_contacted": 1.2540143752867412,
+            "vs_original": {
+              "accepted_delta": -77,
+              "rescued": 0,
+              "lost": 52,
+              "paired_mc95": [
+                -0.09465655990581709,
+                -0.0593434400941829
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -10,
+              "rescued": 5,
+              "lost": 10,
+              "paired_mc95": [
+                -0.019979831513459383,
+                -2.016848654061605e-05
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4023,
+              "scoped": 1404,
+              "quoted": 799,
+              "signed": 379,
+              "delivered": 354,
+              "accepted": 277,
+              "open": 0
+            },
+            "verified": 3139,
+            "accepted_per_batch": 0.277,
+            "zero_batches": 753,
+            "zero_rate": 0.753,
+            "per100_contacted": 1.4120405770505173,
+            "hours_per_batch": 13.42835,
+            "hours_per_accepted": 48.47779783393502,
+            "vs_original": {
+              "accepted_delta": -66,
+              "rescued": 2,
+              "lost": 47,
+              "paired_mc95": [
+                -0.08327934507341543,
+                -0.048720654926584575
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 7,
+              "rescued": 8,
+              "lost": 2,
+              "paired_mc95": [
+                -0.0005824306693074915,
+                0.014582430669307492
+              ]
+            }
+          }
+        },
+        "terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1292,
+              "quoted": 680,
+              "signed": 302,
+              "delivered": 271,
+              "accepted": 206,
+              "open": 17
+            },
+            "verified": 3069,
+            "accepted_per_batch": 0.206,
+            "zero_batches": 812,
+            "zero_rate": 0.812,
+            "per100_contacted": 1.0713542750156022,
+            "vs_original": {
+              "accepted_delta": -117,
+              "rescued": 0,
+              "lost": 89,
+              "paired_mc95": [
+                -0.13859849143881195,
+                -0.09540150856118808
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -50,
+              "rescued": 0,
+              "lost": 42,
+              "paired_mc95": [
+                -0.0637967224205443,
+                -0.03620327757945571
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1292,
+              "quoted": 680,
+              "signed": 303,
+              "delivered": 280,
+              "accepted": 218,
+              "open": 0
+            },
+            "verified": 3069,
+            "accepted_per_batch": 0.218,
+            "zero_batches": 801,
+            "zero_rate": 0.801,
+            "per100_contacted": 1.133763261909715,
+            "hours_per_batch": 11.420666666666667,
+            "hours_per_accepted": 52.38837920489296,
+            "vs_original": {
+              "accepted_delta": -125,
+              "rescued": 0,
+              "lost": 93,
+              "paired_mc95": [
+                -0.14730480899950738,
+                -0.10269519100049264
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -52,
+              "rescued": 0,
+              "lost": 42,
+              "paired_mc95": [
+                -0.06604478442588456,
+                -0.037955215574115436
+              ]
+            }
+          }
+        },
+        "gap_terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4116,
+              "scoped": 1318,
+              "quoted": 695,
+              "signed": 306,
+              "delivered": 275,
+              "accepted": 207,
+              "open": 18
+            },
+            "verified": 3133,
+            "accepted_per_batch": 0.207,
+            "zero_batches": 811,
+            "zero_rate": 0.811,
+            "per100_contacted": 1.055207218229087,
+            "vs_original": {
+              "accepted_delta": -116,
+              "rescued": 0,
+              "lost": 88,
+              "paired_mc95": [
+                -0.1375301039425214,
+                -0.0944698960574786
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -49,
+              "rescued": 1,
+              "lost": 42,
+              "paired_mc95": [
+                -0.06294903918175349,
+                -0.03505096081824651
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4116,
+              "scoped": 1318,
+              "quoted": 695,
+              "signed": 307,
+              "delivered": 284,
+              "accepted": 220,
+              "open": 0
+            },
+            "verified": 3133,
+            "accepted_per_batch": 0.22,
+            "zero_batches": 799,
+            "zero_rate": 0.799,
+            "per100_contacted": 1.1214762705816383,
+            "hours_per_batch": 11.99915,
+            "hours_per_accepted": 54.54159090909091,
+            "vs_original": {
+              "accepted_delta": -123,
+              "rescued": 1,
+              "lost": 92,
+              "paired_mc95": [
+                -0.1453475243695011,
+                -0.1006524756304989
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -50,
+              "rescued": 2,
+              "lost": 42,
+              "paired_mc95": [
+                -0.06434333752413751,
+                -0.03565666247586249
+              ]
+            }
+          }
+        },
+        "combined": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4023,
+              "scoped": 1287,
+              "quoted": 697,
+              "signed": 302,
+              "delivered": 258,
+              "accepted": 195,
+              "open": 38
+            },
+            "verified": 3139,
+            "accepted_per_batch": 0.195,
+            "zero_batches": 817,
+            "zero_rate": 0.817,
+            "per100_contacted": 0.9940357852882704,
+            "vs_original": {
+              "accepted_delta": -128,
+              "rescued": 0,
+              "lost": 94,
+              "paired_mc95": [
+                -0.15049715865943403,
+                -0.10550284134056596
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -61,
+              "rescued": 3,
+              "lost": 50,
+              "paired_mc95": [
+                -0.0773220285202243,
+                -0.04467797147977571
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19617,
+              "new_contacts": 389,
+              "called": 4023,
+              "scoped": 1287,
+              "quoted": 697,
+              "signed": 305,
+              "delivered": 283,
+              "accepted": 222,
+              "open": 0
+            },
+            "verified": 3139,
+            "accepted_per_batch": 0.222,
+            "zero_batches": 797,
+            "zero_rate": 0.797,
+            "per100_contacted": 1.1316715094051077,
+            "hours_per_batch": 13.824266666666666,
+            "hours_per_accepted": 62.27147147147147,
+            "vs_original": {
+              "accepted_delta": -121,
+              "rescued": 1,
+              "lost": 90,
+              "paired_mc95": [
+                -0.14338947124929088,
+                -0.09861052875070912
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": -48,
+              "rescued": 5,
+              "lost": 43,
+              "paired_mc95": [
+                -0.06340287642624592,
+                -0.032597123573754085
+              ]
+            }
+          }
+        }
+      }
+    },
+    "strong": {
+      "assumptions": {
+        "label": "Strong opt-in demand",
+        "availability": 0.55,
+        "response": 0.41,
+        "scope_delta": 0.12,
+        "quote_delta": 0.1,
+        "buyer_delta": 0.08,
+        "receipt": 0.9,
+        "extra_days": 3
+      },
+      "options": {
+        "legacy": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 485,
+              "delivered": 433,
+              "accepted": 323,
+              "open": 35
+            },
+            "verified": null,
+            "accepted_per_batch": 0.323,
+            "zero_batches": 723,
+            "zero_rate": 0.723,
+            "per100_contacted": 1.6798418972332017
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 1036,
+              "signed": 487,
+              "delivered": 455,
+              "accepted": 343,
+              "open": 0
+            },
+            "verified": null,
+            "accepted_per_batch": 0.343,
+            "zero_batches": 708,
+            "zero_rate": 0.708,
+            "per100_contacted": 1.783856875390056,
+            "hours_per_batch": 10.699266666666666,
+            "hours_per_accepted": 31.193197278911565
+          }
+        },
+        "tracked": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 439,
+              "delivered": 390,
+              "accepted": 294,
+              "open": 29
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.294,
+            "zero_batches": 745,
+            "zero_rate": 0.745,
+            "per100_contacted": 1.5290201789057625,
+            "vs_original": {
+              "accepted_delta": -29,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03940595494408362,
+                -0.018594045055916386
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1410,
+              "quoted": 942,
+              "signed": 440,
+              "delivered": 408,
+              "accepted": 313,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.313,
+            "zero_batches": 730,
+            "zero_rate": 0.73,
+            "per100_contacted": 1.6278344081547742,
+            "hours_per_batch": 11.31775,
+            "hours_per_accepted": 36.15894568690096,
+            "vs_original": {
+              "accepted_delta": -30,
+              "rescued": 0,
+              "lost": 22,
+              "paired_mc95": [
+                -0.040578396025034345,
+                -0.019421603974965652
+              ]
+            }
+          }
+        },
+        "direct": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20008,
+              "new_contacts": 780,
+              "called": 5181,
+              "scoped": 1844,
+              "quoted": 1290,
+              "signed": 596,
+              "delivered": 523,
+              "accepted": 388,
+              "open": 47
+            },
+            "verified": 4874,
+            "accepted_per_batch": 0.388,
+            "zero_batches": 670,
+            "zero_rate": 0.67,
+            "per100_contacted": 1.9392243102758897,
+            "vs_original": {
+              "accepted_delta": 65,
+              "rescued": 68,
+              "lost": 15,
+              "paired_mc95": [
+                0.0443607359816485,
+                0.08563926401835151
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 94,
+              "rescued": 75,
+              "lost": 0,
+              "paired_mc95": [
+                0.0748702333947753,
+                0.1131297666052247
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20008,
+              "new_contacts": 780,
+              "called": 5181,
+              "scoped": 1844,
+              "quoted": 1290,
+              "signed": 601,
+              "delivered": 554,
+              "accepted": 423,
+              "open": 0
+            },
+            "verified": 4874,
+            "accepted_per_batch": 0.423,
+            "zero_batches": 648,
+            "zero_rate": 0.648,
+            "per100_contacted": 2.114154338264694,
+            "hours_per_batch": 14.427416666666666,
+            "hours_per_accepted": 34.10736800630418,
+            "vs_original": {
+              "accepted_delta": 80,
+              "rescued": 74,
+              "lost": 14,
+              "paired_mc95": [
+                0.058198691391178906,
+                0.1018013086088211
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 110,
+              "rescued": 82,
+              "lost": 0,
+              "paired_mc95": [
+                0.08963032735747667,
+                0.13036967264252333
+              ]
+            }
+          }
+        },
+        "desk": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19344,
+              "new_contacts": 116,
+              "called": 4218,
+              "scoped": 1505,
+              "quoted": 1007,
+              "signed": 468,
+              "delivered": 414,
+              "accepted": 312,
+              "open": 32
+            },
+            "verified": 3829,
+            "accepted_per_batch": 0.312,
+            "zero_batches": 733,
+            "zero_rate": 0.733,
+            "per100_contacted": 1.6129032258064515,
+            "vs_original": {
+              "accepted_delta": -11,
+              "rescued": 12,
+              "lost": 22,
+              "paired_mc95": [
+                -0.024426490123522118,
+                0.0024264901235221212
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 18,
+              "rescued": 12,
+              "lost": 0,
+              "paired_mc95": [
+                0.009755480990761576,
+                0.026244519009238423
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19344,
+              "new_contacts": 116,
+              "called": 4218,
+              "scoped": 1505,
+              "quoted": 1007,
+              "signed": 470,
+              "delivered": 434,
+              "accepted": 333,
+              "open": 0
+            },
+            "verified": 3829,
+            "accepted_per_batch": 0.333,
+            "zero_batches": 717,
+            "zero_rate": 0.717,
+            "per100_contacted": 1.7214640198511166,
+            "hours_per_batch": 11.8337,
+            "hours_per_accepted": 35.536636636636636,
+            "vs_original": {
+              "accepted_delta": -10,
+              "rescued": 13,
+              "lost": 22,
+              "paired_mc95": [
+                -0.02385235459146667,
+                0.0038523545914666696
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 20,
+              "rescued": 13,
+              "lost": 0,
+              "paired_mc95": [
+                0.011318368198850475,
+                0.028681631801149528
+              ]
+            }
+          }
+        },
+        "publisher": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19524,
+              "new_contacts": 296,
+              "called": 4454,
+              "scoped": 1547,
+              "quoted": 1050,
+              "signed": 490,
+              "delivered": 437,
+              "accepted": 325,
+              "open": 34
+            },
+            "verified": 4084,
+            "accepted_per_batch": 0.325,
+            "zero_batches": 724,
+            "zero_rate": 0.724,
+            "per100_contacted": 1.6646179061667692,
+            "vs_original": {
+              "accepted_delta": 2,
+              "rescued": 22,
+              "lost": 23,
+              "paired_mc95": [
+                -0.01318918513103797,
+                0.017189185131037968
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 31,
+              "rescued": 23,
+              "lost": 2,
+              "paired_mc95": [
+                0.019559059587712313,
+                0.04244094041228769
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19524,
+              "new_contacts": 296,
+              "called": 4454,
+              "scoped": 1547,
+              "quoted": 1050,
+              "signed": 491,
+              "delivered": 458,
+              "accepted": 347,
+              "open": 0
+            },
+            "verified": 4084,
+            "accepted_per_batch": 0.347,
+            "zero_batches": 706,
+            "zero_rate": 0.706,
+            "per100_contacted": 1.777299733661135,
+            "hours_per_batch": 12.423466666666666,
+            "hours_per_accepted": 35.80249759846301,
+            "vs_original": {
+              "accepted_delta": 4,
+              "rescued": 23,
+              "lost": 21,
+              "paired_mc95": [
+                -0.011187666035293233,
+                0.019187666035293233
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 34,
+              "rescued": 24,
+              "lost": 0,
+              "paired_mc95": [
+                0.022761681166197048,
+                0.04523831883380296
+              ]
+            }
+          }
+        },
+        "partner": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19328,
+              "new_contacts": 100,
+              "called": 4216,
+              "scoped": 1447,
+              "quoted": 968,
+              "signed": 450,
+              "delivered": 396,
+              "accepted": 298,
+              "open": 32
+            },
+            "verified": 3835,
+            "accepted_per_batch": 0.298,
+            "zero_batches": 742,
+            "zero_rate": 0.742,
+            "per100_contacted": 1.5418046357615893,
+            "vs_original": {
+              "accepted_delta": -25,
+              "rescued": 3,
+              "lost": 22,
+              "paired_mc95": [
+                -0.03580765494477897,
+                -0.014192345055221028
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 4,
+              "rescued": 3,
+              "lost": 0,
+              "paired_mc95": [
+                8.589031136649675e-05,
+                0.007914109688633503
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19328,
+              "new_contacts": 100,
+              "called": 4216,
+              "scoped": 1447,
+              "quoted": 968,
+              "signed": 452,
+              "delivered": 418,
+              "accepted": 320,
+              "open": 0
+            },
+            "verified": 3835,
+            "accepted_per_batch": 0.32,
+            "zero_batches": 724,
+            "zero_rate": 0.724,
+            "per100_contacted": 1.6556291390728477,
+            "hours_per_batch": 11.717683333333333,
+            "hours_per_accepted": 36.61776041666667,
+            "vs_original": {
+              "accepted_delta": -23,
+              "rescued": 5,
+              "lost": 21,
+              "paired_mc95": [
+                -0.034174321413806705,
+                -0.011825678586193296
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 7,
+              "rescued": 6,
+              "lost": 0,
+              "paired_mc95": [
+                0.0018299234733621895,
+                0.012170076526637812
+              ]
+            }
+          }
+        },
+        "inbound": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19426,
+              "new_contacts": 198,
+              "called": 4333,
+              "scoped": 1491,
+              "quoted": 1006,
+              "signed": 461,
+              "delivered": 411,
+              "accepted": 309,
+              "open": 30
+            },
+            "verified": 3958,
+            "accepted_per_batch": 0.309,
+            "zero_batches": 733,
+            "zero_rate": 0.733,
+            "per100_contacted": 1.590651703901987,
+            "vs_original": {
+              "accepted_delta": -14,
+              "rescued": 11,
+              "lost": 21,
+              "paired_mc95": [
+                -0.026978670667379318,
+                -0.0010213293326206824
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 15,
+              "rescued": 12,
+              "lost": 0,
+              "paired_mc95": [
+                0.00696835338505563,
+                0.02303164661494437
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19426,
+              "new_contacts": 198,
+              "called": 4333,
+              "scoped": 1491,
+              "quoted": 1006,
+              "signed": 462,
+              "delivered": 429,
+              "accepted": 329,
+              "open": 0
+            },
+            "verified": 3958,
+            "accepted_per_batch": 0.329,
+            "zero_batches": 718,
+            "zero_rate": 0.718,
+            "per100_contacted": 1.6936065067435395,
+            "hours_per_batch": 12.004783333333334,
+            "hours_per_accepted": 36.4887031408308,
+            "vs_original": {
+              "accepted_delta": -14,
+              "rescued": 11,
+              "lost": 21,
+              "paired_mc95": [
+                -0.026978670667379318,
+                -0.0010213293326206824
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 16,
+              "rescued": 12,
+              "lost": 0,
+              "paired_mc95": [
+                0.00821908147497398,
+                0.02378091852502602
+              ]
+            }
+          }
+        },
+        "gaps": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 4693,
+              "scoped": 1661,
+              "quoted": 1118,
+              "signed": 502,
+              "delivered": 443,
+              "accepted": 330,
+              "open": 35
+            },
+            "verified": 4295,
+            "accepted_per_batch": 0.33,
+            "zero_batches": 719,
+            "zero_rate": 0.719,
+            "per100_contacted": 1.5928178395598032,
+            "vs_original": {
+              "accepted_delta": 7,
+              "rescued": 26,
+              "lost": 22,
+              "paired_mc95": [
+                -0.008803971878206036,
+                0.022803971878206035
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 36,
+              "rescued": 26,
+              "lost": 0,
+              "paired_mc95": [
+                0.024447842680315558,
+                0.047552157319684436
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 4693,
+              "scoped": 1661,
+              "quoted": 1118,
+              "signed": 503,
+              "delivered": 465,
+              "accepted": 354,
+              "open": 0
+            },
+            "verified": 4295,
+            "accepted_per_batch": 0.354,
+            "zero_batches": 700,
+            "zero_rate": 0.7,
+            "per100_contacted": 1.7086591369823343,
+            "hours_per_batch": 12.992716666666666,
+            "hours_per_accepted": 36.70258945386064,
+            "vs_original": {
+              "accepted_delta": 11,
+              "rescued": 30,
+              "lost": 22,
+              "paired_mc95": [
+                -0.005509431478028785,
+                0.027509431478028784
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 41,
+              "rescued": 30,
+              "lost": 0,
+              "paired_mc95": [
+                0.028703696918607226,
+                0.05329630308139278
+              ]
+            }
+          }
+        },
+        "routed": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 6194,
+              "scoped": 2194,
+              "quoted": 1553,
+              "signed": 709,
+              "delivered": 621,
+              "accepted": 456,
+              "open": 59
+            },
+            "verified": 5964,
+            "accepted_per_batch": 0.456,
+            "zero_batches": 630,
+            "zero_rate": 0.63,
+            "per100_contacted": 2.2009846510280915,
+            "vs_original": {
+              "accepted_delta": 133,
+              "rescued": 109,
+              "lost": 16,
+              "paired_mc95": [
+                0.10674108402335947,
+                0.15925891597664055
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 162,
+              "rescued": 117,
+              "lost": 2,
+              "paired_mc95": [
+                0.136601249122326,
+                0.18739875087767402
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 6194,
+              "scoped": 2194,
+              "quoted": 1553,
+              "signed": 716,
+              "delivered": 661,
+              "accepted": 500,
+              "open": 0
+            },
+            "verified": 5964,
+            "accepted_per_batch": 0.5,
+            "zero_batches": 602,
+            "zero_rate": 0.602,
+            "per100_contacted": 2.4133603629693985,
+            "hours_per_batch": 17.13605,
+            "hours_per_accepted": 34.2721,
+            "vs_original": {
+              "accepted_delta": 157,
+              "rescued": 118,
+              "lost": 12,
+              "paired_mc95": [
+                0.12994479003988352,
+                0.18405520996011648
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 187,
+              "rescued": 128,
+              "lost": 0,
+              "paired_mc95": [
+                0.16068841720859445,
+                0.21331158279140555
+              ]
+            }
+          }
+        },
+        "terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1677,
+              "quoted": 1258,
+              "signed": 659,
+              "delivered": 584,
+              "accepted": 431,
+              "open": 40
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.431,
+            "zero_batches": 641,
+            "zero_rate": 0.641,
+            "per100_contacted": 2.241522779280216,
+            "vs_original": {
+              "accepted_delta": 108,
+              "rescued": 99,
+              "lost": 17,
+              "paired_mc95": [
+                0.08316930647482956,
+                0.13283069352517043
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 137,
+              "rescued": 104,
+              "lost": 0,
+              "paired_mc95": [
+                0.11428044922126349,
+                0.15971955077873654
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 19228,
+              "new_contacts": 0,
+              "called": 4052,
+              "scoped": 1677,
+              "quoted": 1258,
+              "signed": 661,
+              "delivered": 608,
+              "accepted": 457,
+              "open": 0
+            },
+            "verified": 3654,
+            "accepted_per_batch": 0.457,
+            "zero_batches": 623,
+            "zero_rate": 0.623,
+            "per100_contacted": 2.3767422508841274,
+            "hours_per_batch": 12.773333333333333,
+            "hours_per_accepted": 27.950401167031362,
+            "vs_original": {
+              "accepted_delta": 114,
+              "rescued": 102,
+              "lost": 17,
+              "paired_mc95": [
+                0.08835654951156235,
+                0.13964345048843765
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 144,
+              "rescued": 107,
+              "lost": 0,
+              "paired_mc95": [
+                0.1203651785031664,
+                0.16763482149683356
+              ]
+            }
+          }
+        },
+        "gap_terms": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 4693,
+              "scoped": 1962,
+              "quoted": 1489,
+              "signed": 765,
+              "delivered": 671,
+              "accepted": 492,
+              "open": 47
+            },
+            "verified": 4295,
+            "accepted_per_batch": 0.492,
+            "zero_batches": 609,
+            "zero_rate": 0.609,
+            "per100_contacted": 2.3747465971618884,
+            "vs_original": {
+              "accepted_delta": 169,
+              "rescued": 131,
+              "lost": 17,
+              "paired_mc95": [
+                0.13923188613628668,
+                0.19876811386371335
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 198,
+              "rescued": 136,
+              "lost": 0,
+              "paired_mc95": [
+                0.17021241169760026,
+                0.22578758830239976
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 4693,
+              "scoped": 1962,
+              "quoted": 1489,
+              "signed": 767,
+              "delivered": 700,
+              "accepted": 524,
+              "open": 0
+            },
+            "verified": 4295,
+            "accepted_per_batch": 0.524,
+            "zero_batches": 587,
+            "zero_rate": 0.587,
+            "per100_contacted": 2.5292016603919296,
+            "hours_per_batch": 14.685133333333333,
+            "hours_per_accepted": 28.025063613231552,
+            "vs_original": {
+              "accepted_delta": 181,
+              "rescued": 138,
+              "lost": 17,
+              "paired_mc95": [
+                0.1502282817990116,
+                0.2117717182009884
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 211,
+              "rescued": 143,
+              "lost": 0,
+              "paired_mc95": [
+                0.1821476485432368,
+                0.23985235145676317
+              ]
+            }
+          }
+        },
+        "combined": {
+          "180": {
+            "day": 180,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 6194,
+              "scoped": 2590,
+              "quoted": 2072,
+              "signed": 1072,
+              "delivered": 934,
+              "accepted": 676,
+              "open": 82
+            },
+            "verified": 5964,
+            "accepted_per_batch": 0.676,
+            "zero_batches": 498,
+            "zero_rate": 0.498,
+            "per100_contacted": 3.262863210734627,
+            "vs_original": {
+              "accepted_delta": 353,
+              "rescued": 235,
+              "lost": 10,
+              "paired_mc95": [
+                0.3145532235392846,
+                0.39144677646071535
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 382,
+              "rescued": 249,
+              "lost": 2,
+              "paired_mc95": [
+                0.34397133000825114,
+                0.42002866999174887
+              ]
+            }
+          },
+          "365": {
+            "day": 365,
+            "counts": {
+              "contacted": 20718,
+              "new_contacts": 1490,
+              "called": 6194,
+              "scoped": 2590,
+              "quoted": 2072,
+              "signed": 1081,
+              "delivered": 988,
+              "accepted": 735,
+              "open": 0
+            },
+            "verified": 5964,
+            "accepted_per_batch": 0.735,
+            "zero_batches": 466,
+            "zero_rate": 0.466,
+            "per100_contacted": 3.547639733565016,
+            "hours_per_batch": 19.417716666666667,
+            "hours_per_accepted": 26.418662131519273,
+            "vs_original": {
+              "accepted_delta": 392,
+              "rescued": 249,
+              "lost": 7,
+              "paired_mc95": [
+                0.35218021103530067,
+                0.43181978896469936
+              ]
+            },
+            "vs_tracked": {
+              "accepted_delta": 422,
+              "rescued": 264,
+              "lost": 0,
+              "paired_mc95": [
+                0.3824914207616443,
+                0.4615085792383557
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "assumptions": {
+    "permission": 0.7,
+    "check_minutes": 6,
+    "authority_review_minutes": 12,
+    "terms_minutes": 10,
+    "reference_response": 0.21
+  }
+}

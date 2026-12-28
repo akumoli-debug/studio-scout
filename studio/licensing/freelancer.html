@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Studio Scout · Freelance partners</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#123136;--muted:#496461;--green:#00644d;--line:#d8e4dc;--mint:#e0f1e8;--cream:#fff1dc;--umber:#853e0a}
+body{margin:0;background:#f3f6f3;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{margin:auto;width:min(1130px,93%)}.row,.brand,nav,.control{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.row{justify-content:space-between}
+header{background:var(--ink);color:white;padding:15px 0}.brand{font-size:19px;font-weight:710;letter-spacing:-.04em;gap:9px}
+nav{gap:22px}a{color:var(--green);text-underline-offset:4px}nav a{color:white;text-decoration:none;font-size:14px;font-weight:570}a:hover{text-decoration:underline}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.18;text-wrap:balance}
+h1{font-size:clamp(30px,3.65vw,44px);font-weight:680;margin:5px 0 8px}h2{font-size:23px}h3{font-size:18px}
+.intro{padding:27px 0 19px}.intro p,.note,footer{color:var(--muted)}footer,.note{font-size:13px}
+.eyebrow,dt{color:var(--green);font-weight:710;letter-spacing:.09em;text-transform:uppercase;font-size:11.5px}header .eyebrow,.compare dt{color:#b6efd6}
+section{margin-bottom:19px;scroll-margin-top:15px}.panel{min-width:0;background:white;border:1px solid var(--line);padding:19px 22px;border-radius:13px;overflow-wrap:anywhere}
+label,summary{font-size:14px;font-weight:650}.control{gap:9px;max-width:100%}summary{color:var(--green);cursor:pointer}
+select{color:var(--ink);background:white;border:1px solid #a6b9af;border-radius:7px;cursor:pointer;font:inherit;font-size:14px;padding:9px 11px;max-width:min(355px,100%);min-height:42px;text-overflow:ellipsis}
+:focus-visible{outline:3px solid #d5781d;outline-offset:3px}
+.panel p,.panel details,.intro .note{margin-top:9px}
+.scroll{overflow-x:auto;max-width:100%;margin:12px 0 5px}table{width:100%;text-align:right;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 12px;border-bottom:1px solid #e1eae3;line-height:1.32;vertical-align:middle}td{white-space:nowrap}
+th:first-child{text-align:left;min-width:128px}thead th{font-size:12px;font-weight:650;background:#f1f6f3;color:var(--muted)}
+tbody th{font-weight:570}tbody tr:last-child>*{border:0}tr.selected{background:var(--mint)}tr.reference{background:#f8faf9}
+#metrics td:nth-child(2),#metrics td:nth-child(3){font-size:17px;font-weight:690}
+.track{height:4px;margin:5px 0 0;background:#c7d9d0;display:block;border-radius:6px;min-width:110px}.track i{display:block;height:100%;background:#197159;border-radius:6px}
+#metrics td:nth-child(3) .track i{background:#ad6627}
+.compare{background:var(--ink);padding:16px 20px;border-radius:10px;color:#fff;margin-top:14px}
+.compare select{background:#f5fcf8}.compare p{font-size:14px;color:#e2efe8}.compare dl{margin-top:13px;display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.compare dl>div{border-left:1px solid #57716f;padding-left:15px}
+.compare dd{font-size:24px;letter-spacing:-.03em;font-weight:660}
+.compare p:last-child{border-top:1px solid #466767;padding-top:10px}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:14px 0 0}
+.roles article{padding:14px 16px;background:#eff6f2;border-radius:9px;font-size:14px}.roles h3{margin-top:4px}
+.roles article:last-child{background:#f7f3e9}.roles article:last-child .eyebrow{color:var(--umber)}
+.case{display:grid;grid-template-columns:1fr 1.55fr;gap:20px;border-top:1px solid var(--line);margin-top:16px;padding-top:16px}
+.case>div{min-width:0}.case select{width:100%;display:block;margin-top:6px}.case p{margin-top:5px}
+#reason{color:var(--umber)}.alert{border-radius:8px;background:var(--cream);padding:11px 14px;color:var(--umber);font-size:14px}
+footer{padding:4px 0 24px}
+@media(max-width:850px){.panel{padding:15px}.roles{grid-template-columns:1fr}.compare dl{grid-template-columns:1fr 1fr}th,td{padding:9px 8px}table{min-width:690px}.case{grid-template-columns:1fr;gap:10px}}
+@media(max-width:625px){nav{order:3;width:100%;justify-content:space-between;gap:8px}nav a{font-size:13px}
+.control{width:100%;gap:5px}select,.case select{width:100%;max-width:100%}.panel{padding:13px}.compare{padding:13px}h2{font-size:21px}
+.compare dd{font-size:21px}.compare dt{font-size:11px}.compare dl>div{padding-left:9px}.intro{padding:20px 0 14px}header .eyebrow{font-size:10px}}
+@media print{body{background:white}.wrap{width:100%}nav,footer{display:none}.panel,.compare{break-inside:avoid}
+header,.compare,.compare p,.compare dt,header .eyebrow{background:white;color:var(--ink)}.scroll{overflow:visible}table{min-width:0}th,td{padding:5px;font-size:10px}.track{min-width:0}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap row">
+ <div class="brand"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="16" cy="16" r="14.4" stroke="#91d8bd" stroke-width="1.7"/><path d="M24 7 18 18 8 25 13 14z" fill="#a3f4cf"/><circle cx="16" cy="16" r="2" fill="#102f33"/></svg>Studio Scout</div>
+ <nav aria-label="Report"><a href="#results">Comparison</a><a href="#roles">Freelancer roles</a><a href="../INTAKE.md">Review guide</a></nav>
+ <span class="eyebrow">Offline · Synthetic</span>
+</div></header>
+<main class="wrap">
+ <noscript>Enable local JavaScript to inspect this offline simulation.</noscript>
+ <div class="intro">
+  <div class="eyebrow">Game licensing study · Independent prototype</div>
+  <h1>Can freelancers help studios deliver licensed work?</h1>
+  <p id="sample"></p>
+  <p class="note">All outcomes and labor estimates are simulated. No studio or freelancer was contacted.</p>
+ </div>
+ <section class="panel" id="results">
+  <div class="row">
+   <h2>Deliveries and operator time</h2>
+   <div class="control"><label for="scenario">Scenario</label><select id="scenario"></select></div>
+  </div>
+  <p id="assumptions" aria-live="polite"></p>
+  <div class="scroll" role="region" aria-label="Annual results" tabindex="0">
+   <table aria-label="Accepted deliveries and hours through day 365" aria-describedby="explain">
+    <thead><tr><th scope="col">Route</th><th scope="col">Accepted per 100<br>studios contacted</th><th scope="col">Operator hours<br>per delivery</th><th scope="col">Freelancer hours<br>per delivery</th><th scope="col">Combined hours<br>per delivery</th><th scope="col">Accepted per<br>100 assigned</th><th scope="col">Accepted<br>per batch</th></tr></thead>
+    <tbody id="metrics"></tbody>
+   </table>
+  </div>
+  <p class="note" id="explain">Through day 365. Each studio counts once per batch. Extra referrals never displace direct work in this model. Check combined hours to see whether work shifted to freelancers. Bars compare values within each column. A dash means the rate is undefined.</p>
+  <div class="compare">
+   <div class="row"><h3 id="against"></h3><div class="control"><label for="route">Inspect</label><select id="route"></select></div></div>
+   <div aria-live="polite" aria-atomic="true">
+    <p id="strategy"></p><dl id="comparison"></dl><p id="interpret"></p><p id="screening"></p>
+   </div>
+  </div>
+  <details open>
+   <summary>See how cases progress through the year</summary>
+   <div class="scroll" role="region" aria-label="Milestones per batch" tabindex="0">
+    <table aria-label="Simulated mean counts per batch" aria-describedby="stages-note">
+     <thead><tr><th scope="col">Route</th><th scope="col">Assigned</th><th scope="col">Contacted</th><th scope="col">Introduced</th><th scope="col">Helper cases</th><th scope="col">Quotes</th><th scope="col">Signed</th><th scope="col">Open day 180</th><th scope="col">Day 60</th><th scope="col">Day 180</th><th scope="col">Day 365</th></tr></thead>
+     <tbody id="stages"></tbody>
+    </table>
+   </div>
+   <p class="note" id="stages-note">The last three columns count cumulative accepted deliveries. A quote or signature alone earns no acceptance credit. Open cases remain unresolved at the stated cutoff.</p>
+  </details>
+ </section>
+ <section id="roles" class="panel">
+  <div class="row"><h2>Which role fits the work?</h2><a href="../INTAKE.md">Intake checklist</a></div>
+  <div class="roles">
+   <article><div class="eyebrow">01 · Introduction</div><h3>Independent producer</h3><p>A freelance producer knows the release owner. Verify permission from both sides and review the referral arrangement, fees and conflicts. Check for a prior studio contact before considering one introduction.</p></article>
+   <article><div class="eyebrow">02 · Preparation</div><h3>QA or technical artist</h3><p>With studio authorization, a specialist can explain how to count matched revisions using a blank worksheet. The studio checks its own systems. The helper receives no client files, credentials or project access.</p></article>
+   <article><div class="eyebrow">03 · Separate review</div><h3>Independent creator</h3><p>An artist may propose original work they control under a separate buyer brief. Keep it outside these studio totals. A portfolio sample or client commission cannot qualify as an independent offer here.</p></article>
+  </div>
+  <div class="case">
+   <div><label for="case">Review an invented intake example</label><select id="case"></select></div>
+   <div aria-live="polite" aria-atomic="true"><div class="eyebrow" id="status"></div><p id="story"></p><p id="reason"></p><p id="next"></p></div>
+  </div>
+  <p class="alert">Human review is required for contact, authority, permitted use, terms, technical evidence and final acceptance. This report grants no access, sends nothing and cannot commit funds.</p>
+ </section>
+</main>
+<footer class="wrap row"><span id="footer"></span><a href="../README.md">Assumptions and methods</a><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="study">__FREELANCER_DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const {runs,seed,total,eligible,examples,worlds}=JSON.parse(el("study").textContent);
+const fmt=(n,k=2)=>Number.isFinite(n)?n.toLocaleString("en-US",{minimumFractionDigits:k,maximumFractionDigits:k}):"—";
+const signed=n=>Number.isFinite(n)?(n>0?"+":"")+fmt(n,3):"—";
+const clean=s=>String(s||"").replaceAll("_"," ");
+function add(parent,tag,text="",cls=""){
+ const node=document.createElement(tag);
+ node.textContent=text;
+ if(cls)node.className=cls;
+ parent.appendChild(node);
+ return node;
+}
+function option(id,index,label){add(el(id),"option",label).value=String(index)}
+function stat(name,value){
+ const item=add(el("comparison"),"div");
+ add(item,"dt",name);add(item,"dd",value);
+}
+function row(body,item,active){
+ const line=add(el(body),"tr","",active?"selected":item===current()[0]?"reference":"");
+ add(line,"th",item.label).scope="row";
+ return line;
+}
+function current(){return worlds[Number(el("scenario").value)].rows}
+function compare(){
+ const rows=current(),base=rows[0],chosen=rows[Number(el("route").value)];
+ const columns=["per100_contacted","hours_per_delivery","partner_hours_per_delivery","combined_hours_per_delivery","per100_assigned","accepted"];
+ const peaks=columns.map(k=>Math.max(0,...rows.map(r=>Number.isFinite(r[k])?r[k]:0)));
+ for(const id of ["metrics","stages","comparison"])el(id).textContent="";
+ for(const r of rows){
+  const line=row("metrics",r,r===chosen);
+  columns.forEach((key,i)=>{
+   const value=r[key],td=add(line,"td",fmt(value,key==="accepted"?3:2));
+   if(i<2&&Number.isFinite(value)&&peaks[i]>0){
+    const bar=add(td,"span","","track");
+    bar.setAttribute("aria-hidden","true");
+    add(bar,"i").style.width=100*value/peaks[i]+"%";
+   }
+  });
+  const flow=row("stages",r,r===chosen);
+  for(const key of ["assigned","contacted","introduced","helpers","quotes","signed","open180","accepted60","accepted180","accepted"])add(flow,"td",fmt(r[key],3));
+ }
+ el("against").textContent="Compared with "+base.label;
+ el("strategy").textContent=chosen.detail;
+ stat("Extra deliveries",signed(chosen.additional));
+ stat("Break-even change",signed(chosen.needed));
+ stat("Operator hours",fmt(chosen.operator_hours));
+ stat("Studios contacted",fmt(chosen.contacted));
+ let explanation="Break-even needs a baseline with an accepted delivery and known operator time.";
+ if(Number.isFinite(chosen.needed)&&Number.isFinite(chosen.additional)){
+  const delta=chosen.additional-chosen.needed;
+  const verdict=Math.abs(delta)<.0005?"within rounding of":delta>0?"above":"below";
+  explanation="Per batch, the delivery change is "+verdict+" the threshold for matching baseline operator hours per delivery. Freelancer time is shown separately.";
+ }
+ el("interpret").textContent=explanation;
+ const assumptions=worlds[Number(el("scenario").value)].assumptions;
+ let screen="Per 100 operator hours the model yields "+fmt(chosen.accepted_per_100_operator_hours)+" accepted deliveries, compared with "+fmt(base.accepted_per_100_operator_hours)+" for direct.";
+ if(Number.isFinite(chosen.check_limit_minutes)){
+   screen+=" Each referral check takes "+fmt(assumptions.referral_check_minutes,0)+" minutes. ";
+   screen+=chosen.check_limit_minutes<0?"Even free screening would miss the operator time target.":"To match direct productivity at this yield, checks could take at most "+fmt(chosen.check_limit_minutes,1)+" minutes on average.";
+ }
+ if(chosen.id==="inbound")screen+=" We assume half of usable referrals arrive on their own and 5% of remaining studios generate unusable tips.";
+ el("screening").textContent=screen;
+}
+function scenario(){
+ const id=Number(el("scenario").value),rows=current();
+ el("assumptions").textContent=worlds[id].detail;
+ const previous=el("route").value;
+ el("route").textContent="";
+ rows.forEach((r,i)=>{if(i>0)option("route",i,r.label)});
+ el("route").value=previous&&rows[Number(previous)]?previous:"1";
+ compare();
+}
+function inspect(){
+ const item=examples[Number(el("case").value)];
+ el("story").textContent=item.story;
+ el("status").textContent=[clean(item.status),item.title_ref].filter(Boolean).join(" · ");
+ el("reason").textContent=(item.blockers||[]).filter(reason=>reason!==item.next_step).map(clean).join(" · ");
+ el("next").textContent=item.next_step;
+}
+el("sample").textContent=fmt(runs,0)+" simulated batches · "+eligible+" eligible profiles from "+total+" studios · "+(total-eligible)+" on hold";
+el("footer").textContent="Studio Scout · Seed "+seed+" · Fictional cases only";
+worlds.forEach((w,i)=>option("scenario",i,w.label));
+el("scenario").value="0";
+el("scenario").addEventListener("change",scenario);
+el("route").addEventListener("change",compare);
+scenario();
+examples.forEach((item,i)=>option("case",i,(i+1)+" · "+clean(item.role)+" · "+item.group));
+if(examples.length){
+ el("case").value="0";
+ el("case").addEventListener("change",inspect);inspect();
+}else el("case").disabled=true;
+</script>
+</body>
+</html>

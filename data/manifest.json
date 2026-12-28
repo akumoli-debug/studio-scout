@@ -1,0 +1,83 @@
+{
+  "simulation": true,
+  "studio": "Vellum Kite Workshop",
+  "game": "Lanterns Over Tair",
+  "legal_entity": "Vellum Kite Workshop (fictional entity)",
+  "signer": "Fictional representative",
+  "authority_ref": "DEMO-BOARD-1",
+  "agreement_id": "SYNTHETIC-001",
+  "recipient": "Example internal team",
+  "agreement_expires": "2099-03-24",
+  "uses": [
+    "evaluation"
+  ],
+  "authority": true,
+  "executed": true,
+  "third_party": true,
+  "access": true,
+  "automated_use": true,
+  "commercial_terms": true,
+  "approvals": {
+    "publisher": {
+      "status": "approved",
+      "reference": "DEMO-PUBLISHER"
+    },
+    "contractor": {
+      "status": "approved",
+      "reference": "DEMO-CONTRACTOR"
+    }
+  },
+  "dependencies": [
+    {
+      "name": "Optional music",
+      "status": "excluded",
+      "reference": "DEMO-OMIT-01"
+    }
+  ],
+  "files": [
+    {
+      "id": "fixture-art",
+      "kind": "art",
+      "uses": [
+        "evaluation"
+      ],
+      "evidence_ref": "SCHEDULE-1/art",
+      "expires": "2099-03-24",
+      "cleared": true,
+      "revision": "demo-r1"
+    },
+    {
+      "id": "fixture-code",
+      "kind": "code",
+      "uses": [
+        "evaluation"
+      ],
+      "evidence_ref": "SCHEDULE-1/code",
+      "expires": "2099-03-24",
+      "cleared": true,
+      "revision": "demo-r1"
+    },
+    {
+      "id": "fixture-layout",
+      "kind": "layout",
+      "uses": [
+        "evaluation"
+      ],
+      "evidence_ref": "SCHEDULE-1/layout",
+      "expires": "2099-03-24",
+      "cleared": true,
+      "revision": "demo-r1"
+    },
+    {
+      "id": "fixture-trace",
+      "kind": "trace",
+      "uses": [
+        "evaluation"
+      ],
+      "evidence_ref": "SCHEDULE-1/trace",
+      "expires": "2099-03-24",
+      "cleared": true,
+      "revision": "demo-r1"
+    }
+  ]
+}

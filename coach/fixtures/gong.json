@@ -1,0 +1,294 @@
+{
+  "callTranscripts": [
+    {
+      "callId": "demo-1",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "Your benchmark doesn't prove this finds a defect our own tests would miss."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "What else would you like to know about us?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-3",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "I need evidence that this benchmark can tell a cosmetic fix from a real one."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "I can show the difference with the ferry replay."
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 15000,
+              "end": 20000,
+              "text": "Budget is not an issue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-5",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "There is no budget for another evaluation."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "Which cost needs review first?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-7",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "That price would be too expensive for our team."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "Would splitting preparation costs and usage fees help?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-9",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "Extracting the matching visual assets from that build would take weeks."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "Could a closed ticket identify what we need to extract?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-11",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "The effort to package a single routine and sprite is too high."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "Would a file inventory make it easier to estimate extraction?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-13",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "Our team cannot accept any onward sharing of the files."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "Which uses would your team exclude?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "callId": "demo-15",
+      "transcript": [
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 0,
+              "end": 5000,
+              "text": "Is price a concern for you?"
+            }
+          ]
+        },
+        {
+          "speakerId": "2",
+          "sentences": [
+            {
+              "start": 5000,
+              "end": 10000,
+              "text": "Our security policy prohibits sharing any source code outside the studio."
+            }
+          ]
+        },
+        {
+          "speakerId": "1",
+          "sentences": [
+            {
+              "start": 10000,
+              "end": 15000,
+              "text": "Would a metadata checklist work for your security reviewer?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

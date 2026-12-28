@@ -1,0 +1,132 @@
+{
+  "cases": {
+    "Missing art rights": {
+      "status": "hold",
+      "blockers": [
+        "Missing grant for original artwork."
+      ],
+      "simulation": true,
+      "as_of": "2026-12-25",
+      "next_step": "Which grant covers the original artwork for this use?"
+    },
+    "Mixed revisions": {
+      "status": "hold",
+      "blockers": [
+        "Mismatched build revisions."
+      ],
+      "simulation": true,
+      "as_of": "2026-12-25",
+      "next_step": "Can you supply a schedule tied to one build revision?"
+    },
+    "Private evaluation": {
+      "status": "review",
+      "blockers": [],
+      "simulation": true,
+      "as_of": "2026-12-25",
+      "next_step": "Refer to legal and technical reviewers. No transfer or payment authorized."
+    },
+    "No signing authority": {
+      "status": "hold",
+      "blockers": [
+        "Verify the legal entity and authority to sign."
+      ],
+      "simulation": true,
+      "as_of": "2026-12-25",
+      "next_step": "Who can sign for the entity, and what documents that authority?"
+    },
+    "Training requested": {
+      "status": "hold",
+      "blockers": [
+        "Use absent from the overall license.",
+        "Missing grant for original artwork.",
+        "Missing grant for source code.",
+        "Missing grant for level layout.",
+        "Missing grant for input and output trace."
+      ],
+      "simulation": true,
+      "as_of": "2026-12-25",
+      "next_step": "Which clause covers training?"
+    },
+    "Client transfer requested": {
+      "status": "hold",
+      "blockers": [
+        "Use absent from the overall license.",
+        "Missing grant for original artwork.",
+        "Missing grant for source code.",
+        "Missing grant for level layout.",
+        "Missing grant for input and output trace."
+      ],
+      "simulation": true,
+      "as_of": "2026-12-25",
+      "next_step": "Which clause covers client transfer?"
+    }
+  },
+  "trace": {
+    "revision": "demo-r1",
+    "start": 2,
+    "input": [
+      1,
+      1,
+      0,
+      -1,
+      2
+    ],
+    "expected": [
+      3,
+      4,
+      4,
+      3,
+      5
+    ],
+    "actual": [
+      3,
+      4,
+      4,
+      3,
+      5
+    ],
+    "repeat": [
+      3,
+      4,
+      4,
+      3,
+      5
+    ],
+    "status": "reproduced"
+  },
+  "failed_trace": {
+    "revision": "demo-r1",
+    "start": 2,
+    "input": [
+      1,
+      1,
+      0,
+      -1,
+      2
+    ],
+    "expected": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "actual": [
+      3,
+      4,
+      4,
+      3,
+      5
+    ],
+    "repeat": [
+      3,
+      4,
+      4,
+      3,
+      5
+    ],
+    "status": "mismatch"
+  },
+  "purchase_count": 0,
+  "human_review_required": true
+}

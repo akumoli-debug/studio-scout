@@ -1,0 +1,26 @@
+{
+  "mode": "fictional, offline adapters",
+  "steps": [
+    "Apollo · exact name, domain and business role",
+    "GitHub · public repository check",
+    "GitHub · verified handle, commit subjects only",
+    "Podcast · exact speaker, local transcript",
+    "Local model · evidence and question selection",
+    "Clay · simulated review record"
+  ],
+  "preview": {
+    "studio": "Vellum Kite Workshop",
+    "person": "Tavi Orel",
+    "title": "Technical director",
+    "subject": "A paid replay pilot for Lanterns Over Tair",
+    "body": "Hi Tavi,\n\nI noticed your change to fix replay drift by recording boat inputs on each simulation tick. On the podcast, you mentioned that you run the same crossing twice to test replay drift.\n\nI’m proposing a paid pilot covering one replay script, matching boat sprites and a short input trace. The scope is 90 days of internal AI evaluation only, with no training or onward sharing.\n\nCould your team isolate that interaction for a pilot?\n\nBest,\n[Sender]",
+    "source_urls": [
+      "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "https://vellumkite.example/podcast#t=23"
+    ],
+    "draft_id": "demo-1",
+    "status": "review_only"
+  },
+  "network_calls": 0,
+  "emails_sent": 0
+}

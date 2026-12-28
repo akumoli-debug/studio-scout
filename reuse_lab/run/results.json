@@ -1,0 +1,6999 @@
+{
+  "namespace": "simulation",
+  "synthetic": true,
+  "human_review_only": true,
+  "sending_enabled": false,
+  "purchase_enabled": false,
+  "approved_for_contact": false,
+  "clearance_granted": false,
+  "automatic_activation": false,
+  "day": "2026-12-26",
+  "total": 30,
+  "eligible": 25,
+  "holds": 5,
+  "runs_per_seed": 1000,
+  "panels": {
+    "reference": {
+      "runs": 20000,
+      "seeds": [
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "rows": {
+        "control": {
+          "label": "Repeat all three tasks",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 43917,
+          "quoted": 34397,
+          "signed": 19833,
+          "delivered": 18308,
+          "accepted": 13450,
+          "contacted": 400925,
+          "deferred_minutes": 0,
+          "minutes": 24142711,
+          "accepted180": 11834,
+          "open180": 2473,
+          "accrued_units": 1440760,
+          "empty": 10145,
+          "rate": 0.50725,
+          "lower": 0.5003204823016987,
+          "upper": 0.5141767331754878,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            0.0,
+            0.0
+          ],
+          "hours_batch": 20.118925833333332,
+          "hours": 29.91661833952912,
+          "per100": 3.3547421587578725,
+          "units": 107.11970260223049,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13450,
+            "delivery_failed": 1525,
+            "no_scope": 9170,
+            "manual_terms_hold": 2949,
+            "no_qualified_quote": 6849,
+            "failed_reproduction": 3990,
+            "missing_authority": 2671,
+            "commercial_decline": 5838,
+            "rights_or_recipient_hold": 5777,
+            "manual_final_hold": 868
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 49621,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 17212,
+              "minutes": 793936
+            },
+            "quote": {
+              "reached": 41246,
+              "duplicate": 14455,
+              "full": 41246,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 14455,
+              "minutes": 494952
+            },
+            "buyer": {
+              "reached": 31448,
+              "duplicate": 11160,
+              "full": 31448,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 11160,
+              "minutes": 471720
+            }
+          }
+        },
+        "defer": {
+          "label": "Wait for fit only",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 43917,
+          "quoted": 34397,
+          "signed": 19833,
+          "delivered": 18308,
+          "accepted": 13450,
+          "contacted": 400925,
+          "deferred_minutes": 318968,
+          "minutes": 23823743,
+          "accepted180": 11834,
+          "open180": 2473,
+          "accrued_units": 1440760,
+          "empty": 10145,
+          "rate": 0.50725,
+          "lower": 0.5003204823016987,
+          "upper": 0.5141767331754878,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -16.098944356027157,
+            -15.797855643972841
+          ],
+          "hours_batch": 19.853119166666666,
+          "hours": 29.521366790582405,
+          "per100": 3.3547421587578725,
+          "units": 107.11970260223049,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13450,
+            "delivery_failed": 1525,
+            "no_scope": 9170,
+            "manual_terms_hold": 2949,
+            "no_qualified_quote": 6849,
+            "failed_reproduction": 3990,
+            "missing_authority": 2671,
+            "commercial_decline": 5838,
+            "rights_or_recipient_hold": 5777,
+            "manual_final_hold": 868
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 49621,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 17212,
+              "minutes": 793936
+            },
+            "quote": {
+              "reached": 41246,
+              "duplicate": 14455,
+              "full": 41246,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 14455,
+              "minutes": 494952
+            },
+            "buyer": {
+              "reached": 31448,
+              "duplicate": 11160,
+              "full": 31448,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 11160,
+              "minutes": 471720
+            }
+          }
+        },
+        "reuse": {
+          "label": "Reuse only",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 43917,
+          "quoted": 34397,
+          "signed": 19833,
+          "delivered": 18308,
+          "accepted": 13450,
+          "contacted": 400925,
+          "deferred_minutes": 0,
+          "minutes": 23685492,
+          "accepted180": 11834,
+          "open180": 2473,
+          "accrued_units": 1440760,
+          "empty": 10145,
+          "rate": 0.50725,
+          "lower": 0.5003204823016987,
+          "upper": 0.5141767331754878,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -23.176501519143844,
+            -22.545398480856154
+          ],
+          "hours_batch": 19.73791,
+          "hours": 29.350052044609665,
+          "per100": 3.3547421587578725,
+          "units": 107.11970260223049,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13450,
+            "delivery_failed": 1525,
+            "no_scope": 9170,
+            "manual_terms_hold": 2949,
+            "no_qualified_quote": 6849,
+            "failed_reproduction": 3990,
+            "missing_authority": 2671,
+            "commercial_decline": 5838,
+            "rights_or_recipient_hold": 5777,
+            "manual_final_hold": 868
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 29915,
+              "reused": 19706,
+              "redirected": 0,
+              "remaining": 3477,
+              "minutes": 577882
+            },
+            "quote": {
+              "reached": 41246,
+              "duplicate": 14455,
+              "full": 24902,
+              "reused": 16344,
+              "redirected": 0,
+              "remaining": 2904,
+              "minutes": 381316
+            },
+            "buyer": {
+              "reached": 31448,
+              "duplicate": 11160,
+              "full": 18753,
+              "reused": 12695,
+              "redirected": 0,
+              "remaining": 2222,
+              "minutes": 344191
+            }
+          }
+        },
+        "scope": {
+          "label": "Reuse + scope gap",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 44352,
+          "quoted": 34764,
+          "signed": 20049,
+          "delivered": 18509,
+          "accepted": 13602,
+          "contacted": 400925,
+          "deferred_minutes": 318968,
+          "minutes": 23540461,
+          "accepted180": 11960,
+          "open180": 2507,
+          "accrued_units": 1456600,
+          "empty": 10075,
+          "rate": 0.50375,
+          "lower": 0.49682062097307694,
+          "upper": 0.5106779387565022,
+          "delta": -0.0035,
+          "improved": 70,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.004318511159377746,
+            -0.0026814888406222546
+          ],
+          "minutes_change_mc95": [
+            -30.580040888341987,
+            -29.644959111658014
+          ],
+          "hours_batch": 19.617050833333334,
+          "hours": 28.844362348674213,
+          "per100": 3.392654486499969,
+          "units": 107.08719305984414,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13602,
+            "delivery_failed": 1540,
+            "no_scope": 8735,
+            "manual_terms_hold": 2985,
+            "no_qualified_quote": 6917,
+            "failed_reproduction": 4027,
+            "missing_authority": 2671,
+            "commercial_decline": 5891,
+            "rights_or_recipient_hold": 5839,
+            "manual_final_hold": 880
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 29915,
+              "reused": 19706,
+              "redirected": 12519,
+              "remaining": 4620,
+              "minutes": 678034
+            },
+            "quote": {
+              "reached": 41681,
+              "duplicate": 14615,
+              "full": 25146,
+              "reused": 16535,
+              "redirected": 0,
+              "remaining": 2932,
+              "minutes": 385114
+            },
+            "buyer": {
+              "reached": 31779,
+              "duplicate": 11278,
+              "full": 18957,
+              "reused": 12822,
+              "redirected": 0,
+              "remaining": 2247,
+              "minutes": 347913
+            }
+          }
+        },
+        "quote": {
+          "label": "Reuse + quote gap",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 43917,
+          "quoted": 34761,
+          "signed": 20038,
+          "delivered": 18495,
+          "accepted": 13594,
+          "contacted": 400925,
+          "deferred_minutes": 318968,
+          "minutes": 23465658,
+          "accepted180": 11961,
+          "open180": 2497,
+          "accrued_units": 1455780,
+          "empty": 10068,
+          "rate": 0.5034,
+          "lower": 0.496470653512555,
+          "upper": 0.5103280406422634,
+          "delta": -0.00385,
+          "improved": 77,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.0047083109745811565,
+            -0.0029916890254188437
+          ],
+          "minutes_change_mc95": [
+            -34.220969946690204,
+            -33.48433005330979
+          ],
+          "hours_batch": 19.554715,
+          "hours": 28.76962630572311,
+          "per100": 3.3906591008293323,
+          "units": 107.08989259967633,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13594,
+            "delivery_failed": 1543,
+            "no_scope": 9170,
+            "manual_terms_hold": 2988,
+            "no_qualified_quote": 6485,
+            "failed_reproduction": 4024,
+            "missing_authority": 2671,
+            "commercial_decline": 5901,
+            "rights_or_recipient_hold": 5834,
+            "manual_final_hold": 877
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 29915,
+              "reused": 19706,
+              "redirected": 0,
+              "remaining": 3477,
+              "minutes": 577882
+            },
+            "quote": {
+              "reached": 41246,
+              "duplicate": 14455,
+              "full": 24902,
+              "reused": 16344,
+              "redirected": 10489,
+              "remaining": 3795,
+              "minutes": 444250
+            },
+            "buyer": {
+              "reached": 31773,
+              "duplicate": 11274,
+              "full": 18953,
+              "reused": 12820,
+              "redirected": 0,
+              "remaining": 2246,
+              "minutes": 347841
+            }
+          }
+        },
+        "buyer": {
+          "label": "Reuse + buyer gap",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 43917,
+          "quoted": 34397,
+          "signed": 20084,
+          "delivered": 18534,
+          "accepted": 13618,
+          "contacted": 400925,
+          "deferred_minutes": 318968,
+          "minutes": 23441319,
+          "accepted180": 11975,
+          "open180": 2518,
+          "accrued_units": 1460500,
+          "empty": 10060,
+          "rate": 0.503,
+          "lower": 0.49607069485732985,
+          "upper": 0.5099281529263335,
+          "delta": -0.00425,
+          "improved": 85,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.005151615883045562,
+            -0.0033483841169544386
+          ],
+          "minutes_change_mc95": [
+            -35.399243170347475,
+            -34.73995682965253
+          ],
+          "hours_batch": 19.5344325,
+          "hours": 28.689135702746366,
+          "per100": 3.396645257841242,
+          "units": 107.2477603172272,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13618,
+            "delivery_failed": 1550,
+            "no_scope": 9170,
+            "manual_terms_hold": 2949,
+            "no_qualified_quote": 6849,
+            "failed_reproduction": 4038,
+            "missing_authority": 2671,
+            "commercial_decline": 5529,
+            "rights_or_recipient_hold": 5835,
+            "manual_final_hold": 878
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 29915,
+              "reused": 19706,
+              "redirected": 0,
+              "remaining": 3477,
+              "minutes": 577882
+            },
+            "quote": {
+              "reached": 41246,
+              "duplicate": 14455,
+              "full": 24902,
+              "reused": 16344,
+              "redirected": 0,
+              "remaining": 2904,
+              "minutes": 381316
+            },
+            "buyer": {
+              "reached": 31448,
+              "duplicate": 11160,
+              "full": 18753,
+              "reused": 12695,
+              "redirected": 8175,
+              "remaining": 2943,
+              "minutes": 401416
+            }
+          }
+        },
+        "targeted": {
+          "label": "Reuse + all stages",
+          "runs": 20000,
+          "called": 95608,
+          "scoped": 44352,
+          "quoted": 35134,
+          "signed": 20515,
+          "delivered": 18931,
+          "accepted": 13921,
+          "contacted": 400925,
+          "deferred_minutes": 318968,
+          "minutes": 23717441,
+          "accepted180": 12235,
+          "open180": 2577,
+          "accrued_units": 1492160,
+          "empty": 9911,
+          "rate": 0.49555,
+          "lower": 0.4886222751993955,
+          "upper": 0.5024794339215038,
+          "delta": -0.0117,
+          "improved": 234,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.013190353389790932,
+            -0.010209646610209068
+          ],
+          "minutes_change_mc95": [
+            -21.758471087066983,
+            -20.768528912933018
+          ],
+          "hours_batch": 19.764534166666667,
+          "hours": 28.39527931422551,
+          "per100": 3.472220490116605,
+          "units": 107.18770203289994,
+          "stops": {
+            "fit_unverified": 42521,
+            "accepted": 13921,
+            "delivery_failed": 1584,
+            "no_scope": 8735,
+            "manual_terms_hold": 3024,
+            "no_qualified_quote": 6547,
+            "failed_reproduction": 4111,
+            "missing_authority": 2671,
+            "commercial_decline": 5639,
+            "rights_or_recipient_hold": 5956,
+            "manual_final_hold": 899
+          },
+          "stages": {
+            "scope": {
+              "reached": 49621,
+              "duplicate": 17212,
+              "full": 29915,
+              "reused": 19706,
+              "redirected": 12519,
+              "remaining": 4620,
+              "minutes": 678034
+            },
+            "quote": {
+              "reached": 41681,
+              "duplicate": 14615,
+              "full": 25146,
+              "reused": 16535,
+              "redirected": 10617,
+              "remaining": 3839,
+              "minutes": 448816
+            },
+            "buyer": {
+              "reached": 32110,
+              "duplicate": 11394,
+              "full": 19161,
+              "reused": 12949,
+              "redirected": 8348,
+              "remaining": 3011,
+              "minutes": 410071
+            }
+          }
+        }
+      },
+      "below_half": true,
+      "interval_below_half": false,
+      "lower_hours_batch": true,
+      "lower_hours_acceptance": true
+    },
+    "validation": {
+      "runs": 20000,
+      "seeds": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220
+      ],
+      "rows": {
+        "control": {
+          "label": "Repeat all three tasks",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 43649,
+          "quoted": 34171,
+          "signed": 19721,
+          "delivered": 18120,
+          "accepted": 13135,
+          "contacted": 400975,
+          "deferred_minutes": 0,
+          "minutes": 24045934,
+          "accepted180": 11670,
+          "open180": 2340,
+          "accrued_units": 1430120,
+          "empty": 10259,
+          "rate": 0.51295,
+          "lower": 0.5060209833176491,
+          "upper": 0.5198740429484978,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            0.0,
+            0.0
+          ],
+          "hours_batch": 20.038278333333334,
+          "hours": 30.511272681131835,
+          "per100": 3.2757653220275578,
+          "units": 108.87856870955463,
+          "stops": {
+            "accepted": 13135,
+            "no_qualified_quote": 6878,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 9131,
+            "rights_or_recipient_hold": 5700,
+            "manual_terms_hold": 3135,
+            "delivery_failed": 1601,
+            "commercial_decline": 5615,
+            "failed_reproduction": 4124,
+            "manual_final_hold": 861
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 49454,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 17230,
+              "minutes": 791264
+            },
+            "quote": {
+              "reached": 41049,
+              "duplicate": 14294,
+              "full": 41049,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 14294,
+              "minutes": 492588
+            },
+            "buyer": {
+              "reached": 31036,
+              "duplicate": 10779,
+              "full": 31036,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 10779,
+              "minutes": 465540
+            }
+          }
+        },
+        "defer": {
+          "label": "Wait for fit only",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 43649,
+          "quoted": 34171,
+          "signed": 19721,
+          "delivered": 18120,
+          "accepted": 13135,
+          "contacted": 400975,
+          "deferred_minutes": 314656,
+          "minutes": 23731278,
+          "accepted180": 11670,
+          "open180": 2340,
+          "accrued_units": 1430120,
+          "empty": 10259,
+          "rate": 0.51295,
+          "lower": 0.5060209833176491,
+          "upper": 0.5198740429484978,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -15.881159399070693,
+            -15.584440600929305
+          ],
+          "hours_batch": 19.776065,
+          "hours": 30.11201370384469,
+          "per100": 3.2757653220275578,
+          "units": 108.87856870955463,
+          "stops": {
+            "accepted": 13135,
+            "no_qualified_quote": 6878,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 9131,
+            "rights_or_recipient_hold": 5700,
+            "manual_terms_hold": 3135,
+            "delivery_failed": 1601,
+            "commercial_decline": 5615,
+            "failed_reproduction": 4124,
+            "manual_final_hold": 861
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 49454,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 17230,
+              "minutes": 791264
+            },
+            "quote": {
+              "reached": 41049,
+              "duplicate": 14294,
+              "full": 41049,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 14294,
+              "minutes": 492588
+            },
+            "buyer": {
+              "reached": 31036,
+              "duplicate": 10779,
+              "full": 31036,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 10779,
+              "minutes": 465540
+            }
+          }
+        },
+        "reuse": {
+          "label": "Reuse only",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 43649,
+          "quoted": 34171,
+          "signed": 19721,
+          "delivered": 18120,
+          "accepted": 13135,
+          "contacted": 400975,
+          "deferred_minutes": 0,
+          "minutes": 23591449,
+          "accepted180": 11670,
+          "open180": 2340,
+          "accrued_units": 1430120,
+          "empty": 10259,
+          "rate": 0.51295,
+          "lower": 0.5060209833176491,
+          "upper": 0.5198740429484978,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -23.035160950154385,
+            -22.413339049845618
+          ],
+          "hours_batch": 19.659540833333335,
+          "hours": 29.934588250222053,
+          "per100": 3.2757653220275578,
+          "units": 108.87856870955463,
+          "stops": {
+            "accepted": 13135,
+            "no_qualified_quote": 6878,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 9131,
+            "rights_or_recipient_hold": 5700,
+            "manual_terms_hold": 3135,
+            "delivery_failed": 1601,
+            "commercial_decline": 5615,
+            "failed_reproduction": 4124,
+            "manual_final_hold": 861
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 29693,
+              "reused": 19761,
+              "redirected": 0,
+              "remaining": 3329,
+              "minutes": 573996
+            },
+            "quote": {
+              "reached": 41049,
+              "duplicate": 14294,
+              "full": 24708,
+              "reused": 16341,
+              "redirected": 0,
+              "remaining": 2892,
+              "minutes": 378594
+            },
+            "buyer": {
+              "reached": 31036,
+              "duplicate": 10779,
+              "full": 18683,
+              "reused": 12353,
+              "redirected": 0,
+              "remaining": 2156,
+              "minutes": 342317
+            }
+          }
+        },
+        "scope": {
+          "label": "Reuse + scope gap",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 44123,
+          "quoted": 34570,
+          "signed": 19955,
+          "delivered": 18335,
+          "accepted": 13307,
+          "contacted": 400975,
+          "deferred_minutes": 314656,
+          "minutes": 23458597,
+          "accepted180": 11825,
+          "open180": 2365,
+          "accrued_units": 1447020,
+          "empty": 10163,
+          "rate": 0.50815,
+          "lower": 0.5012205015230381,
+          "upper": 0.5150763682892474,
+          "delta": -0.0048,
+          "improved": 96,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.0057579166754044165,
+            -0.0038420833245955827
+          ],
+          "minutes_change_mc95": [
+            -29.846351416169934,
+            -28.887348583830065
+          ],
+          "hours_batch": 19.548830833333334,
+          "hours": 29.381274266676687,
+          "per100": 3.318660764386807,
+          "units": 108.74126399639287,
+          "stops": {
+            "accepted": 13307,
+            "no_qualified_quote": 6953,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 8657,
+            "rights_or_recipient_hold": 5767,
+            "manual_terms_hold": 3168,
+            "delivery_failed": 1620,
+            "commercial_decline": 5680,
+            "failed_reproduction": 4153,
+            "manual_final_hold": 875
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 29693,
+              "reused": 19761,
+              "redirected": 12647,
+              "remaining": 4428,
+              "minutes": 675172
+            },
+            "quote": {
+              "reached": 41523,
+              "duplicate": 14452,
+              "full": 24998,
+              "reused": 16525,
+              "redirected": 0,
+              "remaining": 2919,
+              "minutes": 383022
+            },
+            "buyer": {
+              "reached": 31402,
+              "duplicate": 10919,
+              "full": 18909,
+              "reused": 12493,
+              "redirected": 0,
+              "remaining": 2189,
+              "minutes": 346439
+            }
+          }
+        },
+        "quote": {
+          "label": "Reuse + quote gap",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 43649,
+          "quoted": 34591,
+          "signed": 19961,
+          "delivered": 18340,
+          "accepted": 13303,
+          "contacted": 400975,
+          "deferred_minutes": 314656,
+          "minutes": 23381491,
+          "accepted180": 11807,
+          "open180": 2379,
+          "accrued_units": 1448060,
+          "empty": 10172,
+          "rate": 0.5086,
+          "lower": 0.501670519553885,
+          "upper": 0.5155261774259501,
+          "delta": -0.00435,
+          "improved": 87,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.00526211565272623,
+            -0.003437884347273769
+          ],
+          "minutes_change_mc95": [
+            -33.59401644516692,
+            -32.85028355483308
+          ],
+          "hours_batch": 19.484575833333334,
+          "hours": 29.293506477235713,
+          "per100": 3.317663195959848,
+          "units": 108.85213861534992,
+          "stops": {
+            "accepted": 13303,
+            "no_qualified_quote": 6458,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 9131,
+            "rights_or_recipient_hold": 5773,
+            "manual_terms_hold": 3166,
+            "delivery_failed": 1621,
+            "commercial_decline": 5691,
+            "failed_reproduction": 4168,
+            "manual_final_hold": 869
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 29693,
+              "reused": 19761,
+              "redirected": 0,
+              "remaining": 3329,
+              "minutes": 573996
+            },
+            "quote": {
+              "reached": 41049,
+              "duplicate": 14294,
+              "full": 24708,
+              "reused": 16341,
+              "redirected": 10435,
+              "remaining": 3824,
+              "minutes": 441204
+            },
+            "buyer": {
+              "reached": 31425,
+              "duplicate": 10913,
+              "full": 18917,
+              "reused": 12508,
+              "redirected": 0,
+              "remaining": 2182,
+              "minutes": 346605
+            }
+          }
+        },
+        "buyer": {
+          "label": "Reuse + buyer gap",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 43649,
+          "quoted": 34171,
+          "signed": 19939,
+          "delivered": 18324,
+          "accepted": 13299,
+          "contacted": 400975,
+          "deferred_minutes": 314656,
+          "minutes": 23347626,
+          "accepted180": 11820,
+          "open180": 2359,
+          "accrued_units": 1447040,
+          "empty": 10179,
+          "rate": 0.50895,
+          "lower": 0.502020537458999,
+          "upper": 0.5158760250955967,
+          "delta": -0.004,
+          "improved": 80,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.004874805683708796,
+            -0.003125194316291205
+          ],
+          "minutes_change_mc95": [
+            -35.23987480310126,
+            -34.59092519689874
+          ],
+          "hours_batch": 19.456355,
+          "hours": 29.259876682457328,
+          "per100": 3.3166656275328887,
+          "units": 108.80818106624558,
+          "stops": {
+            "accepted": 13299,
+            "no_qualified_quote": 6878,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 9131,
+            "rights_or_recipient_hold": 5766,
+            "manual_terms_hold": 3135,
+            "delivery_failed": 1615,
+            "commercial_decline": 5331,
+            "failed_reproduction": 4158,
+            "manual_final_hold": 867
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 29693,
+              "reused": 19761,
+              "redirected": 0,
+              "remaining": 3329,
+              "minutes": 573996
+            },
+            "quote": {
+              "reached": 41049,
+              "duplicate": 14294,
+              "full": 24708,
+              "reused": 16341,
+              "redirected": 0,
+              "remaining": 2892,
+              "minutes": 378594
+            },
+            "buyer": {
+              "reached": 31036,
+              "duplicate": 10779,
+              "full": 18683,
+              "reused": 12353,
+              "redirected": 7939,
+              "remaining": 2846,
+              "minutes": 397890
+            }
+          }
+        },
+        "targeted": {
+          "label": "Reuse + all stages",
+          "runs": 20000,
+          "called": 94775,
+          "scoped": 44123,
+          "quoted": 34994,
+          "signed": 20420,
+          "delivered": 18766,
+          "accepted": 13644,
+          "contacted": 400975,
+          "deferred_minutes": 314656,
+          "minutes": 23636897,
+          "accepted180": 12115,
+          "open180": 2426,
+          "accrued_units": 1482420,
+          "empty": 9996,
+          "rate": 0.4998,
+          "lower": 0.49287118523037265,
+          "upper": 0.5067288915840498,
+          "delta": -0.01315,
+          "improved": 263,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.014728848214453883,
+            -0.011571151785546118
+          ],
+          "minutes_change_mc95": [
+            -20.962120192055984,
+            -19.941579807944017
+          ],
+          "hours_batch": 19.697414166666668,
+          "hours": 28.873371689631583,
+          "per100": 3.402705904358127,
+          "units": 108.6499560246262,
+          "stops": {
+            "accepted": 13644,
+            "no_qualified_quote": 6529,
+            "fit_unverified": 41995,
+            "missing_authority": 2600,
+            "no_scope": 8657,
+            "rights_or_recipient_hold": 5908,
+            "manual_terms_hold": 3199,
+            "delivery_failed": 1654,
+            "commercial_decline": 5467,
+            "failed_reproduction": 4233,
+            "manual_final_hold": 889
+          },
+          "stages": {
+            "scope": {
+              "reached": 49454,
+              "duplicate": 17230,
+              "full": 29693,
+              "reused": 19761,
+              "redirected": 12647,
+              "remaining": 4428,
+              "minutes": 675172
+            },
+            "quote": {
+              "reached": 41523,
+              "duplicate": 14452,
+              "full": 24998,
+              "reused": 16525,
+              "redirected": 10557,
+              "remaining": 3869,
+              "minutes": 446364
+            },
+            "buyer": {
+              "reached": 31795,
+              "duplicate": 11054,
+              "full": 19145,
+              "reused": 12650,
+              "redirected": 8126,
+              "remaining": 2918,
+              "minutes": 407647
+            }
+          }
+        }
+      },
+      "below_half": true,
+      "interval_below_half": false,
+      "lower_hours_batch": true,
+      "lower_hours_acceptance": true
+    },
+    "replication": {
+      "runs": 20000,
+      "seeds": [
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "rows": {
+        "control": {
+          "label": "Repeat all three tasks",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44182,
+          "quoted": 34733,
+          "signed": 20023,
+          "delivered": 18370,
+          "accepted": 13488,
+          "contacted": 400655,
+          "deferred_minutes": 0,
+          "minutes": 24210998,
+          "accepted180": 11877,
+          "open180": 2442,
+          "accrued_units": 1458060,
+          "empty": 10158,
+          "rate": 0.5079,
+          "lower": 0.5009704939315166,
+          "upper": 0.5148264718987969,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            0.0,
+            0.0
+          ],
+          "hours_batch": 20.175831666666667,
+          "hours": 29.916713621984975,
+          "per100": 3.366487376920293,
+          "units": 108.10053380782918,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 9110,
+            "missing_authority": 2521,
+            "accepted": 13488,
+            "manual_terms_hold": 3152,
+            "commercial_decline": 5851,
+            "rights_or_recipient_hold": 5707,
+            "failed_reproduction": 4021,
+            "no_qualified_quote": 6928,
+            "delivery_failed": 1653,
+            "manual_final_hold": 861
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 50030,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 17495,
+              "minutes": 800480
+            },
+            "quote": {
+              "reached": 41661,
+              "duplicate": 14615,
+              "full": 41661,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 14615,
+              "minutes": 499932
+            },
+            "buyer": {
+              "reached": 31581,
+              "duplicate": 11064,
+              "full": 31581,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 11064,
+              "minutes": 473715
+            }
+          }
+        },
+        "defer": {
+          "label": "Wait for fit only",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44182,
+          "quoted": 34733,
+          "signed": 20023,
+          "delivered": 18370,
+          "accepted": 13488,
+          "contacted": 400655,
+          "deferred_minutes": 316760,
+          "minutes": 23894238,
+          "accepted180": 11877,
+          "open180": 2442,
+          "accrued_units": 1458060,
+          "empty": 10158,
+          "rate": 0.5079,
+          "lower": 0.5009704939315166,
+          "upper": 0.5148264718987969,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -15.986767174350016,
+            -15.689232825649983
+          ],
+          "hours_batch": 19.911865,
+          "hours": 29.52530397390273,
+          "per100": 3.366487376920293,
+          "units": 108.10053380782918,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 9110,
+            "missing_authority": 2521,
+            "accepted": 13488,
+            "manual_terms_hold": 3152,
+            "commercial_decline": 5851,
+            "rights_or_recipient_hold": 5707,
+            "failed_reproduction": 4021,
+            "no_qualified_quote": 6928,
+            "delivery_failed": 1653,
+            "manual_final_hold": 861
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 50030,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 17495,
+              "minutes": 800480
+            },
+            "quote": {
+              "reached": 41661,
+              "duplicate": 14615,
+              "full": 41661,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 14615,
+              "minutes": 499932
+            },
+            "buyer": {
+              "reached": 31581,
+              "duplicate": 11064,
+              "full": 31581,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 11064,
+              "minutes": 473715
+            }
+          }
+        },
+        "reuse": {
+          "label": "Reuse only",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44182,
+          "quoted": 34733,
+          "signed": 20023,
+          "delivered": 18370,
+          "accepted": 13488,
+          "contacted": 400655,
+          "deferred_minutes": 0,
+          "minutes": 23747535,
+          "accepted180": 11877,
+          "open180": 2442,
+          "accrued_units": 1458060,
+          "empty": 10158,
+          "rate": 0.5079,
+          "lower": 0.5009704939315166,
+          "upper": 0.5148264718987969,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -23.48780779263309,
+            -22.858492207366908
+          ],
+          "hours_batch": 19.7896125,
+          "hours": 29.344028024911033,
+          "per100": 3.366487376920293,
+          "units": 108.10053380782918,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 9110,
+            "missing_authority": 2521,
+            "accepted": 13488,
+            "manual_terms_hold": 3152,
+            "commercial_decline": 5851,
+            "rights_or_recipient_hold": 5707,
+            "failed_reproduction": 4021,
+            "no_qualified_quote": 6928,
+            "delivery_failed": 1653,
+            "manual_final_hold": 861
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 30002,
+              "reused": 20028,
+              "redirected": 0,
+              "remaining": 3452,
+              "minutes": 580092
+            },
+            "quote": {
+              "reached": 41661,
+              "duplicate": 14615,
+              "full": 25004,
+              "reused": 16657,
+              "redirected": 0,
+              "remaining": 3005,
+              "minutes": 383370
+            },
+            "buyer": {
+              "reached": 31581,
+              "duplicate": 11064,
+              "full": 18936,
+              "reused": 12645,
+              "redirected": 0,
+              "remaining": 2222,
+              "minutes": 347202
+            }
+          }
+        },
+        "scope": {
+          "label": "Reuse + scope gap",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44607,
+          "quoted": 35085,
+          "signed": 20206,
+          "delivered": 18536,
+          "accepted": 13610,
+          "contacted": 400655,
+          "deferred_minutes": 316760,
+          "minutes": 23603720,
+          "accepted180": 11986,
+          "open180": 2464,
+          "accrued_units": 1471180,
+          "empty": 10104,
+          "rate": 0.5052,
+          "lower": 0.49827052233204816,
+          "upper": 0.5121274804929684,
+          "delta": -0.0027,
+          "improved": 54,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.003419195104877629,
+            -0.0019808048951223713
+          ],
+          "minutes_change_mc95": [
+            -30.81866249513364,
+            -29.90913750486636
+          ],
+          "hours_batch": 19.669766666666668,
+          "hours": 28.90487386725447,
+          "per100": 3.396937514819483,
+          "units": 108.09551800146951,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 8685,
+            "missing_authority": 2521,
+            "accepted": 13610,
+            "manual_terms_hold": 3184,
+            "commercial_decline": 5923,
+            "rights_or_recipient_hold": 5772,
+            "failed_reproduction": 4055,
+            "no_qualified_quote": 7001,
+            "delivery_failed": 1670,
+            "manual_final_hold": 871
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 30002,
+              "reused": 20028,
+              "redirected": 12846,
+              "remaining": 4590,
+              "minutes": 682860
+            },
+            "quote": {
+              "reached": 42086,
+              "duplicate": 14766,
+              "full": 25272,
+              "reused": 16814,
+              "redirected": 0,
+              "remaining": 3047,
+              "minutes": 387436
+            },
+            "buyer": {
+              "reached": 31901,
+              "duplicate": 11172,
+              "full": 19134,
+              "reused": 12767,
+              "redirected": 0,
+              "remaining": 2251,
+              "minutes": 350812
+            }
+          }
+        },
+        "quote": {
+          "label": "Reuse + quote gap",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44182,
+          "quoted": 35111,
+          "signed": 20225,
+          "delivered": 18553,
+          "accepted": 13624,
+          "contacted": 400655,
+          "deferred_minutes": 316760,
+          "minutes": 23531543,
+          "accepted180": 11994,
+          "open180": 2472,
+          "accrued_units": 1473360,
+          "empty": 10103,
+          "rate": 0.50515,
+          "lower": 0.49822052476348044,
+          "upper": 0.5120774972651416,
+          "delta": -0.00275,
+          "improved": 55,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.0034758055763678963,
+            -0.0020241944236321033
+          ],
+          "minutes_change_mc95": [
+            -34.340990605590655,
+            -33.60450939440934
+          ],
+          "hours_batch": 19.60961916666667,
+          "hours": 28.78687487766686,
+          "per100": 3.400431792939062,
+          "units": 108.14445096887844,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 9110,
+            "missing_authority": 2521,
+            "accepted": 13624,
+            "manual_terms_hold": 3185,
+            "commercial_decline": 5917,
+            "rights_or_recipient_hold": 5784,
+            "failed_reproduction": 4059,
+            "no_qualified_quote": 6550,
+            "delivery_failed": 1672,
+            "manual_final_hold": 870
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 30002,
+              "reused": 20028,
+              "redirected": 0,
+              "remaining": 3452,
+              "minutes": 580092
+            },
+            "quote": {
+              "reached": 41661,
+              "duplicate": 14615,
+              "full": 25004,
+              "reused": 16657,
+              "redirected": 10623,
+              "remaining": 3875,
+              "minutes": 447108
+            },
+            "buyer": {
+              "reached": 31926,
+              "duplicate": 11175,
+              "full": 19156,
+              "reused": 12770,
+              "redirected": 0,
+              "remaining": 2245,
+              "minutes": 351192
+            }
+          }
+        },
+        "buyer": {
+          "label": "Reuse + buyer gap",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44182,
+          "quoted": 34733,
+          "signed": 20224,
+          "delivered": 18557,
+          "accepted": 13629,
+          "contacted": 400655,
+          "deferred_minutes": 316760,
+          "minutes": 23500726,
+          "accepted180": 12008,
+          "open180": 2458,
+          "accrued_units": 1473660,
+          "empty": 10090,
+          "rate": 0.5045,
+          "lower": 0.4975705626770749,
+          "upper": 0.5114277089984202,
+          "delta": -0.0034,
+          "improved": 68,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.0042067738836904485,
+            -0.0025932261163095507
+          ],
+          "minutes_change_mc95": [
+            -35.83950193229921,
+            -35.18769806770079
+          ],
+          "hours_batch": 19.583938333333332,
+          "hours": 28.7386284148996,
+          "per100": 3.4016797494103406,
+          "units": 108.12678846577151,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 9110,
+            "missing_authority": 2521,
+            "accepted": 13629,
+            "manual_terms_hold": 3152,
+            "commercial_decline": 5590,
+            "rights_or_recipient_hold": 5767,
+            "failed_reproduction": 4061,
+            "no_qualified_quote": 6928,
+            "delivery_failed": 1667,
+            "manual_final_hold": 867
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 30002,
+              "reused": 20028,
+              "redirected": 0,
+              "remaining": 3452,
+              "minutes": 580092
+            },
+            "quote": {
+              "reached": 41661,
+              "duplicate": 14615,
+              "full": 25004,
+              "reused": 16657,
+              "redirected": 0,
+              "remaining": 3005,
+              "minutes": 383370
+            },
+            "buyer": {
+              "reached": 31581,
+              "duplicate": 11064,
+              "full": 18936,
+              "reused": 12645,
+              "redirected": 7983,
+              "remaining": 2879,
+              "minutes": 403083
+            }
+          }
+        },
+        "targeted": {
+          "label": "Reuse + all stages",
+          "runs": 20000,
+          "called": 95587,
+          "scoped": 44607,
+          "quoted": 35465,
+          "signed": 20620,
+          "delivered": 18917,
+          "accepted": 13896,
+          "contacted": 400655,
+          "deferred_minutes": 316760,
+          "minutes": 23777020,
+          "accepted180": 12241,
+          "open180": 2512,
+          "accrued_units": 1502880,
+          "empty": 9976,
+          "rate": 0.4988,
+          "lower": 0.4918713966635222,
+          "upper": 0.5057290642230124,
+          "delta": -0.0091,
+          "improved": 182,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.010416095916194194,
+            -0.007783904083805808
+          ],
+          "minutes_change_mc95": [
+            -22.180006921725607,
+            -21.21779307827439
+          ],
+          "hours_batch": 19.814183333333332,
+          "hours": 28.51782287468816,
+          "per100": 3.468320624976601,
+          "units": 108.15198618307427,
+          "stops": {
+            "fit_unverified": 42295,
+            "no_scope": 8685,
+            "missing_authority": 2521,
+            "accepted": 13896,
+            "manual_terms_hold": 3217,
+            "commercial_decline": 5718,
+            "rights_or_recipient_hold": 5910,
+            "failed_reproduction": 4134,
+            "no_qualified_quote": 6621,
+            "delivery_failed": 1703,
+            "manual_final_hold": 887
+          },
+          "stages": {
+            "scope": {
+              "reached": 50030,
+              "duplicate": 17495,
+              "full": 30002,
+              "reused": 20028,
+              "redirected": 12846,
+              "remaining": 4590,
+              "minutes": 682860
+            },
+            "quote": {
+              "reached": 42086,
+              "duplicate": 14766,
+              "full": 25272,
+              "reused": 16814,
+              "redirected": 10723,
+              "remaining": 3922,
+              "minutes": 451774
+            },
+            "buyer": {
+              "reached": 32248,
+              "duplicate": 11283,
+              "full": 19355,
+              "reused": 12893,
+              "redirected": 8139,
+              "remaining": 2951,
+              "minutes": 411794
+            }
+          }
+        }
+      },
+      "below_half": true,
+      "interval_below_half": false,
+      "lower_hours_batch": true,
+      "lower_hours_acceptance": true
+    },
+    "pooled": {
+      "runs": 40000,
+      "seeds": [
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240
+      ],
+      "rows": {
+        "control": {
+          "label": "Repeat all three tasks",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 87831,
+          "quoted": 68904,
+          "signed": 39744,
+          "delivered": 36490,
+          "accepted": 26623,
+          "contacted": 801630,
+          "deferred_minutes": 0,
+          "minutes": 48256932,
+          "accepted180": 23547,
+          "open180": 4782,
+          "accrued_units": 2888180,
+          "empty": 20417,
+          "rate": 0.510425,
+          "lower": 0.5055253892355638,
+          "upper": 0.5153226085963071,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            0.0,
+            0.0
+          ],
+          "hours_batch": 20.107055,
+          "hours": 30.210051459264545,
+          "per100": 3.3211082419570124,
+          "units": 108.48439319385494,
+          "stops": {
+            "accepted": 26623,
+            "no_qualified_quote": 13806,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 18241,
+            "rights_or_recipient_hold": 11407,
+            "manual_terms_hold": 6287,
+            "delivery_failed": 3254,
+            "commercial_decline": 11466,
+            "failed_reproduction": 8145,
+            "manual_final_hold": 1722
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 99484,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 34725,
+              "minutes": 1591744
+            },
+            "quote": {
+              "reached": 82710,
+              "duplicate": 28909,
+              "full": 82710,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 28909,
+              "minutes": 992520
+            },
+            "buyer": {
+              "reached": 62617,
+              "duplicate": 21843,
+              "full": 62617,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 21843,
+              "minutes": 939255
+            }
+          }
+        },
+        "defer": {
+          "label": "Wait for fit only",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 87831,
+          "quoted": 68904,
+          "signed": 39744,
+          "delivered": 36490,
+          "accepted": 26623,
+          "contacted": 801630,
+          "deferred_minutes": 631416,
+          "minutes": 47625516,
+          "accepted180": 23547,
+          "open180": 4782,
+          "accrued_units": 2888180,
+          "empty": 20417,
+          "rate": 0.510425,
+          "lower": 0.5055253892355638,
+          "upper": 0.5153226085963071,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -15.890450157995625,
+            -15.680349842004373
+          ],
+          "hours_batch": 19.843965,
+          "hours": 29.814769184539685,
+          "per100": 3.3211082419570124,
+          "units": 108.48439319385494,
+          "stops": {
+            "accepted": 26623,
+            "no_qualified_quote": 13806,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 18241,
+            "rights_or_recipient_hold": 11407,
+            "manual_terms_hold": 6287,
+            "delivery_failed": 3254,
+            "commercial_decline": 11466,
+            "failed_reproduction": 8145,
+            "manual_final_hold": 1722
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 99484,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 34725,
+              "minutes": 1591744
+            },
+            "quote": {
+              "reached": 82710,
+              "duplicate": 28909,
+              "full": 82710,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 28909,
+              "minutes": 992520
+            },
+            "buyer": {
+              "reached": 62617,
+              "duplicate": 21843,
+              "full": 62617,
+              "reused": 0,
+              "redirected": 0,
+              "remaining": 21843,
+              "minutes": 939255
+            }
+          }
+        },
+        "reuse": {
+          "label": "Reuse only",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 87831,
+          "quoted": 68904,
+          "signed": 39744,
+          "delivered": 36490,
+          "accepted": 26623,
+          "contacted": 801630,
+          "deferred_minutes": 0,
+          "minutes": 47338984,
+          "accepted180": 23547,
+          "open180": 4782,
+          "accrued_units": 2888180,
+          "empty": 20417,
+          "rate": 0.510425,
+          "lower": 0.5055253892355638,
+          "upper": 0.5153226085963071,
+          "delta": 0.0,
+          "improved": 0,
+          "worsened": 0,
+          "paired_mc95": [
+            0.0,
+            0.0
+          ],
+          "minutes_change_mc95": [
+            -23.169884090188546,
+            -22.72751590981145
+          ],
+          "hours_batch": 19.724576666666668,
+          "hours": 29.635392955965393,
+          "per100": 3.3211082419570124,
+          "units": 108.48439319385494,
+          "stops": {
+            "accepted": 26623,
+            "no_qualified_quote": 13806,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 18241,
+            "rights_or_recipient_hold": 11407,
+            "manual_terms_hold": 6287,
+            "delivery_failed": 3254,
+            "commercial_decline": 11466,
+            "failed_reproduction": 8145,
+            "manual_final_hold": 1722
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 59695,
+              "reused": 39789,
+              "redirected": 0,
+              "remaining": 6781,
+              "minutes": 1154088
+            },
+            "quote": {
+              "reached": 82710,
+              "duplicate": 28909,
+              "full": 49712,
+              "reused": 32998,
+              "redirected": 0,
+              "remaining": 5897,
+              "minutes": 761964
+            },
+            "buyer": {
+              "reached": 62617,
+              "duplicate": 21843,
+              "full": 37619,
+              "reused": 24998,
+              "redirected": 0,
+              "remaining": 4378,
+              "minutes": 689519
+            }
+          }
+        },
+        "scope": {
+          "label": "Reuse + scope gap",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 88730,
+          "quoted": 69655,
+          "signed": 40161,
+          "delivered": 36871,
+          "accepted": 26917,
+          "contacted": 801630,
+          "deferred_minutes": 631416,
+          "minutes": 47062317,
+          "accepted180": 23811,
+          "open180": 4829,
+          "accrued_units": 2918200,
+          "empty": 20267,
+          "rate": 0.506675,
+          "lower": 0.5017751209185117,
+          "upper": 0.5115735971177221,
+          "delta": -0.00375,
+          "improved": 150,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.004349006183365575,
+            -0.003150993816634425
+          ],
+          "minutes_change_mc95": [
+            -30.195834942027588,
+            -29.534915057972412
+          ],
+          "hours_batch": 19.60929875,
+          "hours": 29.140392688635433,
+          "per100": 3.357783516085975,
+          "units": 108.41475647360404,
+          "stops": {
+            "accepted": 26917,
+            "no_qualified_quote": 13954,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 17342,
+            "rights_or_recipient_hold": 11539,
+            "manual_terms_hold": 6352,
+            "delivery_failed": 3290,
+            "commercial_decline": 11603,
+            "failed_reproduction": 8208,
+            "manual_final_hold": 1746
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 59695,
+              "reused": 39789,
+              "redirected": 25493,
+              "remaining": 9018,
+              "minutes": 1358032
+            },
+            "quote": {
+              "reached": 83609,
+              "duplicate": 29218,
+              "full": 50270,
+              "reused": 33339,
+              "redirected": 0,
+              "remaining": 5966,
+              "minutes": 770458
+            },
+            "buyer": {
+              "reached": 63303,
+              "duplicate": 22091,
+              "full": 38043,
+              "reused": 25260,
+              "redirected": 0,
+              "remaining": 4440,
+              "minutes": 697251
+            }
+          }
+        },
+        "quote": {
+          "label": "Reuse + quote gap",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 87831,
+          "quoted": 69702,
+          "signed": 40186,
+          "delivered": 36893,
+          "accepted": 26927,
+          "contacted": 801630,
+          "deferred_minutes": 631416,
+          "minutes": 46913034,
+          "accepted180": 23801,
+          "open180": 4851,
+          "accrued_units": 2921420,
+          "empty": 20275,
+          "rate": 0.506875,
+          "lower": 0.5019751282691871,
+          "upper": 0.5117735513561474,
+          "delta": -0.00355,
+          "improved": 142,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.004132872326846742,
+            -0.0029671276731532584
+          ],
+          "minutes_change_mc95": [
+            -33.85914307387381,
+            -33.335756926126194
+          ],
+          "hours_batch": 19.5470975,
+          "hours": 29.037170869387605,
+          "per100": 3.359030974389681,
+          "units": 108.49407657741301,
+          "stops": {
+            "accepted": 26927,
+            "no_qualified_quote": 13008,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 18241,
+            "rights_or_recipient_hold": 11557,
+            "manual_terms_hold": 6351,
+            "delivery_failed": 3293,
+            "commercial_decline": 11608,
+            "failed_reproduction": 8227,
+            "manual_final_hold": 1739
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 59695,
+              "reused": 39789,
+              "redirected": 0,
+              "remaining": 6781,
+              "minutes": 1154088
+            },
+            "quote": {
+              "reached": 82710,
+              "duplicate": 28909,
+              "full": 49712,
+              "reused": 32998,
+              "redirected": 21058,
+              "remaining": 7699,
+              "minutes": 888312
+            },
+            "buyer": {
+              "reached": 63351,
+              "duplicate": 22088,
+              "full": 38073,
+              "reused": 25278,
+              "redirected": 0,
+              "remaining": 4427,
+              "minutes": 697797
+            }
+          }
+        },
+        "buyer": {
+          "label": "Reuse + buyer gap",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 87831,
+          "quoted": 68904,
+          "signed": 40163,
+          "delivered": 36881,
+          "accepted": 26928,
+          "contacted": 801630,
+          "deferred_minutes": 631416,
+          "minutes": 46848352,
+          "accepted180": 23828,
+          "open180": 4817,
+          "accrued_units": 2920700,
+          "empty": 20269,
+          "rate": 0.506725,
+          "lower": 0.5018251226826723,
+          "upper": 0.5116235857508367,
+          "delta": -0.0037,
+          "improved": 148,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.004295014338862171,
+            -0.003104985661137829
+          ],
+          "minutes_change_mc95": [
+            -35.44445926156418,
+            -34.984540738435825
+          ],
+          "hours_batch": 19.520146666666665,
+          "hours": 28.99605862547039,
+          "per100": 3.3591557202200515,
+          "units": 108.46330956625074,
+          "stops": {
+            "accepted": 26928,
+            "no_qualified_quote": 13806,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 18241,
+            "rights_or_recipient_hold": 11533,
+            "manual_terms_hold": 6287,
+            "delivery_failed": 3282,
+            "commercial_decline": 10921,
+            "failed_reproduction": 8219,
+            "manual_final_hold": 1734
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 59695,
+              "reused": 39789,
+              "redirected": 0,
+              "remaining": 6781,
+              "minutes": 1154088
+            },
+            "quote": {
+              "reached": 82710,
+              "duplicate": 28909,
+              "full": 49712,
+              "reused": 32998,
+              "redirected": 0,
+              "remaining": 5897,
+              "minutes": 761964
+            },
+            "buyer": {
+              "reached": 62617,
+              "duplicate": 21843,
+              "full": 37619,
+              "reused": 24998,
+              "redirected": 15922,
+              "remaining": 5725,
+              "minutes": 800973
+            }
+          }
+        },
+        "targeted": {
+          "label": "Reuse + all stages",
+          "runs": 40000,
+          "called": 190362,
+          "scoped": 88730,
+          "quoted": 70459,
+          "signed": 41040,
+          "delivered": 37683,
+          "accepted": 27540,
+          "contacted": 801630,
+          "deferred_minutes": 631416,
+          "minutes": 47413917,
+          "accepted180": 24356,
+          "open180": 4938,
+          "accrued_units": 2985300,
+          "empty": 19972,
+          "rate": 0.4993,
+          "lower": 0.49440039732703,
+          "upper": 0.5041997371111178,
+          "delta": -0.011125,
+          "improved": 445,
+          "worsened": 0,
+          "paired_mc95": [
+            -0.012152903188047931,
+            -0.010097096811952068
+          ],
+          "minutes_change_mc95": [
+            -21.42608021863526,
+            -20.724669781364742
+          ],
+          "hours_batch": 19.75579875,
+          "hours": 28.693970588235295,
+          "per100": 3.435500168406871,
+          "units": 108.39869281045752,
+          "stops": {
+            "accepted": 27540,
+            "no_qualified_quote": 13150,
+            "fit_unverified": 84290,
+            "missing_authority": 5121,
+            "no_scope": 17342,
+            "rights_or_recipient_hold": 11818,
+            "manual_terms_hold": 6416,
+            "delivery_failed": 3357,
+            "commercial_decline": 11185,
+            "failed_reproduction": 8367,
+            "manual_final_hold": 1776
+          },
+          "stages": {
+            "scope": {
+              "reached": 99484,
+              "duplicate": 34725,
+              "full": 59695,
+              "reused": 39789,
+              "redirected": 25493,
+              "remaining": 9018,
+              "minutes": 1358032
+            },
+            "quote": {
+              "reached": 83609,
+              "duplicate": 29218,
+              "full": 50270,
+              "reused": 33339,
+              "redirected": 21280,
+              "remaining": 7791,
+              "minutes": 898138
+            },
+            "buyer": {
+              "reached": 64043,
+              "duplicate": 22337,
+              "full": 38500,
+              "reused": 25543,
+              "redirected": 16265,
+              "remaining": 5869,
+              "minutes": 819441
+            }
+          }
+        }
+      },
+      "below_half": true,
+      "interval_below_half": false,
+      "lower_hours_batch": true,
+      "lower_hours_acceptance": true
+    }
+  },
+  "primary": "targeted",
+  "splits": [
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 495,
+      "minutes": 1223081,
+      "accepted": 677
+    },
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 495,
+      "minutes": 1206801,
+      "accepted": 677
+    },
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 495,
+      "minutes": 1200110,
+      "accepted": 677
+    },
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1191288,
+      "accepted": 680
+    },
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 490,
+      "minutes": 1189145,
+      "accepted": 687
+    },
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 492,
+      "minutes": 1187673,
+      "accepted": 685
+    },
+    {
+      "wave": "reference",
+      "seed": 101,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 485,
+      "minutes": 1200498,
+      "accepted": 698
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1214622,
+      "accepted": 695
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1199318,
+      "accepted": 695
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1191010,
+      "accepted": 695
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1184201,
+      "accepted": 705
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1181514,
+      "accepted": 708
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1179269,
+      "accepted": 701
+    },
+    {
+      "wave": "reference",
+      "seed": 102,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 491,
+      "minutes": 1193679,
+      "accepted": 724
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1196426,
+      "accepted": 664
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1180706,
+      "accepted": 664
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1173531,
+      "accepted": 664
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 519,
+      "minutes": 1166007,
+      "accepted": 668
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1162652,
+      "accepted": 670
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1161801,
+      "accepted": 672
+    },
+    {
+      "wave": "reference",
+      "seed": 103,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1174977,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1208252,
+      "accepted": 677
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1192380,
+      "accepted": 677
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1185683,
+      "accepted": 677
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1177959,
+      "accepted": 685
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1175366,
+      "accepted": 686
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1173598,
+      "accepted": 686
+    },
+    {
+      "wave": "reference",
+      "seed": 104,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 490,
+      "minutes": 1187584,
+      "accepted": 705
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 472,
+      "minutes": 1215010,
+      "accepted": 701
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 472,
+      "minutes": 1199130,
+      "accepted": 701
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 472,
+      "minutes": 1191662,
+      "accepted": 701
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 471,
+      "minutes": 1183554,
+      "accepted": 705
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 470,
+      "minutes": 1180506,
+      "accepted": 707
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 466,
+      "minutes": 1180325,
+      "accepted": 714
+    },
+    {
+      "wave": "reference",
+      "seed": 105,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 463,
+      "minutes": 1192946,
+      "accepted": 725
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1193558,
+      "accepted": 657
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1177358,
+      "accepted": 657
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1171227,
+      "accepted": 657
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1161854,
+      "accepted": 661
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1160146,
+      "accepted": 666
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1158891,
+      "accepted": 667
+    },
+    {
+      "wave": "reference",
+      "seed": 106,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1171025,
+      "accepted": 680
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1210033,
+      "accepted": 676
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1193969,
+      "accepted": 676
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1186166,
+      "accepted": 676
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1178265,
+      "accepted": 679
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1174902,
+      "accepted": 679
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1174022,
+      "accepted": 685
+    },
+    {
+      "wave": "reference",
+      "seed": 107,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1187160,
+      "accepted": 691
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1202310,
+      "accepted": 653
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1186398,
+      "accepted": 653
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1179651,
+      "accepted": 653
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1173069,
+      "accepted": 660
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1168614,
+      "accepted": 661
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1167043,
+      "accepted": 658
+    },
+    {
+      "wave": "reference",
+      "seed": 108,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 499,
+      "minutes": 1181310,
+      "accepted": 673
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1192744,
+      "accepted": 648
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1177208,
+      "accepted": 648
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1170613,
+      "accepted": 648
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1163310,
+      "accepted": 654
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1159424,
+      "accepted": 655
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1158675,
+      "accepted": 659
+    },
+    {
+      "wave": "reference",
+      "seed": 109,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1171333,
+      "accepted": 672
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1211334,
+      "accepted": 668
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1195270,
+      "accepted": 668
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1188702,
+      "accepted": 668
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1181674,
+      "accepted": 678
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 495,
+      "minutes": 1177155,
+      "accepted": 675
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1176215,
+      "accepted": 674
+    },
+    {
+      "wave": "reference",
+      "seed": 110,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 489,
+      "minutes": 1189918,
+      "accepted": 691
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 488,
+      "minutes": 1212180,
+      "accepted": 711
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 488,
+      "minutes": 1196532,
+      "accepted": 711
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 488,
+      "minutes": 1188989,
+      "accepted": 711
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 481,
+      "minutes": 1183680,
+      "accepted": 722
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 488,
+      "minutes": 1177511,
+      "accepted": 715
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 484,
+      "minutes": 1177058,
+      "accepted": 720
+    },
+    {
+      "wave": "reference",
+      "seed": 111,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 477,
+      "minutes": 1191658,
+      "accepted": 735
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1220713,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1204921,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1197934,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1190638,
+      "accepted": 690
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1186829,
+      "accepted": 688
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1186027,
+      "accepted": 691
+    },
+    {
+      "wave": "reference",
+      "seed": 112,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1199290,
+      "accepted": 705
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1190756,
+      "accepted": 648
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1174812,
+      "accepted": 648
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1169215,
+      "accepted": 648
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1162942,
+      "accepted": 659
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1158721,
+      "accepted": 660
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1156848,
+      "accepted": 658
+    },
+    {
+      "wave": "reference",
+      "seed": 113,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1172156,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1216746,
+      "accepted": 667
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1200442,
+      "accepted": 667
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1194125,
+      "accepted": 667
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1186830,
+      "accepted": 678
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1183458,
+      "accepted": 675
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1180775,
+      "accepted": 672
+    },
+    {
+      "wave": "reference",
+      "seed": 114,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1195616,
+      "accepted": 692
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1204470,
+      "accepted": 660
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1188686,
+      "accepted": 660
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1181076,
+      "accepted": 660
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1173786,
+      "accepted": 665
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1170180,
+      "accepted": 663
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1169478,
+      "accepted": 671
+    },
+    {
+      "wave": "reference",
+      "seed": 115,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1182951,
+      "accepted": 679
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 525,
+      "minutes": 1185508,
+      "accepted": 636
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 525,
+      "minutes": 1169460,
+      "accepted": 636
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 525,
+      "minutes": 1163789,
+      "accepted": 636
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1155703,
+      "accepted": 641
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1152670,
+      "accepted": 644
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 519,
+      "minutes": 1151388,
+      "accepted": 643
+    },
+    {
+      "wave": "reference",
+      "seed": 116,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1164339,
+      "accepted": 656
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 533,
+      "minutes": 1201667,
+      "accepted": 644
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 533,
+      "minutes": 1185163,
+      "accepted": 644
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 533,
+      "minutes": 1178372,
+      "accepted": 644
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 527,
+      "minutes": 1171195,
+      "accepted": 652
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 529,
+      "minutes": 1167196,
+      "accepted": 651
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 530,
+      "minutes": 1165284,
+      "accepted": 649
+    },
+    {
+      "wave": "reference",
+      "seed": 117,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 519,
+      "minutes": 1180229,
+      "accepted": 665
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1210733,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1194669,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1187449,
+      "accepted": 682
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1181868,
+      "accepted": 693
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1175334,
+      "accepted": 684
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1175186,
+      "accepted": 692
+    },
+    {
+      "wave": "reference",
+      "seed": 118,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1189917,
+      "accepted": 706
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1210702,
+      "accepted": 696
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1194558,
+      "accepted": 696
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1187515,
+      "accepted": 696
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1180390,
+      "accepted": 705
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1176345,
+      "accepted": 701
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1175151,
+      "accepted": 704
+    },
+    {
+      "wave": "reference",
+      "seed": 119,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 492,
+      "minutes": 1189263,
+      "accepted": 718
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 473,
+      "minutes": 1221866,
+      "accepted": 708
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 473,
+      "minutes": 1205962,
+      "accepted": 708
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 473,
+      "minutes": 1198673,
+      "accepted": 708
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 468,
+      "minutes": 1192248,
+      "accepted": 722
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 467,
+      "minutes": 1187990,
+      "accepted": 719
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 467,
+      "minutes": 1186612,
+      "accepted": 717
+    },
+    {
+      "wave": "reference",
+      "seed": 120,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 456,
+      "minutes": 1201592,
+      "accepted": 742
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1204616,
+      "accepted": 642
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1188528,
+      "accepted": 642
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1182072,
+      "accepted": 642
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1176266,
+      "accepted": 655
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1170467,
+      "accepted": 648
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1169421,
+      "accepted": 649
+    },
+    {
+      "wave": "validation",
+      "seed": 201,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1184322,
+      "accepted": 668
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1205505,
+      "accepted": 639
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1190089,
+      "accepted": 639
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1183329,
+      "accepted": 639
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1177583,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1172810,
+      "accepted": 642
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1171574,
+      "accepted": 651
+    },
+    {
+      "wave": "validation",
+      "seed": 202,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1186371,
+      "accepted": 665
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1193819,
+      "accepted": 668
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1178235,
+      "accepted": 668
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1171180,
+      "accepted": 668
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1164011,
+      "accepted": 675
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1161104,
+      "accepted": 675
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 499,
+      "minutes": 1159215,
+      "accepted": 678
+    },
+    {
+      "wave": "validation",
+      "seed": 203,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 492,
+      "minutes": 1173318,
+      "accepted": 692
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 531,
+      "minutes": 1207529,
+      "accepted": 649
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 531,
+      "minutes": 1191785,
+      "accepted": 649
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 531,
+      "minutes": 1184460,
+      "accepted": 649
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 528,
+      "minutes": 1178259,
+      "accepted": 654
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 525,
+      "minutes": 1174727,
+      "accepted": 661
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 529,
+      "minutes": 1172524,
+      "accepted": 655
+    },
+    {
+      "wave": "validation",
+      "seed": 204,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 520,
+      "minutes": 1188183,
+      "accepted": 672
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1213569,
+      "accepted": 681
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1198065,
+      "accepted": 681
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1190146,
+      "accepted": 681
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 491,
+      "minutes": 1184283,
+      "accepted": 691
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 491,
+      "minutes": 1179657,
+      "accepted": 689
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 492,
+      "minutes": 1178625,
+      "accepted": 692
+    },
+    {
+      "wave": "validation",
+      "seed": 205,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 479,
+      "minutes": 1193407,
+      "accepted": 710
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1197943,
+      "accepted": 665
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1182095,
+      "accepted": 665
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1175697,
+      "accepted": 665
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 499,
+      "minutes": 1169211,
+      "accepted": 677
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1164137,
+      "accepted": 669
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1163090,
+      "accepted": 670
+    },
+    {
+      "wave": "validation",
+      "seed": 206,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1176838,
+      "accepted": 686
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1183334,
+      "accepted": 678
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1167606,
+      "accepted": 678
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1160654,
+      "accepted": 678
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1154674,
+      "accepted": 690
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1149942,
+      "accepted": 688
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1148188,
+      "accepted": 683
+    },
+    {
+      "wave": "validation",
+      "seed": 207,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1163057,
+      "accepted": 705
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1220198,
+      "accepted": 657
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1204390,
+      "accepted": 657
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1196397,
+      "accepted": 657
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1190012,
+      "accepted": 662
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1185807,
+      "accepted": 666
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1183970,
+      "accepted": 664
+    },
+    {
+      "wave": "validation",
+      "seed": 208,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1198691,
+      "accepted": 678
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1208337,
+      "accepted": 640
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1192633,
+      "accepted": 640
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1185346,
+      "accepted": 640
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1177928,
+      "accepted": 646
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1175775,
+      "accepted": 656
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1172988,
+      "accepted": 647
+    },
+    {
+      "wave": "validation",
+      "seed": 209,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 494,
+      "minutes": 1187652,
+      "accepted": 670
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1200727,
+      "accepted": 655
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1185279,
+      "accepted": 655
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1178088,
+      "accepted": 655
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1171715,
+      "accepted": 663
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1167623,
+      "accepted": 659
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1166448,
+      "accepted": 667
+    },
+    {
+      "wave": "validation",
+      "seed": 210,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1180611,
+      "accepted": 679
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1197558,
+      "accepted": 632
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1181646,
+      "accepted": 632
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1174723,
+      "accepted": 632
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 519,
+      "minutes": 1167700,
+      "accepted": 641
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1163562,
+      "accepted": 638
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 523,
+      "minutes": 1162241,
+      "accepted": 639
+    },
+    {
+      "wave": "validation",
+      "seed": 211,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1175975,
+      "accepted": 654
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1196613,
+      "accepted": 644
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1180837,
+      "accepted": 644
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1174265,
+      "accepted": 644
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 520,
+      "minutes": 1166724,
+      "accepted": 653
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 519,
+      "minutes": 1164249,
+      "accepted": 657
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1162024,
+      "accepted": 651
+    },
+    {
+      "wave": "validation",
+      "seed": 212,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1176274,
+      "accepted": 674
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1199298,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1183674,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1177692,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1170342,
+      "accepted": 658
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1166877,
+      "accepted": 656
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1165232,
+      "accepted": 654
+    },
+    {
+      "wave": "validation",
+      "seed": 213,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1178472,
+      "accepted": 669
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1200689,
+      "accepted": 643
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1184713,
+      "accepted": 643
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 516,
+      "minutes": 1177582,
+      "accepted": 643
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1171356,
+      "accepted": 656
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1167017,
+      "accepted": 652
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1165288,
+      "accepted": 652
+    },
+    {
+      "wave": "validation",
+      "seed": 214,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1180591,
+      "accepted": 674
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1204370,
+      "accepted": 661
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1188746,
+      "accepted": 661
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1180504,
+      "accepted": 661
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1173318,
+      "accepted": 668
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1170937,
+      "accepted": 669
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1168555,
+      "accepted": 670
+    },
+    {
+      "wave": "validation",
+      "seed": 215,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1183251,
+      "accepted": 686
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1199933,
+      "accepted": 675
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1183965,
+      "accepted": 675
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1177339,
+      "accepted": 675
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1170513,
+      "accepted": 683
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1166625,
+      "accepted": 687
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1164780,
+      "accepted": 682
+    },
+    {
+      "wave": "validation",
+      "seed": 216,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1179248,
+      "accepted": 702
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1200732,
+      "accepted": 652
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1184780,
+      "accepted": 652
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1178020,
+      "accepted": 652
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1171115,
+      "accepted": 658
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1167543,
+      "accepted": 661
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1165617,
+      "accepted": 657
+    },
+    {
+      "wave": "validation",
+      "seed": 217,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1180252,
+      "accepted": 672
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1208718,
+      "accepted": 704
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1192926,
+      "accepted": 704
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1186384,
+      "accepted": 704
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 489,
+      "minutes": 1178691,
+      "accepted": 708
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 488,
+      "minutes": 1176337,
+      "accepted": 712
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 489,
+      "minutes": 1173868,
+      "accepted": 711
+    },
+    {
+      "wave": "validation",
+      "seed": 218,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 480,
+      "minutes": 1187773,
+      "accepted": 723
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1198156,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1182916,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1175855,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1169513,
+      "accepted": 659
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 505,
+      "minutes": 1165596,
+      "accepted": 658
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1164808,
+      "accepted": 667
+    },
+    {
+      "wave": "validation",
+      "seed": 219,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 491,
+      "minutes": 1178860,
+      "accepted": 685
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1204290,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1188370,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1181716,
+      "accepted": 650
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 507,
+      "minutes": 1175383,
+      "accepted": 660
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1170699,
+      "accepted": 660
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 506,
+      "minutes": 1169170,
+      "accepted": 660
+    },
+    {
+      "wave": "validation",
+      "seed": 220,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1183751,
+      "accepted": 680
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1212727,
+      "accepted": 664
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1196807,
+      "accepted": 664
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1188855,
+      "accepted": 664
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1183045,
+      "accepted": 674
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1177736,
+      "accepted": 668
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 509,
+      "minutes": 1176365,
+      "accepted": 669
+    },
+    {
+      "wave": "replication",
+      "seed": 221,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 504,
+      "minutes": 1191406,
+      "accepted": 683
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1192952,
+      "accepted": 654
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1176968,
+      "accepted": 654
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1170411,
+      "accepted": 654
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1162557,
+      "accepted": 659
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1158692,
+      "accepted": 660
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1157906,
+      "accepted": 662
+    },
+    {
+      "wave": "replication",
+      "seed": 222,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1170341,
+      "accepted": 673
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1208559,
+      "accepted": 656
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1192823,
+      "accepted": 656
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1185957,
+      "accepted": 656
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 520,
+      "minutes": 1178925,
+      "accepted": 662
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 519,
+      "minutes": 1175255,
+      "accepted": 661
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 518,
+      "minutes": 1173784,
+      "accepted": 663
+    },
+    {
+      "wave": "replication",
+      "seed": 223,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 513,
+      "minutes": 1187614,
+      "accepted": 674
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1209770,
+      "accepted": 679
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1193674,
+      "accepted": 679
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 515,
+      "minutes": 1188117,
+      "accepted": 679
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1181142,
+      "accepted": 686
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1177629,
+      "accepted": 690
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1175066,
+      "accepted": 684
+    },
+    {
+      "wave": "replication",
+      "seed": 224,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1190041,
+      "accepted": 704
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1228046,
+      "accepted": 695
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1212262,
+      "accepted": 695
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1203780,
+      "accepted": 695
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 492,
+      "minutes": 1195524,
+      "accepted": 698
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 488,
+      "minutes": 1193589,
+      "accepted": 707
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 490,
+      "minutes": 1191559,
+      "accepted": 702
+    },
+    {
+      "wave": "replication",
+      "seed": 225,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 484,
+      "minutes": 1205087,
+      "accepted": 719
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 486,
+      "minutes": 1226388,
+      "accepted": 727
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 486,
+      "minutes": 1210372,
+      "accepted": 727
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 486,
+      "minutes": 1201932,
+      "accepted": 727
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 484,
+      "minutes": 1194174,
+      "accepted": 731
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 486,
+      "minutes": 1190401,
+      "accepted": 731
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 483,
+      "minutes": 1189346,
+      "accepted": 732
+    },
+    {
+      "wave": "replication",
+      "seed": 226,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 480,
+      "minutes": 1202238,
+      "accepted": 741
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 483,
+      "minutes": 1215136,
+      "accepted": 716
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 483,
+      "minutes": 1200192,
+      "accepted": 716
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 483,
+      "minutes": 1191943,
+      "accepted": 716
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 481,
+      "minutes": 1185222,
+      "accepted": 720
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 481,
+      "minutes": 1182314,
+      "accepted": 724
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 478,
+      "minutes": 1180835,
+      "accepted": 722
+    },
+    {
+      "wave": "replication",
+      "seed": 227,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 474,
+      "minutes": 1194452,
+      "accepted": 734
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1203954,
+      "accepted": 674
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1188450,
+      "accepted": 674
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 503,
+      "minutes": 1181211,
+      "accepted": 674
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1175324,
+      "accepted": 686
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 499,
+      "minutes": 1170688,
+      "accepted": 681
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1168801,
+      "accepted": 681
+    },
+    {
+      "wave": "replication",
+      "seed": 228,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 490,
+      "minutes": 1183596,
+      "accepted": 700
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1215311,
+      "accepted": 675
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1199247,
+      "accepted": 675
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1191975,
+      "accepted": 675
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1184985,
+      "accepted": 680
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 494,
+      "minutes": 1181917,
+      "accepted": 686
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 499,
+      "minutes": 1179054,
+      "accepted": 678
+    },
+    {
+      "wave": "replication",
+      "seed": 229,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 490,
+      "minutes": 1194254,
+      "accepted": 694
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1219454,
+      "accepted": 666
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1203302,
+      "accepted": 666
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1195573,
+      "accepted": 666
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 495,
+      "minutes": 1188413,
+      "accepted": 676
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 494,
+      "minutes": 1185285,
+      "accepted": 674
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 492,
+      "minutes": 1183432,
+      "accepted": 677
+    },
+    {
+      "wave": "replication",
+      "seed": 230,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 485,
+      "minutes": 1198445,
+      "accepted": 696
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 528,
+      "minutes": 1201913,
+      "accepted": 653
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 528,
+      "minutes": 1186697,
+      "accepted": 653
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 528,
+      "minutes": 1179804,
+      "accepted": 653
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 523,
+      "minutes": 1174985,
+      "accepted": 663
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1169411,
+      "accepted": 659
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1168130,
+      "accepted": 665
+    },
+    {
+      "wave": "replication",
+      "seed": 231,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 512,
+      "minutes": 1183416,
+      "accepted": 681
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1205820,
+      "accepted": 650
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1189292,
+      "accepted": 650
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 524,
+      "minutes": 1182600,
+      "accepted": 650
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1174019,
+      "accepted": 654
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 522,
+      "minutes": 1170580,
+      "accepted": 653
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 521,
+      "minutes": 1169614,
+      "accepted": 654
+    },
+    {
+      "wave": "replication",
+      "seed": 232,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 514,
+      "minutes": 1182296,
+      "accepted": 663
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1225308,
+      "accepted": 689
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1209972,
+      "accepted": 689
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 502,
+      "minutes": 1201530,
+      "accepted": 689
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1194262,
+      "accepted": 693
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1191178,
+      "accepted": 694
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 500,
+      "minutes": 1189421,
+      "accepted": 692
+    },
+    {
+      "wave": "replication",
+      "seed": 233,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 498,
+      "minutes": 1202567,
+      "accepted": 701
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 536,
+      "minutes": 1192246,
+      "accepted": 631
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 536,
+      "minutes": 1176422,
+      "accepted": 631
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 536,
+      "minutes": 1169545,
+      "accepted": 631
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 532,
+      "minutes": 1162128,
+      "accepted": 636
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 534,
+      "minutes": 1158081,
+      "accepted": 637
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 532,
+      "minutes": 1157473,
+      "accepted": 641
+    },
+    {
+      "wave": "replication",
+      "seed": 234,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 526,
+      "minutes": 1170346,
+      "accepted": 652
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 468,
+      "minutes": 1221036,
+      "accepted": 721
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 468,
+      "minutes": 1205348,
+      "accepted": 721
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 468,
+      "minutes": 1197769,
+      "accepted": 721
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 466,
+      "minutes": 1190791,
+      "accepted": 728
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 466,
+      "minutes": 1187075,
+      "accepted": 728
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 465,
+      "minutes": 1185924,
+      "accepted": 731
+    },
+    {
+      "wave": "replication",
+      "seed": 235,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 461,
+      "minutes": 1199709,
+      "accepted": 745
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1211570,
+      "accepted": 681
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1195146,
+      "accepted": 681
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 501,
+      "minutes": 1188601,
+      "accepted": 681
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1181125,
+      "accepted": 688
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 499,
+      "minutes": 1177141,
+      "accepted": 686
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1175453,
+      "accepted": 688
+    },
+    {
+      "wave": "replication",
+      "seed": 236,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 490,
+      "minutes": 1189422,
+      "accepted": 700
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 532,
+      "minutes": 1185644,
+      "accepted": 640
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 532,
+      "minutes": 1169700,
+      "accepted": 640
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 532,
+      "minutes": 1163409,
+      "accepted": 640
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 527,
+      "minutes": 1157201,
+      "accepted": 648
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 529,
+      "minutes": 1152513,
+      "accepted": 652
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 528,
+      "minutes": 1150944,
+      "accepted": 647
+    },
+    {
+      "wave": "replication",
+      "seed": 237,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 520,
+      "minutes": 1165805,
+      "accepted": 667
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1202870,
+      "accepted": 667
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1187110,
+      "accepted": 667
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 511,
+      "minutes": 1179762,
+      "accepted": 667
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1172005,
+      "accepted": 673
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1168641,
+      "accepted": 671
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 510,
+      "minutes": 1167089,
+      "accepted": 671
+    },
+    {
+      "wave": "replication",
+      "seed": 238,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 508,
+      "minutes": 1179853,
+      "accepted": 682
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 529,
+      "minutes": 1208703,
+      "accepted": 660
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 529,
+      "minutes": 1192743,
+      "accepted": 660
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 529,
+      "minutes": 1184869,
+      "accepted": 660
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 528,
+      "minutes": 1176337,
+      "accepted": 663
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 527,
+      "minutes": 1174091,
+      "accepted": 667
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 523,
+      "minutes": 1172591,
+      "accepted": 672
+    },
+    {
+      "wave": "replication",
+      "seed": 239,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 520,
+      "minutes": 1185242,
+      "accepted": 682
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "control",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1223591,
+      "accepted": 690
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "defer",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1207711,
+      "accepted": 690
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "reuse",
+      "runs": 1000,
+      "empty": 497,
+      "minutes": 1199892,
+      "accepted": 690
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "scope",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1191556,
+      "accepted": 692
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "quote",
+      "runs": 1000,
+      "empty": 495,
+      "minutes": 1189326,
+      "accepted": 695
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "buyer",
+      "runs": 1000,
+      "empty": 496,
+      "minutes": 1187939,
+      "accepted": 698
+    },
+    {
+      "wave": "replication",
+      "seed": 240,
+      "plan": "targeted",
+      "runs": 1000,
+      "empty": 493,
+      "minutes": 1200890,
+      "accepted": 705
+    }
+  ],
+  "stress": [
+    {
+      "key": "same",
+      "label": "Shared blocker",
+      "detail": "All three candidate items at a stage repeat the same information or are all new.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 1,
+        "lookup": 2,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "Shared blocker",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 87831,
+        "quoted": 68904,
+        "signed": 39744,
+        "delivered": 36490,
+        "accepted": 26623,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 46838829,
+        "accepted180": 23547,
+        "open180": 4782,
+        "accrued_units": 2888180,
+        "empty": 20417,
+        "rate": 0.510425,
+        "lower": 0.5055253892355638,
+        "upper": 0.5153226085963071,
+        "delta": 0.0,
+        "improved": 0,
+        "worsened": 0,
+        "paired_mc95": [
+          0.0,
+          0.0
+        ],
+        "minutes_change_mc95": [
+          -35.67409771364651,
+          -35.231052286353496
+        ],
+        "hours_batch": 19.51617875,
+        "hours": 29.322283364008563,
+        "per100": 3.3211082419570124,
+        "units": 108.48439319385494,
+        "stops": {
+          "accepted": 26623,
+          "no_qualified_quote": 13806,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 18241,
+          "rights_or_recipient_hold": 11407,
+          "manual_terms_hold": 6287,
+          "delivery_failed": 3254,
+          "commercial_decline": 11466,
+          "failed_reproduction": 8145,
+          "manual_final_hold": 1722
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 7619,
+            "remaining": 12149,
+            "minutes": 1215040
+          },
+          "quote": {
+            "reached": 82710,
+            "duplicate": 28909,
+            "full": 49712,
+            "reused": 32998,
+            "redirected": 6194,
+            "remaining": 10206,
+            "minutes": 799128
+          },
+          "buyer": {
+            "reached": 62617,
+            "duplicate": 21843,
+            "full": 37619,
+            "reused": 24998,
+            "redirected": 4735,
+            "remaining": 7668,
+            "minutes": 722664
+          }
+        }
+      }
+    },
+    {
+      "key": "partial",
+      "label": "Some shared blockers",
+      "detail": "Half of the alternatives inherit the primary item's overlap status.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 0.5,
+        "lookup": 2,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "Some shared blockers",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 88310,
+        "quoted": 69726,
+        "signed": 40462,
+        "delivered": 37147,
+        "accepted": 27120,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 47152027,
+        "accepted180": 23996,
+        "open180": 4860,
+        "accrued_units": 2942120,
+        "empty": 20175,
+        "rate": 0.504375,
+        "lower": 0.499475092738772,
+        "upper": 0.5092740670228045,
+        "delta": -0.00605,
+        "improved": 242,
+        "worsened": 0,
+        "paired_mc95": [
+          -0.006809961271663471,
+          -0.005290038728336529
+        ],
+        "minutes_change_mc95": [
+          -27.918266728833768,
+          -27.32698327116623
+        ],
+        "hours_batch": 19.64667791666667,
+        "hours": 28.97740105703048,
+        "per100": 3.3831069196512105,
+        "units": 108.48525073746313,
+        "stops": {
+          "accepted": 27120,
+          "no_qualified_quote": 13463,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 17762,
+          "rights_or_recipient_hold": 11621,
+          "manual_terms_hold": 6356,
+          "delivery_failed": 3315,
+          "commercial_decline": 11287,
+          "failed_reproduction": 8273,
+          "manual_final_hold": 1754
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 17495,
+            "remaining": 10479,
+            "minutes": 1294048
+          },
+          "quote": {
+            "reached": 83189,
+            "duplicate": 29071,
+            "full": 50009,
+            "reused": 33180,
+            "redirected": 14442,
+            "remaining": 8969,
+            "minutes": 853138
+          },
+          "buyer": {
+            "reached": 63370,
+            "duplicate": 22116,
+            "full": 38086,
+            "reused": 25284,
+            "redirected": 11051,
+            "remaining": 6744,
+            "minutes": 775387
+          }
+        }
+      }
+    },
+    {
+      "key": "thin",
+      "label": "Sparse records",
+      "detail": "Only 40% of prior work can be located in the current register.",
+      "setting": {
+        "coverage": 0.4,
+        "false_match": 0,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 0,
+        "lookup": 2,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "Sparse records",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 88259,
+        "quoted": 69677,
+        "signed": 40394,
+        "delivered": 37088,
+        "accepted": 27095,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 47763673,
+        "accepted180": 23969,
+        "open180": 4855,
+        "accrued_units": 2936480,
+        "empty": 20199,
+        "rate": 0.504975,
+        "lower": 0.5000750900939065,
+        "upper": 0.509873954434972,
+        "delta": -0.00545,
+        "improved": 218,
+        "worsened": 0,
+        "paired_mc95": [
+          -0.006171511182421769,
+          -0.004728488817578231
+        ],
+        "minutes_change_mc95": [
+          -12.59112168592368,
+          -12.071828314076319
+        ],
+        "hours_batch": 19.901530416666667,
+        "hours": 29.380373377621947,
+        "per100": 3.379988273891945,
+        "units": 108.37719136372024,
+        "stops": {
+          "accepted": 27095,
+          "no_qualified_quote": 13461,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 17813,
+          "rights_or_recipient_hold": 11608,
+          "manual_terms_hold": 6355,
+          "delivery_failed": 3306,
+          "commercial_decline": 11320,
+          "failed_reproduction": 8245,
+          "manual_final_hold": 1748
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 79620,
+            "reused": 19864,
+            "redirected": 12713,
+            "remaining": 21834,
+            "minutes": 1574592
+          },
+          "quote": {
+            "reached": 83138,
+            "duplicate": 29049,
+            "full": 66452,
+            "reused": 16686,
+            "redirected": 10698,
+            "remaining": 18396,
+            "minutes": 1027888
+          },
+          "buyer": {
+            "reached": 63322,
+            "duplicate": 22077,
+            "full": 50665,
+            "reused": 12657,
+            "redirected": 8015,
+            "remaining": 13949,
+            "minutes": 942724
+          }
+        }
+      }
+    },
+    {
+      "key": "wrong",
+      "label": "Mistaken coverage",
+      "detail": "A reviewer wrongly marks 10% of new primary tasks as already covered. Any useful original can be displaced.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0.1,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 0,
+        "lookup": 2,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "Mistaken coverage",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 88648,
+        "quoted": 70315,
+        "signed": 40900,
+        "delivered": 37560,
+        "accepted": 27439,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 47266792,
+        "accepted180": 24266,
+        "open180": 4920,
+        "accrued_units": 2974780,
+        "empty": 20022,
+        "rate": 0.50055,
+        "lower": 0.49565027545576645,
+        "upper": 0.5054496189142603,
+        "delta": -0.009875,
+        "improved": 445,
+        "worsened": 50,
+        "paired_mc95": [
+          -0.010960890914572896,
+          -0.008789109085427104
+        ],
+        "minutes_change_mc95": [
+          -25.12287238139906,
+          -24.38412761860094
+        ],
+        "hours_batch": 19.694496666666666,
+        "hours": 28.71022510538528,
+        "per100": 3.4229008395394382,
+        "units": 108.41430081271183,
+        "stops": {
+          "accepted": 27439,
+          "no_qualified_quote": 13212,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 17424,
+          "rights_or_recipient_hold": 11788,
+          "manual_terms_hold": 6404,
+          "delivery_failed": 3340,
+          "commercial_decline": 11223,
+          "failed_reproduction": 8348,
+          "manual_final_hold": 1773
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 54758,
+            "reused": 44726,
+            "redirected": 28636,
+            "remaining": 9294,
+            "minutes": 1304184
+          },
+          "quote": {
+            "reached": 83527,
+            "duplicate": 29190,
+            "full": 46009,
+            "reused": 37518,
+            "redirected": 23944,
+            "remaining": 8013,
+            "minutes": 862826
+          },
+          "buyer": {
+            "reached": 63911,
+            "duplicate": 22289,
+            "full": 35254,
+            "reused": 28657,
+            "redirected": 18288,
+            "remaining": 6035,
+            "minutes": 784648
+          }
+        }
+      }
+    },
+    {
+      "key": "blind",
+      "label": "Uninformative gap reports",
+      "detail": "New items and repeats are equally likely to be flagged as open.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0.4,
+        "redundant_signal": 0.4,
+        "shared": 0,
+        "lookup": 2,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "Uninformative gap reports",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 88326,
+        "quoted": 69795,
+        "signed": 40480,
+        "delivered": 37161,
+        "accepted": 27120,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 47300986,
+        "accepted180": 23991,
+        "open180": 4863,
+        "accrued_units": 2943340,
+        "empty": 20186,
+        "rate": 0.50465,
+        "lower": 0.4997500906506947,
+        "upper": 0.5095490162958952,
+        "delta": -0.005775,
+        "improved": 231,
+        "worsened": 0,
+        "paired_mc95": [
+          -0.006517591268478023,
+          -0.005032408731521976
+        ],
+        "minutes_change_mc95": [
+          -24.185459375900823,
+          -23.611840624099177
+        ],
+        "hours_batch": 19.708744166666666,
+        "hours": 29.068944198623402,
+        "per100": 3.3831069196512105,
+        "units": 108.53023598820059,
+        "stops": {
+          "accepted": 27120,
+          "no_qualified_quote": 13410,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 17746,
+          "rights_or_recipient_hold": 11641,
+          "manual_terms_hold": 6355,
+          "delivery_failed": 3319,
+          "commercial_decline": 11319,
+          "failed_reproduction": 8286,
+          "manual_final_hold": 1755
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 25586,
+            "remaining": 15736,
+            "minutes": 1358776
+          },
+          "quote": {
+            "reached": 83205,
+            "duplicate": 29078,
+            "full": 50029,
+            "reused": 33176,
+            "redirected": 21296,
+            "remaining": 13347,
+            "minutes": 894534
+          },
+          "buyer": {
+            "reached": 63440,
+            "duplicate": 22115,
+            "full": 38138,
+            "reused": 25302,
+            "redirected": 16192,
+            "remaining": 10121,
+            "minutes": 812294
+          }
+        }
+      }
+    },
+    {
+      "key": "missing",
+      "label": "No documented gaps",
+      "detail": "Reuse the primary evidence and wait for fit. No additional question is eligible.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0,
+        "redundant_signal": 0,
+        "shared": 0,
+        "lookup": 2,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "No documented gaps",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 87831,
+        "quoted": 68904,
+        "signed": 39744,
+        "delivered": 36490,
+        "accepted": 26623,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 46707568,
+        "accepted180": 23547,
+        "open180": 4782,
+        "accrued_units": 2888180,
+        "empty": 20417,
+        "rate": 0.510425,
+        "lower": 0.5055253892355638,
+        "upper": 0.5153226085963071,
+        "delta": 0.0,
+        "improved": 0,
+        "worsened": 0,
+        "paired_mc95": [
+          0.0,
+          0.0
+        ],
+        "minutes_change_mc95": [
+          -38.973822394324735,
+          -38.49437760567526
+        ],
+        "hours_batch": 19.461486666666666,
+        "hours": 29.24011068124053,
+        "per100": 3.3211082419570124,
+        "units": 108.48439319385494,
+        "stops": {
+          "accepted": 26623,
+          "no_qualified_quote": 13806,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 18241,
+          "rights_or_recipient_hold": 11407,
+          "manual_terms_hold": 6287,
+          "delivery_failed": 3254,
+          "commercial_decline": 11466,
+          "failed_reproduction": 8145,
+          "manual_final_hold": 1722
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 0,
+            "remaining": 6781,
+            "minutes": 1154088
+          },
+          "quote": {
+            "reached": 82710,
+            "duplicate": 28909,
+            "full": 49712,
+            "reused": 32998,
+            "redirected": 0,
+            "remaining": 5897,
+            "minutes": 761964
+          },
+          "buyer": {
+            "reached": 62617,
+            "duplicate": 21843,
+            "full": 37619,
+            "reused": 24998,
+            "redirected": 0,
+            "remaining": 4378,
+            "minutes": 689519
+          }
+        }
+      }
+    },
+    {
+      "key": "weak",
+      "label": "Less useful supplements",
+      "detail": "Only half of otherwise useful supplements provide actionable information.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 0,
+        "lookup": 2,
+        "useful": 0.5,
+        "friction": false
+      },
+      "row": {
+        "label": "Less useful supplements",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 88303,
+        "quoted": 69670,
+        "signed": 40379,
+        "delivered": 37068,
+        "accepted": 27073,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 47282196,
+        "accepted180": 23936,
+        "open180": 4869,
+        "accrued_units": 2935660,
+        "empty": 20196,
+        "rate": 0.5049,
+        "lower": 0.5000000900386501,
+        "upper": 0.5097989688943156,
+        "delta": -0.005525,
+        "improved": 221,
+        "worsened": 0,
+        "paired_mc95": [
+          -0.00625143135363074,
+          -0.004798568646369261
+        ],
+        "minutes_change_mc95": [
+          -24.646405532186677,
+          -24.090394467813326
+        ],
+        "hours_batch": 19.700915,
+        "hours": 29.10784176116426,
+        "per100": 3.3772438656237913,
+        "units": 108.43497211243674,
+        "stops": {
+          "accepted": 27073,
+          "no_qualified_quote": 13512,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 17769,
+          "rights_or_recipient_hold": 11605,
+          "manual_terms_hold": 6349,
+          "delivery_failed": 3311,
+          "commercial_decline": 11337,
+          "failed_reproduction": 8250,
+          "manual_final_hold": 1745
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 25493,
+            "remaining": 9018,
+            "minutes": 1358032
+          },
+          "quote": {
+            "reached": 83182,
+            "duplicate": 29065,
+            "full": 50020,
+            "reused": 33162,
+            "redirected": 21168,
+            "remaining": 7750,
+            "minutes": 893612
+          },
+          "buyer": {
+            "reached": 63321,
+            "duplicate": 22088,
+            "full": 38056,
+            "reused": 25265,
+            "redirected": 16097,
+            "remaining": 5796,
+            "minutes": 810161
+          }
+        }
+      }
+    },
+    {
+      "key": "slow",
+      "label": "Slow evidence checks",
+      "detail": "The operator takes eight minutes instead of two to locate and verify each item.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 0,
+        "lookup": 8,
+        "useful": 1,
+        "friction": false
+      },
+      "row": {
+        "label": "Slow evidence checks",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 88730,
+        "quoted": 70459,
+        "signed": 41040,
+        "delivered": 37683,
+        "accepted": 27540,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 48896733,
+        "accepted180": 24356,
+        "open180": 4938,
+        "accrued_units": 2985300,
+        "empty": 19972,
+        "rate": 0.4993,
+        "lower": 0.49440039732703,
+        "upper": 0.5041997371111178,
+        "delta": -0.011125,
+        "improved": 445,
+        "worsened": 0,
+        "paired_mc95": [
+          -0.012152903188047931,
+          -0.010097096811952068
+        ],
+        "minutes_change_mc95": [
+          15.587318625678796,
+          16.402731374321203
+        ],
+        "hours_batch": 20.37363875,
+        "hours": 29.591341684822076,
+        "per100": 3.435500168406871,
+        "units": 108.39869281045752,
+        "stops": {
+          "accepted": 27540,
+          "no_qualified_quote": 13150,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 17342,
+          "rights_or_recipient_hold": 11818,
+          "manual_terms_hold": 6416,
+          "delivery_failed": 3357,
+          "commercial_decline": 11185,
+          "failed_reproduction": 8367,
+          "manual_final_hold": 1776
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 25493,
+            "remaining": 9018,
+            "minutes": 1954936
+          },
+          "quote": {
+            "reached": 83609,
+            "duplicate": 29218,
+            "full": 50270,
+            "reused": 33339,
+            "redirected": 21280,
+            "remaining": 7791,
+            "minutes": 1399792
+          },
+          "buyer": {
+            "reached": 64043,
+            "duplicate": 22337,
+            "full": 38500,
+            "reused": 25543,
+            "redirected": 16265,
+            "remaining": 5869,
+            "minutes": 1203699
+          }
+        }
+      }
+    },
+    {
+      "key": "friction",
+      "label": "Unwelcome questions",
+      "detail": "Only the supplements face the earlier adverse rates. Relevant new work resolves 10% of issues and mismatches cost 15% of successes.",
+      "setting": {
+        "coverage": 0.8,
+        "false_match": 0,
+        "gap_signal": 0.7,
+        "redundant_signal": 0.1,
+        "shared": 0,
+        "lookup": 2,
+        "useful": 1,
+        "friction": true
+      },
+      "row": {
+        "label": "Unwelcome questions",
+        "runs": 40000,
+        "called": 190362,
+        "scoped": 87307,
+        "quoted": 68009,
+        "signed": 38980,
+        "delivered": 35789,
+        "accepted": 26144,
+        "contacted": 801630,
+        "deferred_minutes": 631416,
+        "minutes": 46995543,
+        "accepted180": 23133,
+        "open180": 4676,
+        "accrued_units": 2832640,
+        "empty": 20700,
+        "rate": 0.5175,
+        "lower": 0.5126016465119122,
+        "upper": 0.5223949925343938,
+        "delta": 0.007075,
+        "improved": 152,
+        "worsened": 435,
+        "paired_mc95": [
+          0.005889835550168531,
+          0.00826016444983147
+        ],
+        "minutes_change_mc95": [
+          -31.937521068078276,
+          -31.131928931921728
+        ],
+        "hours_batch": 19.58147625,
+        "hours": 29.9594189871481,
+        "per100": 3.2613549892094857,
+        "units": 108.34761321909424,
+        "stops": {
+          "accepted": 26144,
+          "no_qualified_quote": 14177,
+          "fit_unverified": 84290,
+          "missing_authority": 5121,
+          "no_scope": 18765,
+          "rights_or_recipient_hold": 11173,
+          "manual_terms_hold": 6207,
+          "delivery_failed": 3191,
+          "commercial_decline": 11649,
+          "failed_reproduction": 7963,
+          "manual_final_hold": 1682
+        },
+        "stages": {
+          "scope": {
+            "reached": 99484,
+            "duplicate": 34725,
+            "full": 59695,
+            "reused": 39789,
+            "redirected": 25493,
+            "remaining": 9018,
+            "minutes": 1358032
+          },
+          "quote": {
+            "reached": 82186,
+            "duplicate": 28711,
+            "full": 49420,
+            "reused": 32766,
+            "redirected": 20902,
+            "remaining": 7650,
+            "minutes": 882824
+          },
+          "buyer": {
+            "reached": 61802,
+            "duplicate": 21582,
+            "full": 37130,
+            "reused": 24672,
+            "redirected": 15696,
+            "remaining": 5667,
+            "minutes": 790426
+          }
+        }
+      }
+    }
+  ],
+  "assumptions": "Each candidate has a 50% chance of repeating earlier work. A current record identifies 80% of repeats. The model flags a gap for 70% of new items and 10% of repeats. Only one item can be prepared per stage. The same 70% relevance, 30% resolution and 2% mismatch assumptions apply. A lookup costs two minutes. No operator savings or buyer responses have been observed.",
+  "setting": {
+    "coverage": 0.8,
+    "false_match": 0,
+    "gap_signal": 0.7,
+    "redundant_signal": 0.1,
+    "shared": 0,
+    "lookup": 2,
+    "useful": 1,
+    "friction": false
+  },
+  "prior": {
+    "label": "Half the work duplicates existing checks",
+    "detail": "Half the apparent matches add no new information. Every task still costs time.",
+    "relevance": 0.7,
+    "recovery": 0.3,
+    "mismatch": 0.02,
+    "overlap": 0.5,
+    "pricing": "base",
+    "price_plan": "original",
+    "packet": "context"
+  },
+  "expectation": {
+    "control": 0.5038703165168759,
+    "targeted": 0.4923754055474618,
+    "latest_day_bound": 349,
+    "intervals": [
+      32,
+      64
+    ],
+    "max_change": 4.5013849314656795e-09,
+    "control_fresh": 0.5,
+    "targeted_fresh": 0.724
+  },
+  "tasks": [
+    {
+      "label": "Acceptance example",
+      "source": "Existing synthetic pass and near miss, acceptance checklist and proposed revision.",
+      "steps": [
+        "Before scope, the buyer writes one pass and one near miss on invented inputs. Use the same test for either example from the same revision.",
+        "Which single boundary condition still separates a pass from a near miss for either eligible example?",
+        "Which invented input is missing to reproduce the agreed check without seller files?"
+      ],
+      "minutes": 16,
+      "supplement": 8
+    },
+    {
+      "label": "Itemized quote",
+      "source": "Current fee indication, retrieval estimate and scope worksheet for the same offer.",
+      "steps": [
+        "After scope, map retrieval, license fee, payment triggers and maximum exposure onto one worksheet before requesting a single quote. Keep the fee unchanged.",
+        "Which excluded dependency or retrieval exception could still change the total? Flag it for review without changing the quote.",
+        "If preparation stops before delivery, which already agreed amounts would remain payable?"
+      ],
+      "minutes": 12,
+      "supplement": 6
+    },
+    {
+      "label": "Buyer decision packet",
+      "source": "Reviewed quote, checklist and evidence references for the buyer’s stated need.",
+      "steps": [
+        "Compare the quoted maximum and payment dates with the approved ceiling and budget period. Record the remaining exposure if delivery fails.",
+        "Which payment milestone still lacks a date or a stated maximum exposure?",
+        "Which named buyer owner can close the remaining documented question, and by when?"
+      ],
+      "minutes": 15,
+      "supplement": 7
+    }
+  ]
+}

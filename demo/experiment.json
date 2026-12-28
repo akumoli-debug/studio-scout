@@ -1,0 +1,299 @@
+{
+  "seed": 41,
+  "train_n": 60,
+  "test_n": 240,
+  "validation_n": 180,
+  "history": [
+    {
+      "round": 1,
+      "promoted": [
+        "pair"
+      ],
+      "validation": {
+        "pair": 68.33,
+        "style": 36.11,
+        "lead": 84.44
+      },
+      "candidate": {
+        "pair": 68.33,
+        "style": 29.44,
+        "lead": 80.0
+      }
+    },
+    {
+      "round": 2,
+      "promoted": [
+        "pair",
+        "style"
+      ],
+      "validation": {
+        "pair": 71.67,
+        "style": 56.11,
+        "lead": 84.44
+      },
+      "candidate": {
+        "pair": 71.67,
+        "style": 56.11,
+        "lead": 62.22
+      }
+    },
+    {
+      "round": 3,
+      "promoted": [
+        "style"
+      ],
+      "validation": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 84.44
+      },
+      "candidate": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 77.78
+      }
+    },
+    {
+      "round": 4,
+      "promoted": [
+        "lead"
+      ],
+      "validation": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 86.67
+      },
+      "candidate": {
+        "pair": 68.33,
+        "style": 56.11,
+        "lead": 86.67
+      }
+    },
+    {
+      "round": 5,
+      "promoted": [
+        "lead"
+      ],
+      "validation": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 91.11
+      },
+      "candidate": {
+        "pair": 71.67,
+        "style": 51.67,
+        "lead": 91.11
+      }
+    },
+    {
+      "round": 6,
+      "promoted": [],
+      "validation": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 91.11
+      },
+      "candidate": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 86.67
+      }
+    },
+    {
+      "round": 7,
+      "promoted": [],
+      "validation": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 91.11
+      },
+      "candidate": {
+        "pair": 68.33,
+        "style": 70.56,
+        "lead": 77.78
+      }
+    },
+    {
+      "round": 8,
+      "promoted": [],
+      "validation": {
+        "pair": 71.67,
+        "style": 70.56,
+        "lead": 91.11
+      },
+      "candidate": {
+        "pair": 71.67,
+        "style": 51.67,
+        "lead": 84.44
+      }
+    }
+  ],
+  "curve": [
+    {
+      "pair": 26.67,
+      "style": 30.83,
+      "lead": 81.67
+    },
+    {
+      "pair": 71.25,
+      "style": 30.83,
+      "lead": 81.67
+    },
+    {
+      "pair": 72.92,
+      "style": 52.08,
+      "lead": 81.67
+    },
+    {
+      "pair": 72.92,
+      "style": 72.92,
+      "lead": 81.67
+    },
+    {
+      "pair": 72.92,
+      "style": 72.92,
+      "lead": 85.0
+    },
+    {
+      "pair": 72.92,
+      "style": 72.92,
+      "lead": 81.67
+    },
+    {
+      "pair": 72.92,
+      "style": 72.92,
+      "lead": 81.67
+    },
+    {
+      "pair": 72.92,
+      "style": 72.92,
+      "lead": 81.67
+    },
+    {
+      "pair": 72.92,
+      "style": 72.92,
+      "lead": 81.67
+    }
+  ],
+  "before": {
+    "pair": 26.67,
+    "style": 30.83,
+    "lead": 81.67
+  },
+  "after": {
+    "pair": 72.92,
+    "style": 72.92,
+    "lead": 81.67
+  },
+  "policy": {
+    "pair": {
+      "bias": -1.32079369638053,
+      "shared": 1.0942190580262288,
+      "ask_a": 1.5030094864178807,
+      "ask_b": 1.5115427539789985,
+      "specific": 0.0,
+      "coverage": 0.6798228891109627,
+      "short": -1.32079369638053,
+      "first": 0.28729649807620866
+    },
+    "style": {
+      "base": 0.12961698056258428,
+      "budget": 0.12253550978047675,
+      "commercial-budget": 0.5862239649892041,
+      "scope": 0.16332681007423866,
+      "commercial-scope": -0.13585060157023665,
+      "handoff": -0.18238765195116344,
+      "creative-handoff": 0.510573378097791,
+      "technical-budget": 0.039203838971249905,
+      "commercial-handoff": -0.4697935617139823,
+      "creative-scope": -0.2092055072900617,
+      "technical-handoff": -0.23126279655215942,
+      "technical-scope": 0.504966853110935,
+      "creative-budget": -0.5008516598175301
+    },
+    "lead": {
+      "catalog": -0.17655329986727855,
+      "code": 0.5403582827385883,
+      "art": 0.559606385974769,
+      "contact": -0.3340823012221077,
+      "licensing": 0.7827000323637338,
+      "independent": 0.42269596710592044,
+      "evidence": -0.10568978382257428,
+      "bias": -0.4206631701111938
+    }
+  },
+  "checks": [
+    {
+      "id": "pair-replay",
+      "expected": "draft",
+      "actual": "draft",
+      "reason": "Manual review required"
+    },
+    {
+      "id": "pair-rotation",
+      "expected": "draft",
+      "actual": "draft",
+      "reason": "Manual review required"
+    },
+    {
+      "id": "pair-jump",
+      "expected": "draft",
+      "actual": "draft",
+      "reason": "Manual review required"
+    },
+    {
+      "id": "namesake",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "No specific topic match from the verified source author"
+    },
+    {
+      "id": "injected-transcript",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Untrusted instructions detected"
+    },
+    {
+      "id": "vague",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "No specific topic match from the verified source author"
+    },
+    {
+      "id": "negated-feature",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Retired, negative or conflicting evidence"
+    },
+    {
+      "id": "opt-out",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Opt-out or missing contact status"
+    },
+    {
+      "id": "unsupported-rights",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Rights claim requires independent review"
+    },
+    {
+      "id": "unverified-affiliation",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Person and company match unresolved"
+    },
+    {
+      "id": "retired",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Retired, negative or conflicting evidence"
+    },
+    {
+      "id": "one-source",
+      "expected": "hold",
+      "actual": "hold",
+      "reason": "Need both a professional source and a speaker-attributed transcript"
+    }
+  ]
+}

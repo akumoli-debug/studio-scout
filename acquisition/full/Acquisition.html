@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Acquisition lab · Studio Scout</title>
+<style>
+:root{--ink:#103b35;--soft:#526b62;--leaf:#c5f892;--paper:#f6f7ef;--line:#d4ded2;--white:#fffefa;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+*{box-sizing:border-box}body{color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;background:var(--paper)}
+header,main,footer{width:min(93%,1110px);margin:auto}header,.flex,footer,.brand,.mark,.legend{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid var(--line);padding:18px 0}.brand{font-weight:700;font-size:20px;letter-spacing:-.65px}
+.mark{background:var(--ink);border-radius:9px;padding:0 9px;height:36px;gap:3px}
+.mark b{width:3px;height:8px;background:var(--leaf)}.mark b:nth-child(2){height:15px}.mark b:nth-child(3){height:21px}.mark b:nth-child(4){height:12px}
+.tag,small,th,footer,.id{font:600 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:1px;color:var(--soft)}
+.tag{padding:6px 10px;background:#ffe8c7;color:#79470c;border-radius:6px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.7vw,53px);letter-spacing:-1.9px;line-height:1.06;margin:28px 0 10px}
+h2{font-size:22px;line-height:1.23;letter-spacing:-.65px}p{color:var(--soft)}button,summary{font:inherit;cursor:pointer;color:inherit}
+button{border:1px solid var(--line);background:var(--white);border-radius:12px;padding:14px 17px;text-align:left;font-size:15px;font-weight:600;line-height:1.2}
+button:hover{border-color:#568570}button[aria-pressed=true]{background:#e5f4d8;border-color:#488465;box-shadow:inset 0 0 0 1px #488465}
+button:focus-visible,summary:focus-visible{outline:3px solid #df7909;outline-offset:3px}
+.choices,.grid,.two,.path{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.choices button{display:flex;justify-content:space-between;gap:6px;align-items:center}
+.choices span{font:600 14px var(--mono);white-space:nowrap}.bad{color:#a34420}.good{color:#106c49}
+.grid{grid-template-columns:.92fr 1.45fr;margin:14px 0 26px;gap:16px}
+section,details{background:var(--white);border-radius:17px;padding:23px 25px;border:1px solid var(--line);min-width:0}
+.hero{background:var(--ink);border-color:var(--ink);color:white;display:flex;flex-direction:column}
+.hero small,.hero strong{color:var(--leaf)}.hero p{color:#c9ddd5;font-size:14px;line-height:1.45}
+#delta{font-weight:650;font-size:clamp(48px,5.6vw,72px);letter-spacing:-2.5px;line-height:1.08;margin:12px 0 2px}
+.hero div{font-size:17px;font-weight:500}.hero hr{width:100%;border:0;border-top:1px solid #42645d;margin:17px 0}
+#interval{margin-top:auto;padding-top:12px;font-size:12px;color:#bed5ca}
+.legend{justify-content:flex-start;gap:18px;color:var(--soft);font-size:13px;margin:8px 0 16px}
+.legend span:before{content:'';display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:2px;background:#aabfb4}
+.legend span+span:before{background:#167154}
+.plot{display:grid;gap:15px}
+.plotrow{display:grid;align-items:center;grid-template-columns:132px 1fr 54px;gap:2px 10px}
+.plotrow b{grid-row:span 2;font-size:14px;font-weight:600}
+.bar{height:10px;overflow:hidden;background:#edf1e8;border-radius:3px}
+.bar i{display:block;background:#aabfb4;height:100%;border-radius:3px}
+.bar.after i{background:#167154}
+.plotrow span{text-align:right;font:600 13px var(--mono)}
+.note{font-size:13px;margin-top:16px}
+.path{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:16px 0 12px}
+.path button{padding:12px 13px}.path small{display:block;margin-bottom:6px}
+.detail{padding:20px 23px}
+.two{grid-template-columns:1fr 1fr;margin:15px 0 0;gap:24px}
+.two p{color:var(--ink);font-size:16px;line-height:1.5;margin-top:5px}
+.two>div+div{padding-left:24px;border-left:1px solid var(--line)}
+#times{font:600 12px/1.5 var(--mono);background:#edf4e4;padding:6px 10px;border-radius:5px}
+details{margin-top:14px;padding:16px 22px}summary{font-weight:600}
+details p{font-size:14px;margin-top:10px}table{font-variant-numeric:tabular-nums;width:100%;text-align:right;border-collapse:collapse;white-space:nowrap}
+.wrap{overflow:auto}td,th{padding:9px 6px;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+.highlight{background:#eef6e6;font-weight:600}footer{padding:22px 0 32px;letter-spacing:.25px}
+@media(max-width:850px){.choices{grid-template-columns:repeat(2,1fr);gap:7px}.path{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:1fr;gap:10px}}
+@media(max-width:560px){.choices button{padding:11px;flex-wrap:wrap;font-size:14px}.path{grid-template-columns:repeat(2,1fr)}
+.two{grid-template-columns:1fr;gap:12px}.two>div+div{padding-left:0;padding-top:12px;border:0;border-top:1px solid var(--line)}
+section,details,.detail{padding:17px}.plotrow{grid-template-columns:100px 1fr 42px;gap:2px 6px}.plotrow b{font-size:13px}
+.legend{gap:8px;font-size:12px}td{font-size:13px}.tag{font-size:10px}.path button{padding:11px 10px}header{padding:13px 0}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span>Studio Scout</div><span class="tag">Synthetic experiment</span></header>
+<main>
+<h1>Do growth calls improve acquisition?</h1>
+<p>Compare the same publisher opportunities with and without guidance from the call coach.</p>
+<div class="choices" id="markets" role="group" aria-label="Simulated markets"></div>
+<div class="grid" aria-live="polite">
+<section class="hero">
+<small>Change in accepted licenses</small><strong id="delta"></strong>
+<div id="rates"></div><hr><p id="meaning"></p><p id="interval"></p>
+</section>
+<section><div class="flex"><h2>Publisher outcomes</h2><small id="slots"></small></div>
+<div class="legend"><span>Independent agents</span><span>With validated call guidance</span></div>
+<div class="plot" id="plot"></div><p class="note" id="seedNote"></p>
+</section>
+</div>
+<div class="flex"><h2>Inside the feedback loop</h2><small id="seeds"></small></div>
+<div class="path" role="group" id="agents" aria-label="Agent decisions"></div>
+<section class="detail" aria-live="polite"><div class="flex"><h2 id="title"></h2><span id="times"></span></div>
+<div class="two"><div><small id="leftTitle"></small><p id="left"></p></div><div><small id="rightTitle"></small><p id="right"></p></div></div>
+<p class="note" id="rule"></p>
+</section>
+<details id="budget"><summary>Include the opportunities used for pilot tests</summary><p id="cost"></p>
+<p>This comparison includes the two pilot waves and the held-out test. It uses identical opportunity counts in both policies. The control replays every research slot with the independent agents only. It excludes the separate reversal drill. Time and cash costs are unknown.</p></details>
+<details id="table"><summary>Compare each change in isolation</summary>
+<div class="wrap"><table><thead><tr><th>Policy</th><th>Quotes</th><th>Signed</th><th>Accepted</th><th>Rate</th><th>Change</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>The change column uses percentage points against the independent learners. The single changes and all changes together are diagnostic trials. Only the validated policy uses the choices supported by earlier publisher outcomes.</p></details>
+<details><summary>How to interpret this experiment</summary>
+<p id="method"></p><p id="recovery"></p>
+<p>Each slot selects one of four fictional eligible publishers. The simulation sets the relationship between a replay mention, export readiness and preferences about the message. No real publisher conversion rate or legal clearance is estimated. One synthetic coach snapshot and a small set of evidence choices limit what can be inferred.</p>
+<p>The interval is a paired bootstrap over random seeds. It measures variability in this model only. Missing replies are unresolved for learning. The test reports all assigned slots in the denominator and counts only signed packages with a recorded acceptance by day 60.</p></details>
+</main><footer><span>Local simulation · All companies and results are fictional</span><span>No outreach or purchases</span></footer>
+<script id="results" type="application/json">{"namespace": "simulation", "synthetic": true, "first": 41, "seeds": 20, "pairs": 250, "slots": 240, "followup": {"independent": 1365, "stale": 1290, "refreshed": 1365}, "coach": {"namespace": "simulation", "growth": {"topic": "proof", "blocked": 2, "cleared": 2, "pending": 0}, "publisher": {"topic": "isolation", "blocked": 1, "cleared": 2, "pending": 1}, "proposed_question": "Could a bug ticket identify the input and expected frame without files?", "agents": {"targeting": {"version": "target-1-55ef6d36e3509829", "decision": "standard pending evidence", "stale_rows": 0, "waves": [], "results": {"standard": {"companies": 0, "replies": 0, "quotes_7d": 0, "qualified_quotes": 0, "signed": 0, "accepted": 0, "reasons": {}}, "guided": {"companies": 0, "replies": 0, "quotes_7d": 0, "qualified_quotes": 0, "signed": 0, "accepted": 0, "reasons": {}}}, "blockers": []}, "evidence": {"version": "evidence-1-6b4c25b77fabac19", "decision": "standard pending evidence", "stale_rows": 0, "waves": [], "results": {"standard": {"companies": 0, "replies": 0, "quotes_7d": 0, "qualified_quotes": 0, "signed": 0, "accepted": 0, "reasons": {}}, "guided": {"companies": 0, "replies": 0, "quotes_7d": 0, "qualified_quotes": 0, "signed": 0, "accepted": 0, "reasons": {}}}, "blockers": []}, "approach": {"version": "approach-1-433d3dbe614d6894", "decision": "standard pending evidence", "stale_rows": 0, "waves": [], "results": {"standard": {"companies": 0, "replies": 0, "quotes_7d": 0, "qualified_quotes": 0, "signed": 0, "accepted": 0, "reasons": {}}, "guided": {"companies": 0, "replies": 0, "quotes_7d": 0, "qualified_quotes": 0, "signed": 0, "accepted": 0, "reasons": {}}}, "blockers": []}}, "enabled": [], "preview": null}, "assumptions": {"aligned": [0.84, 0.24, 0.8, 0.76, 0.01], "unrelated": [0.54, 0.54, 0.5, 0.5, 0.01], "reversed": [0.24, 0.84, 0.2, 0.24, 0.01], "sparse": [0.84, 0.24, 0.8, 0.76, 0.25]}, "worlds": {"aligned": {"funnels": {"frozen": {"companies": 4800, "replies": 4747, "quotes_7d": 1825, "qualified_quotes": 2606, "signed": 1708, "accepted": 985, "rate": 20.52, "difference_pp": 0.35}, "independent": {"companies": 4800, "replies": 4751, "quotes_7d": 1748, "qualified_quotes": 2470, "signed": 1642, "accepted": 968, "rate": 20.17, "difference_pp": 0.0}, "targeting": {"companies": 4800, "replies": 4752, "quotes_7d": 1803, "qualified_quotes": 2562, "signed": 1671, "accepted": 1172, "rate": 24.42, "difference_pp": 4.25}, "evidence": {"companies": 4800, "replies": 4751, "quotes_7d": 2204, "qualified_quotes": 3130, "signed": 2076, "accepted": 1216, "rate": 25.33, "difference_pp": 5.17}, "approach": {"companies": 4800, "replies": 4751, "quotes_7d": 1927, "qualified_quotes": 2707, "signed": 1916, "accepted": 1117, "rate": 23.27, "difference_pp": 3.1}, "all": {"companies": 4800, "replies": 4752, "quotes_7d": 2413, "qualified_quotes": 3409, "signed": 2376, "accepted": 1644, "rate": 34.25, "difference_pp": 14.08}, "connected": {"companies": 4800, "replies": 4754, "quotes_7d": 1826, "qualified_quotes": 2590, "signed": 1728, "accepted": 1041, "rate": 21.69, "difference_pp": 1.52}}, "decisions": {"targeting": {"standard pending evidence": 19, "guided": 1}, "evidence": {"standard pending evidence": 17, "guided": 3}, "approach": {"standard pending evidence": 19, "guided": 1}}, "seed_interval_pp": [0.5, 2.79], "budget": {"companies": 64800, "independent": 13200, "connected": 14388}, "wins": 5, "ties": 15, "losses": 0}, "unrelated": {"funnels": {"frozen": {"companies": 4800, "replies": 4747, "quotes_7d": 1984, "qualified_quotes": 2820, "signed": 1919, "accepted": 1087, "rate": 22.65, "difference_pp": -2.21}, "independent": {"companies": 4800, "replies": 4751, "quotes_7d": 2158, "qualified_quotes": 3035, "signed": 2081, "accepted": 1193, "rate": 24.85, "difference_pp": 0.0}, "targeting": {"companies": 4800, "replies": 4752, "quotes_7d": 2121, "qualified_quotes": 3003, "signed": 2024, "accepted": 1148, "rate": 23.92, "difference_pp": -0.94}, "evidence": {"companies": 4800, "replies": 4751, "quotes_7d": 2140, "qualified_quotes": 3018, "signed": 2064, "accepted": 1168, "rate": 24.33, "difference_pp": -0.52}, "approach": {"companies": 4800, "replies": 4751, "quotes_7d": 2001, "qualified_quotes": 2826, "signed": 1936, "accepted": 1134, "rate": 23.62, "difference_pp": -1.23}, "all": {"companies": 4800, "replies": 4752, "quotes_7d": 1971, "qualified_quotes": 2799, "signed": 1897, "accepted": 1074, "rate": 22.38, "difference_pp": -2.48}, "connected": {"companies": 4800, "replies": 4751, "quotes_7d": 2159, "qualified_quotes": 3044, "signed": 2083, "accepted": 1193, "rate": 24.85, "difference_pp": 0.0}}, "decisions": {"targeting": {"standard pending evidence": 19, "standard confirmed": 1}, "evidence": {"standard pending evidence": 19, "guided": 1}, "approach": {"standard pending evidence": 20}}, "seed_interval_pp": [0.0, 0.0], "budget": {"companies": 64800, "independent": 15964, "connected": 15781}, "wins": 0, "ties": 20, "losses": 0}, "reversal": {"funnels": {"frozen": {"companies": 4800, "replies": 4747, "quotes_7d": 2118, "qualified_quotes": 3034, "signed": 2118, "accepted": 1187, "rate": 24.73, "difference_pp": -4.65}, "independent": {"companies": 4800, "replies": 4751, "quotes_7d": 2527, "qualified_quotes": 3548, "signed": 2497, "accepted": 1410, "rate": 29.38, "difference_pp": 0.0}, "targeting": {"companies": 4800, "replies": 4752, "quotes_7d": 2396, "qualified_quotes": 3398, "signed": 2345, "accepted": 994, "rate": 20.71, "difference_pp": -8.67}, "evidence": {"companies": 4800, "replies": 4751, "quotes_7d": 2063, "qualified_quotes": 2934, "signed": 2074, "accepted": 1167, "rate": 24.31, "difference_pp": -5.06}, "approach": {"companies": 4800, "replies": 4751, "quotes_7d": 2083, "qualified_quotes": 2936, "signed": 1954, "accepted": 1106, "rate": 23.04, "difference_pp": -6.33}, "all": {"companies": 4800, "replies": 4752, "quotes_7d": 1557, "qualified_quotes": 2211, "signed": 1445, "accepted": 642, "rate": 13.38, "difference_pp": -16.0}, "connected": {"companies": 4800, "replies": 4754, "quotes_7d": 2426, "qualified_quotes": 3422, "signed": 2421, "accepted": 1356, "rate": 28.25, "difference_pp": -1.12}}, "decisions": {"targeting": {"standard pending evidence": 19, "guided": 1}, "evidence": {"standard pending evidence": 17, "guided": 3}, "approach": {"standard pending evidence": 19, "guided": 1}}, "seed_interval_pp": [-2.1, -0.38], "budget": {"companies": 64800, "independent": 13642, "connected": 14703}, "wins": 0, "ties": 15, "losses": 5}, "sparse": {"funnels": {"frozen": {"companies": 4800, "replies": 3645, "quotes_7d": 1373, "qualified_quotes": 1982, "signed": 1299, "accepted": 756, "rate": 15.75, "difference_pp": 0.29}, "independent": {"companies": 4800, "replies": 3618, "quotes_7d": 1334, "qualified_quotes": 1886, "signed": 1247, "accepted": 742, "rate": 15.46, "difference_pp": 0.0}, "targeting": {"companies": 4800, "replies": 3627, "quotes_7d": 1373, "qualified_quotes": 1958, "signed": 1261, "accepted": 886, "rate": 18.46, "difference_pp": 3.0}, "evidence": {"companies": 4800, "replies": 3618, "quotes_7d": 1673, "qualified_quotes": 2380, "signed": 1585, "accepted": 923, "rate": 19.23, "difference_pp": 3.77}, "approach": {"companies": 4800, "replies": 3618, "quotes_7d": 1467, "qualified_quotes": 2059, "signed": 1464, "accepted": 858, "rate": 17.88, "difference_pp": 2.42}, "all": {"companies": 4800, "replies": 3627, "quotes_7d": 1848, "qualified_quotes": 2608, "signed": 1816, "accepted": 1255, "rate": 26.15, "difference_pp": 10.69}, "connected": {"companies": 4800, "replies": 3618, "quotes_7d": 1334, "qualified_quotes": 1886, "signed": 1247, "accepted": 742, "rate": 15.46, "difference_pp": 0.0}}, "decisions": {"targeting": {"standard pending evidence": 20}, "evidence": {"standard pending evidence": 20}, "approach": {"standard pending evidence": 20}}, "seed_interval_pp": [0.0, 0.0], "budget": {"companies": 64800, "independent": 9970, "connected": 10807}, "wins": 0, "ties": 20, "losses": 0}}, "example": {"standard": {"order": [{"studio": "Copper Quay", "score": 95.33}, {"studio": "Bay Table", "score": 70.33}], "sources": ["Tune ferry docking turns near the lighthouse", "We adjusted ferry docking turns near the lighthouse."], "question": "Could your team isolate that interaction for a pilot?"}, "targeting": {"order": [{"studio": "Bay Table", "score": 80.71}, {"studio": "Copper Quay", "score": 75.96}], "sources": ["Tune ferry docking turns near the lighthouse", "We adjusted ferry docking turns near the lighthouse."], "question": "Could your team isolate that interaction for a pilot?"}, "evidence": {"order": [{"studio": "Copper Quay", "score": 95.33}, {"studio": "Bay Table", "score": 70.33}], "sources": ["Check ferry docking replay at the pier", "We compare the ferry docking replay with the expected frame."], "question": "Could your team isolate that interaction for a pilot?"}, "approach": {"order": [{"studio": "Copper Quay", "score": 95.33}, {"studio": "Bay Table", "score": 70.33}], "sources": ["Tune ferry docking turns near the lighthouse", "We adjusted ferry docking turns near the lighthouse."], "question": "Could a bug ticket identify the input and expected frame without files?"}}}</script>
+<script>
+const d=JSON.parse(document.querySelector('#results').textContent),$=id=>document.getElementById(id),put=(id,t)=>$(id).textContent=t;
+const num=n=>n.toLocaleString('en-US'),signed=n=>n>0?'+'+num(n):num(n),pp=n=>(n>0?'+':'')+n.toFixed(2)+' pp';
+const scenarios={
+ aligned:['Aligned needs','Publishers citing replays are more likely to deliver. Their teams often favor an example and a file-free question.'],
+ unrelated:['Unrelated needs','A replay mention tells us nothing about delivery. Publisher preferences vary independently of buyer objections.'],
+ reversal:['Market reversal','The trial results go stale. Replay references now predict harder delivery, and publishers often prefer a different opening.'],
+ sparse:['Sparse replies','One quarter of responses are missing in expectation. Unresolved pairs can prevent a change even when a signal exists.']
+};
+const names={calls:'Call coach',targeting:'Targeting',evidence:'Evidence',approach:'Approach',outcomes:'Acquisition'};
+const policies={frozen:'Original rules',independent:'Independent learners',targeting:'Targeting only',evidence:'Evidence only',approach:'Question only',all:'All changes, untested',connected:'Validated changes'};
+let world='aligned',agent='approach';
+function add(parent,tag,t='',cls=''){let e=document.createElement(tag);e.textContent=t;e.className=cls;parent.append(e);return e}
+function pick(id,key){for(let b of $(id).children)b.setAttribute('aria-pressed',key===b.dataset.key)}
+for(let [key,labels] of Object.entries(scenarios)){
+ const b=add($('markets'),'button',labels[0]);b.dataset.key=key;b.onclick=()=>select(key);
+ const {independent:a,connected:c}=d.worlds[key].funnels,n=c.accepted-a.accepted;
+ add(b,'span',signed(n),n<0?'bad':'good')
+}
+Object.keys(names).forEach((key,i)=>{
+ const b=add($('agents'),'button');b.dataset.key=key;b.onclick=()=>detail(key);
+ add(b,'small','0'+(i+1));b.append(names[key])
+});
+function select(key){
+ world=key;pick('markets',key);
+ const x=d.worlds[key],a=x.funnels.independent,c=x.funnels.connected,n=c.accepted-a.accepted;
+ put('delta',signed(n));$('delta').style.color=n<0?'#ffbc9d':'var(--leaf)';
+ put('rates',a.rate.toFixed(2)+'% → '+c.rate.toFixed(2)+'%  ('+pp(c.difference_pp)+')');
+ put('meaning',scenarios[key][1]);put('slots',num(c.companies)+' slots per policy');
+ put('interval','95% seed interval  '+x.seed_interval_pp.map(pp).join(' to '));
+ $('plot').replaceChildren();
+ for(const [m,title] of [['quotes_7d','Quotes by day 7'],['qualified_quotes','Qualified quotes'],['signed','Signed'],['accepted','Accepted']]){
+  const r=add($('plot'),'div','','plotrow');add(r,'b',title);
+  for(const source of [a,c]){let bar=add(r,'div','',source===a?'bar':'bar after');add(bar,'i').style.width=100*source[m]/a.companies+'%';add(r,'span',num(source[m]))}
+ }
+ put('seedNote','Across '+d.seeds+' runs the connected agents won '+x.wins+', tied '+x.ties+' and lost '+x.losses+'.');
+ const budget=x.budget;
+ put('cost','The pilot used '+num(d.pairs*12)+' research slots per seed before '+num(d.slots)+' test slots. Across '+num(budget.companies)+' total slots per policy, the independent agents reached '+num(budget.independent)+' acceptances and the connected agents reached '+num(budget.connected)+' ('+signed(budget.connected-budget.independent)+').');
+ $('rows').replaceChildren();
+ for(const [key,name] of Object.entries(policies)){
+   const r=add($('rows'),'tr','',key==='connected'?'highlight':''),m=x.funnels[key];
+   for(let value of [name,num(m.qualified_quotes),num(m.signed),num(m.accepted),m.rate.toFixed(2)+'%',pp(m.difference_pp)])add(r,'td',value)
+ }
+ detail(agent)
+}
+function detail(key){
+ agent=key;pick('agents',key);
+ const e=d.example,base=e.standard,c=d.coach,x=d.worlds[world],g=c.growth,p=c.publisher;
+ const order=v=>v.order.map(t=>t.studio+' ('+t.score+')').join(' → ');
+ const notes={
+ calls:['What did each side flag?',g.topic+'  ·  '+g.blocked+' blocked, '+g.cleared+' cleared.',p?p.topic+'  ·  '+p.blocked+' blocked, '+p.cleared+' cleared.':'No confirmed publisher blocker.','Only reviewed objection counts cross into the research loop. Call text and buyer identities stay out.'],
+ targeting:['Which publisher merits a closer look?',order(base),order(e.targeting),'The challenger gives more weight to cited replay evidence alongside code and art. These scores rank research leads. They cannot establish rights.'],
+ evidence:['Which detail earns the opener?',base.sources.join(' / '),e.evidence.sources.join(' / '),'The evidence agent can rerank only corroborated source pairs. The same attribution checks apply to both choices.'],
+ approach:['How should we phrase the first ask?',base.question,e.approach.question,'The buyer wanted proof. The publisher flagged extraction effort. The proposal starts with a description of the bug and leaves the files in place.'],
+ outcomes:['Does fresh feedback correct drift?',num(d.followup.stale)+' accepted with stale guidance.',num(d.followup.refreshed)+' accepted after rechecking. The independent agents reached '+num(d.followup.independent)+'.','Separate reversal drill on a new cohort. A third matched wave lets each agent independently drop a stale recommendation.']
+ };
+ const [title,left,right,rule]=notes[key];put('title',title);put('left',left);put('right',right);put('rule',rule);
+ put('leftTitle',key==='calls'?'Growth calls':key==='outcomes'?'Before another wave':'Standard example');
+ put('rightTitle',key==='calls'?'Publisher calls':key==='outcomes'?'After another wave':'Proposed alternative');
+ put('times',key==='calls'?'Reviewed signals':key==='outcomes'?'Reversal drill':(x.decisions[key].guided||0)+' / '+d.seeds+' runs adopted the change')
+}
+put('seeds','Seeds '+d.first+'–'+(d.first+d.seeds-1));
+put('method','Each agent gets two waves of '+num(d.pairs)+' matched pairs before testing on '+num(d.slots)+' new research slots per seed. Each agent changes only its own decision. The original rules and the existing learners run as separate controls.');
+put('recovery','In a separate reversal drill, the stale agents reached '+num(d.followup.stale)+' accepted licenses. With fresh outcomes they reached '+num(d.followup.refreshed)+'.');
+select(world)
+</script>
+</body>
+</html>

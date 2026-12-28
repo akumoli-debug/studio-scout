@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Studio Scout · Growth call simulation</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142e31;--muted:#506469;--faint:#e6ece9;--line:#d4dedb;--green:#006b5a;--mint:#e1f4ed;--blue:#405496;--red:#9d4229;--peach:#fbeddf;--paper:#fff;--slate:#677987}
+body{margin:0;background:#f4f6f4;color:var(--ink);font:15px/1.52 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:7px;padding:8px 11px;min-height:38px;max-width:100%;line-height:1.35}
+button,select,summary{cursor:pointer}button,summary{font-weight:620}button:hover,select:hover{border-color:var(--green)}:focus-visible{outline:3px solid #cf7401;outline-offset:2px}
+select{appearance:none;padding-right:32px;background:linear-gradient(45deg,transparent 50%,var(--muted) 51%) right 15px center/5px 5px no-repeat,linear-gradient(135deg,var(--muted) 50%,transparent 51%) right 10px center/5px 5px no-repeat,white;text-overflow:ellipsis}
+p,h1,h2,h3,h4{margin:0}h1,h2,h3{letter-spacing:-.034em;line-height:1.18}h1{font-size:clamp(28px,3.2vw,42px);font-weight:675}h2{font-size:23px}h3{font-size:18px}h4{font-size:14px}
+small,.small,.muted{color:var(--muted)}small,.small{font-size:13px;line-height:1.48}.small{display:block}.tag,.meta,th{font-size:11px;letter-spacing:.09em;font-weight:710;text-transform:uppercase}.tag{color:var(--green)}
+.wrap{width:min(1270px,93%);margin:auto}.row,.between,.nav,.brand,.tabs,.group{display:flex;align-items:center;gap:10px}.between,.nav{justify-content:space-between}.row,.between,.group{flex-wrap:wrap}
+header{background:#102f33;color:white}.nav{padding:15px 0;gap:24px}.brand{font-size:20px;font-weight:690;letter-spacing:-.045em;white-space:nowrap}.brand svg{width:30px;height:30px}
+.nav .meta{margin-left:auto;color:#c0e7d9;letter-spacing:.08em}.tabs{background:#24464a;border-radius:9px;padding:4px;gap:3px}.tabs button{border:0;background:none;color:#ebf4f2;font-size:14px;padding:7px 15px;min-height:33px}.tabs button[aria-pressed=true]{background:white;color:var(--ink)}.tabs button:hover:not([aria-pressed=true]){background:#355a5e}
+.intro{padding:30px 0 21px}.intro .tag{margin-bottom:8px}.intro p{color:var(--muted);margin-top:10px;max-width:92ch}
+.box{background:var(--paper);border:1px solid var(--line);border-radius:13px;min-width:0;padding:22px 24px;overflow-wrap:anywhere}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid>*{min-width:0}.title{margin:27px 0 13px}.title small,.box h3+.small{display:block;margin-top:5px}
+.head{margin-bottom:16px}.stack>*+*{margin-top:14px}.line{margin:15px 0;border-top:1px solid var(--faint)}.caption{margin-top:12px;font-size:13px;color:var(--muted)}
+.pill{border-radius:6px;display:inline-block;font-size:12px;font-weight:650;padding:4px 8px;background:var(--mint);color:var(--green);line-height:1.3}
+.warn{color:var(--red);background:var(--peach)}.soft{color:#43595c;background:#edf2f0}.blue{color:var(--blue);background:#ebeff9}
+.up{color:var(--green)}.down{color:var(--red)}.strong{font-weight:680}.group{gap:6px}.group button{font-size:13px;min-height:35px;padding:7px 10px}.group button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.scroll{overflow:auto;max-width:100%;padding:3px}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{padding:11px 12px;border-bottom:1px solid var(--faint);vertical-align:middle}th{background:#f9fbfa;color:var(--muted);letter-spacing:.055em}tbody tr:last-child td{border-bottom:0}
+.num{text-align:right;white-space:nowrap}.num strong{font-weight:700}.metric{font-size:clamp(26px,3vw,38px);line-height:1.14;letter-spacing:-.045em;font-weight:680}
+.meter{display:block;height:7px;background:#e8eeec;border-radius:4px;overflow:hidden}.meter i{display:block;width:var(--w);height:100%;background:var(--hue,var(--green));border-radius:inherit}
+.notice{padding:13px 16px;border-radius:9px;font-size:14px;background:#e5f1eb;color:#274a43}.notice.caution{background:#fbefe5;color:#824025}.notice p+p{margin-top:7px}
+footer{border-top:1px solid var(--line);margin:28px 0 25px;padding-top:14px;font-size:13px;color:var(--muted)}footer a{color:var(--green);text-underline-offset:3px}footer button{min-height:31px}
+.choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:13px}.choices label{font-size:12px;font-weight:610;color:var(--muted)}
+.choices select{display:block;width:100%;font-size:13px;font-weight:480;margin-top:3px;color:var(--ink);padding-left:7px}
+@media(max-width:640px){.choices{grid-template-columns:1fr}.choices select{max-width:100%}}
+.note-label{font-weight:640}.spaced{margin-top:15px}
+[hidden]{display:none!important}
+.scenario-rail{margin:0 0 15px}.scenario-rail p{margin-top:9px}.accent{font-weight:650;color:var(--green)}.overview{grid-template-columns:minmax(0,1.17fr) minmax(340px,1fr)}
+.card-title{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.comparison{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:19px 0 16px;gap:14px}
+.stat{border-left:3px solid var(--tone);padding-left:12px}.stat h4{margin-bottom:7px}.stat strong{display:block;color:var(--tone)}.stat small{display:block;margin-top:6px}
+.chart{width:100%;height:auto;display:block;overflow:visible}.chart text{font:12px system-ui,sans-serif;fill:var(--muted)}
+.swatch{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;background:var(--tone);vertical-align:baseline}
+.item{position:relative;padding:11px 0 10px 18px;border-left:1px solid #c5d7cf;margin-left:6px}
+.item::before{content:"";position:absolute;top:16px;left:-5px;width:9px;height:9px;background:#146e5d;border-radius:50%;box-shadow:0 0 0 3px white}
+.item .tag{font-size:10px}.item h4{font-size:15px;margin:3px 0}.item p{font-size:14px;line-height:1.5}
+.pack{margin:7px 0 14px}.schedule{grid-template-columns:minmax(0,1.13fr) minmax(0,1fr)}
+.labels td:first-child{font-weight:625}.pass-row{display:grid;grid-template-columns:minmax(90px,.9fr) minmax(65px,2fr) 59px;gap:13px;align-items:center;margin:15px 0;font-size:14px}
+.pass-row .meter{height:14px}.pass-row b{text-align:right}.pass-row .open{background:repeating-linear-gradient(-45deg,#eaecf4,#eaecf4 5px,#e0e5f1 5px,#e0e5f1 10px)}
+.data td,.data th{padding:10px 9px}tbody tr.sel{background:#edf7f2}.compact{font-size:13px}.compact button{font-size:13px}
+.journey .group{margin-bottom:5px}tr.sel td:first-child{box-shadow:inset 3px 0 var(--green)}
+.group .muted{margin-right:6px}tr td:first-child button{padding:3px 0;min-height:25px;background:none;border:none;text-align:left}
+.breakdown table{font-size:14px}.breakdown th{white-space:nowrap}.breakdown td+td{color:#28464b}
+.summary-line{margin:15px 0}.summary-line div{font-size:14px}.summary-line p{margin-top:6px}
+.leaders{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.leaders h4{font-size:16px;margin:5px 0}
+.test-grid{grid-template-columns:minmax(0,1.25fr) minmax(335px,1fr);align-items:start}
+.matrix-body table{min-width:454px;font-size:13px;table-layout:fixed;border-collapse:separate;border-spacing:4px}
+.matrix-body th,.matrix-body td{background:none;border:none;padding:0;font-weight:620}
+.matrix-body th{font-size:12px;text-transform:none;letter-spacing:0;vertical-align:bottom;color:#395757}
+.matrix-body th:first-child{width:23%}.matrix-body th:not(:first-child){text-align:center;padding-bottom:6px}
+.matrix-body button{width:100%;padding:15px 2px;height:100%;font-size:17px;display:block;border:2px solid transparent;background:var(--tile)}
+.matrix-body button[aria-pressed=true]{border-color:#072f2f;box-shadow:inset 0 0 0 2px white}
+.matrix-body button:hover{border-color:var(--green)}
+.mini-stat{display:flex;flex-wrap:wrap;align-items:start;gap:15px;margin:11px 0}.mini-stat div{flex:1}.mini-stat b{display:block;font-size:23px;letter-spacing:-.025em}.mini-stat small{display:block}
+.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.controls label{font-size:13px;font-weight:600}.controls select,.controls input{font-size:14px}
+.rankings{margin-top:16px}.rankings summary{font-size:16px}.rankings[open] summary{margin-bottom:14px}.rankings tr:hover{background:#f1f8f5}
+.rankings th button{font-size:inherit;color:inherit;border:0;background:transparent;text-transform:inherit;letter-spacing:inherit;padding:0;min-height:30px}
+.rankings th button:hover{text-decoration:underline}.rankings td:first-child button{padding:4px 9px;border:1px solid var(--line);background:white;min-height:32px}
+.directory{grid-template-columns:minmax(258px,.9fr) minmax(0,2fr);align-items:start}.rail{padding:15px;position:sticky;top:10px}.rail input{width:100%}
+#profiles{max-height:min(63vh,700px);overflow:auto;margin-top:8px;padding:3px}.rail .group{margin:8px 0 4px}
+.profile{display:block;width:100%;text-align:left;border:0;padding:11px 9px;background:transparent;font-size:14px}
+.profile+.profile{border-top:1px solid var(--faint)}.profile:hover{background:#eef8f4}.profile[aria-pressed=true]{background:#e0f1ea;box-shadow:inset 3px 0 var(--green)}
+.profile small{display:block;margin-top:3px;font-weight:410}.profile .pill{font-size:11px;float:right}
+.conversation h2{font-size:26px;margin:7px 0}.conversation .summary-line{margin:10px 0}.turn{display:grid;grid-template-columns:minmax(90px,22%) minmax(0,1fr);align-items:start;gap:15px;padding:14px 0;border-top:1px solid var(--faint)}
+.turn span{font-size:13px;letter-spacing:.01em;color:#36536a;font-weight:675}.turn:nth-child(odd) span{color:var(--green)}
+.turn p{line-height:1.6}.conversation details{margin-top:14px}.conversation summary{color:#254946}.conversation .notice{margin-top:15px}
+@media(max-width:1050px){
+  .wrap{width:95%}.nav{gap:14px}.box{padding:18px}.grid{gap:12px}.tabs button{padding:7px 11px}.nav .meta{font-size:10px}
+  .overview{grid-template-columns:1.1fr 1fr}.stat{padding-left:9px}.stat small{font-size:12px}.comparison{gap:8px}.test-grid{grid-template-columns:minmax(465px,1.2fr) minmax(0,1fr)}
+}
+@media(max-width:915px){
+  .nav{flex-wrap:wrap}.tabs{order:3;width:100%}.tabs button{flex:1}.grid{grid-template-columns:1fr}.intro{padding:20px 0 16px}
+  .directory{grid-template-columns:minmax(226px,.8fr) minmax(0,1.7fr)}.chart{max-height:260px}.title{margin-top:22px}.grid .chart{margin:auto}
+}
+@media(max-width:690px){
+  .wrap{width:94%}.nav{padding:11px 0}.brand{font-size:18px}.nav .meta{font-size:9px}.tabs button{font-size:13px;padding:7px 3px}.box{padding:15px}
+  .group button{font-size:12px;padding:6px 8px}.comparison{gap:8px}.stat{border-top:3px solid var(--tone);border-left:0;padding:8px 0 0}
+  .stat h4{font-size:13px}.metric{font-size:26px}h2{font-size:21px}.small,small{font-size:12.5px}.chart text{font-size:16px}.leaders,.directory{grid-template-columns:1fr}
+  .rail{position:static}#profiles{max-height:205px}.conversation h2{font-size:22px}.turn{display:block}.turn p{margin-top:4px}.box p{font-size:14px}
+  table,.data td{font-size:13px}th,td,.data th,.data td{padding:9px 7px}th{font-size:10px}
+  .test-grid .matrix-body table{min-width:unset;border-spacing:3px}.matrix-body button{padding:12px 1px;font-size:14px}.matrix-body th,.matrix-body td{font-size:11px}
+  .matrix-body th:first-child{width:26%}.controls>*{max-width:100%}.mini-stat{gap:10px}.mini-stat b{font-size:21px}.pass-row{margin:11px 0}.box .scroll{padding:2px}
+}
+@media(max-width:420px){.nav .meta{font-size:8px}.tabs button{font-size:12px}.brand svg{width:25px}.nav{gap:9px}.stat h4{min-height:36px}.stat small{font-size:11.5px}.chart text{font-size:17px}}
+@media print{header{background:none;color:var(--ink)}.tabs,.controls,.rail,.nav .meta,footer button{display:none}.grid{display:block}.box{break-inside:avoid;margin-bottom:12px}.wrap{width:100%}body{background:white}.scroll{overflow:visible}tr{break-inside:avoid}}
+</style>
+<header><div class="wrap nav">
+ <div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14.4" stroke="#91d8bd" stroke-width="1.7"/><path d="M23.8 7.4 18.4 18 8.2 24.5 13.5 14z" fill="#a3f4cf"/><circle cx="16" cy="16" r="2.1" fill="#102f33"/></svg>Studio Scout</div>
+ <nav class="tabs" aria-label="Growth experiment"><button data-page="results" aria-pressed="true">Results</button><button data-page="tests" aria-pressed="false">Combinations</button><button data-page="calls" aria-pressed="false">Rehearsals</button></nav>
+ <span class="meta">Offline · Fictional outcomes</span>
+</div></header>
+<main class="wrap">
+ <noscript>Enable local JavaScript for this interactive report. It uses only embedded data.</noscript>
+ <section id="results">
+  <div class="intro"><div class="tag">Game data partnerships · Simulated growth calls</div>
+   <h1>Which conversations lead to accepted licenses?</h1>
+   <p id="intro"></p>
+  </div>
+  <div class="scenario-rail">
+   <div id="scenario" class="group" aria-label="Simulated market"></div>
+   <p id="scenario-text" class="small"></p>
+  </div>
+  <div class="grid overview">
+   <article class="box">
+    <div class="card-title"><h3 id="accept-title"></h3><span class="pill blue">Synthetic</span></div>
+    <div id="totals" class="comparison"></div>
+    <div id="comparison" class="notice" aria-live="polite"></div>
+    <div class="line"></div>
+    <h4>How long does acceptance take?</h4>
+    <div id="curve"></div>
+    <p class="small">Cumulative accepted licenses per run. Points show review checkpoints. The lines between them are guides.</p>
+   </article>
+   <article class="box">
+    <div class="card-title"><h3>What did the agents choose?</h3><span class="pill soft">Before testing</span></div>
+    <div class="group spaced" id="pack-policy"></div>
+    <div class="choices" id="choices"></div>
+    <div id="pack"></div>
+    <button data-page="tests">Explore the combinations →</button>
+   </article>
+  </div>
+  <div class="title between"><div><h2>Time to a decision</h2><small id="timing-label"></small></div></div>
+  <div class="grid schedule">
+   <article class="box journey">
+    <div class="head"><h3>Milestones by day</h3><small class="small">Change the strategy or checkpoint to compare progress.</small></div>
+    <div class="group" id="timeline-policy"></div>
+    <div class="group" id="timeline-day"></div>
+    <div id="milestones" aria-live="polite"></div>
+   </article>
+   <article class="box">
+    <h3>How uncertain is the outcome?</h3>
+    <div id="ranges"></div>
+   </article>
+  </div>
+  <div class="title"><h2>What changes across markets?</h2><small>All policies face the same simulated conditions within each row.</small></div>
+  <div id="stress" class="box breakdown"></div>
+  <div class="title"><h2>How the call coach adapts</h2><small>These choices come from fictional training calls. They remain inactive for real studios.</small></div>
+  <div id="learning" class="box breakdown"></div>
+ </section>
+ <section id="tests" hidden>
+  <div class="intro"><div class="tag">Simulated growth calls · Strategy comparison</div>
+   <h1>Which question and offer work together?</h1><p id="test-intro"></p>
+  </div>
+  <div class="grid test-grid">
+   <article class="box"><h3>Choose an approach</h3><div id="route-filter" class="group spaced"></div>
+    <div class="summary-line" id="route-info"></div>
+    <div class="line"></div>
+    <h3 id="matrix-label"></h3>
+    <p class="small">Questions run down the left. Offers run across the top. Select a cell to inspect the details.</p>
+    <div class="scroll matrix-body spaced" id="matrix"></div>
+    <div class="caption" id="matrix-key"></div>
+   </article>
+   <article class="box" id="combo" aria-live="polite"></article>
+  </div>
+  <div class="title"><h2>Which options carry across combinations?</h2><small>Averages give equal weight to every tested combination containing that option.</small></div>
+  <div id="averages" class="leaders"></div>
+  <details class="box rankings">
+   <summary id="all-label"></summary>
+   <div class="scroll" id="all-table"></div>
+  </details>
+ </section>
+ <section id="calls" hidden>
+  <div class="intro"><div class="tag">Practice only · Fictional dialogue</div>
+   <h1>Rehearse a studio conversation</h1>
+   <p>Real titles provide context for invented conversations. No participant said these words. This exercise involved no studio contact, agreements or data transfers.</p>
+  </div>
+  <div class="grid directory">
+   <div class="box rail">
+    <input type="search" id="find" placeholder="Search studios or games" aria-label="Find a studio or game">
+    <div class="group" id="card-filter"></div>
+    <div class="small" id="count" role="status"></div>
+    <div id="profiles" aria-label="Studio profiles"></div>
+   </div>
+   <article class="box conversation" id="conversation" aria-live="polite"></article>
+  </div>
+ </section>
+ <footer class="between"><span>Independent simulation · No contact or purchase · Human review required</span><a href="../README.md">Methods and assumptions ↗</a><button id="top">Back to top ↑</button></footer>
+</main>
+<script type="application/json" id="study">__GROWTH_DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("study").textContent);
+const {worlds,cards,arms,chosen,control,learning,eligible,total,runs,days,active_days:horizon}=data;
+const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=(v,n=0)=>Number.isFinite(v)?v.toLocaleString("en-US",{minimumFractionDigits:n,maximumFractionDigits:n}):"—";
+const signed=v=>Math.abs(v)<.0005?fmt(0,3):(v>0?"+":"")+fmt(v,3);
+const pct=v=>fmt(v*100,1)+"%";
+const diffColor=v=>v>0?"up":v<0?"down":"muted";
+const day=v=>Number.isFinite(v)?"Day "+fmt(v):"—";
+const button=(group,index,active,text)=>'<button data-'+group+'="'+index+'" aria-pressed="'+(index===active)+'">'+esc(text)+'</button>';
+const fields=["route","question","offer"];
+const label={route:"Approach",question:"Question",offer:"Offer"};
+const strategies=["control","fixed","learned"];
+const names={control:"Control",fixed:"Fixed",learned:"Adaptive"};
+const colors={control:"#647888",fixed:"#006b5a",learned:"#485daf"};
+const option=(key,action)=>arms[key].find(a=>a.id===action[key])||{label:action[key],text:""};
+const clamp=v=>Math.min(100,Math.max(0,v));
+const bar=(v,color="var(--green)")=>'<span class="meter" aria-hidden="true"><i style="--w:'+clamp(v)+'%;--hue:'+color+'"></i></span>';
+const sorted=[...data.matrix].sort((a,b)=>b.result.mean-a.result.mean);
+const matches=(combo,action)=>fields.every(k=>combo[k]===action[k]);
+const indexFor=action=>sorted.findIndex(c=>matches(c,action));
+const currentDay=(summary,d=horizon)=>summary.curve.find(point=>point.day===d);
+const opts=(group,labels,selected)=>labels.map((x,i)=>button(group,i,selected,x)).join("");
+const intro=(id,s)=>$(id).textContent=s;
+let scenarioIndex=0,packIndex=0,strategyIndex=2,dayIndex=days.indexOf(horizon),cardFilter=0;
+let comboIndex=indexFor(chosen),cardIndex=cards.findIndex(c=>!c.hold);
+const setActive=(id,i)=>$(id).querySelectorAll("button").forEach((b,n)=>b.setAttribute("aria-pressed",String(n===i)));
+function listen(id,key,select){
+ $(id).addEventListener("click",event=>{
+  const b=event.target.closest("[data-"+key+"]");
+  if(b)select(Number(b.dataset[key]));
+ });
+}
+function pack(action){
+ return `<div class="pack">${fields.map(k=>{
+  const a=option(k,action);
+  return `<div class="item"><div class="tag">${label[k]}</div><h4>${esc(a.label)}</h4><p>${esc(a.text)}</p></div>`;
+ }).join("")}</div>`;
+}
+function drawCurve(policies){
+ const width=540,height=204,pad=44,right=22,top=14,base=height-34;
+ const maxX=Math.max(...days);
+ const peak=Math.max(0,...strategies.flatMap(k=>policies[k].curve.map(p=>p.accepted)));
+ const step=peak<=1 ? .25 : peak<=2 ? .5 : Math.ceil(peak/4);
+ const limit=4*step;
+ const x=d=>pad+d/maxX*(width-pad-right);
+ const y=v=>base-(base-top)*v/limit;
+ const grid=Array.from({length:5},(_,i)=>`<line x1="${pad}" x2="${width-right}" y1="${y(i*step)}" y2="${y(i*step)}" stroke="#dce7e2"/>
+  <text text-anchor="end" x="${pad-6}" y="${y(i*step)+4}">${i*step}</text>`).join("");
+ const labels=[0,...days].map(d=>`<text x="${x(d)}" y="${height-11}" text-anchor="middle" style="font-weight:${d===horizon?700:400}">${d}</text>`).join("");
+ const plots=strategies.map(k=>{
+  const series=policies[k].curve;
+  return `<polyline fill="none" stroke="${colors[k]}" stroke-width="2.7" stroke-linejoin="round" points="${pad},${base} ${series.map(p=>x(p.day)+","+y(p.accepted)).join(" ")}"/>
+   ${series.map(p=>`<circle cx="${x(p.day)}" cy="${y(p.accepted)}" r="${p.day===horizon?5:3.2}" stroke="white" stroke-width="1.3" fill="${colors[k]}"><title>${names[k]} · day ${fmt(p.day)} · ${fmt(p.accepted,3)} accepted</title></circle>`).join("")}`;
+ }).join("");
+ return `<svg class="chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Average number of accepted licenses over calendar days. Exact figures follow.">
+  ${grid}${labels}<line x1="${x(horizon)}" x2="${x(horizon)}" y1="${top}" y2="${base}" stroke="#607778" stroke-dasharray="4 4"/>${plots}</svg>
+  <div class="row small">${strategies.map(k=>`<span><i class="swatch" style="--tone:${colors[k]}"></i>${names[k]}</span>`).join("")}</div>
+  <details class="caption"><summary>Exact means at each checkpoint</summary><table class="data"><thead><tr><th>Day</th>${strategies.map(k=>`<th class="num">${names[k]}</th>`).join("")}</tr></thead>
+  <tbody>${days.map(d=>`<tr><td>${fmt(d)}</td>${strategies.map(k=>`<td class="num">${fmt(currentDay(policies[k],d).accepted,3)}</td>`).join("")}</tr>`).join("")}</tbody></table></details>`;
+}
+function journey(){
+ const active=strategies[strategyIndex],d=days[dayIndex];
+ const a=currentDay(worlds[scenarioIndex].policies[active],d);
+ const timing=worlds[scenarioIndex].policies[active].stage_days;
+ const stages=[["called","Calls held"],["scoped","Scope confirmed"],["quoted","Qualified quotes"],["signed","Signed"],["delivered","Delivered"],["accepted","Accepted"]];
+ setActive("timeline-policy",strategyIndex);
+ setActive("timeline-day",dayIndex);
+ $("milestones").innerHTML=`<div class="line"></div><h4>${names[active]} · ${day(d)} · mean out of ${fmt(eligible)}</h4>
+ ${stages.map(([field,text])=>`<div class="pass-row"><span>${text}</span>${bar(100*a[field]/eligible,colors[active])}<b>${fmt(a[field],3)}</b></div>`).join("")}
+ <div class="notice"><b>${fmt(a.pending,3)} still in progress</b><p>These cases have had a call and remain open. Silence is excluded. Open cases may already count in the stages above.</p></div>
+ ${timing?`<details class="caption"><summary>Median day of each stage through day ${fmt(horizon)}</summary>
+ <table class="data"><tbody>${stages.map(([k,t])=>`<tr><td>${t}</td><td class="num">${day(timing[k])}</td></tr>`).join("")}</tbody></table>
+ <p>These medians use the same day ${fmt(horizon)} cutoff regardless of the checkpoint selected above.</p></details>`:""}`;
+}
+function ranges(policies){
+ const table=(head,keys,functions)=>`<div class="scroll"><table class="data labels"><thead><tr><th>Strategy</th>${head.map(t=>`<th class="num">${t}</th>`).join("")}</tr></thead><tbody>
+ ${strategies.map(k=>`<tr><td>${names[k]}</td>${keys.map((key,i)=>`<td class="num">${functions[i](policies[k][key])}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+ $("ranges").innerHTML=`<div class="summary-line"><p class="small">Accepted licenses by day ${horizon} across ${fmt(runs)} simulated runs.</p></div>
+ ${table(["P10","Median","P90","Zero"],["p10","median","p90","zero"],[v=>fmt(v),v=>fmt(v,v%1?1:0),v=>fmt(v),pct])}
+ <p class="caption">P10 and P90 are percentiles of outcomes per run. Zero is the share of runs without any accepted license.</p>
+ <div class="line"></div><h3>When milestones were reached</h3>
+ <p class="small">Median calendar day from initial review, conditional on reaching each milestone by day ${horizon}.</p>
+ ${table(["Signed","Accepted","First¹"],["sign_day","accept_day","first_day"],[day,day,day])}
+ <p class="caption">¹ First is the median day of the earliest acceptance among cohorts with a win by day ${horizon}. Stage medians include each case that reached the milestone by the same cutoff. Later milestones are excluded. A dash means no cases in the window.</p>`;
+}
+function chosenPack(){
+ setActive("pack-policy",packIndex);
+ $("choices").hidden=packIndex!==0;
+ const a=packIndex===0?Object.fromEntries(fields.map(key=>[key,$("choose-"+key).value])):[chosen,control][packIndex-1];
+ $("pack").innerHTML=pack(a)+`<p class="small" style="margin-bottom:14px">${["Change the hypothetical profile and concerns above. The adaptive mean covers the full mix of contexts, including other choices.","The fixed strategy uses one training selection across every profile and scenario.","The control uses the original approach in every scenario. The fixed and adaptive policies were frozen before evaluation."][packIndex]}</p>`;
+}
+function results(){
+ const w=worlds[scenarioIndex],s=w.policies;
+ intro("scenario-text",w.description);
+ setActive("scenario",scenarioIndex);
+ $("totals").innerHTML=strategies.map(k=>`<div class="stat" style="--tone:${colors[k]}"><h4>${names[k]}</h4><strong class="metric">${fmt(s[k].mean,3)}</strong><small>${pct(s[k].mean/eligible)} of ${fmt(eligible)}</small></div>`).join("");
+ const delta=s.learned.mean-s.control.mean;
+ const high=Math.max(...strategies.map(k=>s[k].mean));
+ const best=strategies.filter(k=>fmt(s[k].mean,3)===fmt(high,3));
+ const headline=best.length>1?"The leading rates are tied at this precision.":names[best[0]]+" has the highest modeled mean.";
+ $("comparison").className="notice"+(delta<0?" caution":"");
+ $("comparison").innerHTML=`<b>${headline}</b><p>Adaptive minus control averages ${signed(delta)} accepted licenses per run. Fixed minus control averages ${signed(s.fixed.mean-s.control.mean)}.</p>${w.learned_vs_control?`<p>Across ${fmt(runs)} paired runs, adaptive had more acceptances than control in ${fmt(w.learned_vs_control.wins)}, tied in ${fmt(w.learned_vs_control.ties)} and had fewer in ${fmt(w.learned_vs_control.losses)}.</p>`:""}`;
+ $("curve").innerHTML=drawCurve(s);
+ $("stress").innerHTML=`<div class="scroll"><table class="data labels"><thead><tr><th>Scenario</th>${strategies.map(k=>`<th class="num">${names[k]}</th>`).join("")}<th class="num">Adaptive − control</th><th class="num">Retrained</th></tr></thead>
+ <tbody>${worlds.map((m,i)=>{
+  const d=m.policies.learned.mean-m.policies.control.mean;
+  return `<tr class="${i===scenarioIndex?"sel":""}"><td><button data-market="${i}">${esc(m.label)}</button></td>${strategies.map(k=>`<td class="num">${fmt(m.policies[k].mean,3)}</td>`).join("")}<td class="num strong ${diffColor(d)}">${signed(d)}</td><td class="num">${fmt(m.sensitivity?.new_training.mean,3)}</td></tr>`;
+ }).join("")}</tbody></table></div><p class="caption">Mean simulated acceptances per ${eligible} eligible profiles by day ${horizon}. Adaptive keeps its original training. Retrained uses new fictional examples from each changed market. Select a scenario for the three original policies.</p>
+ ${w.sensitivity?`<div class="notice"><b>Change one decision in the control</b><p>For ${esc(w.label)}, adapting only the route gave ${fmt(w.sensitivity.route_only.mean,3)}. Adapting only the question gave ${fmt(w.sensitivity.question_only.mean,3)}. Adapting only the offer gave ${fmt(w.sensitivity.offer_only.mean,3)}.</p></div>`:""}
+ ${data.small_trial?`<p class="caption">One small fictional trial assigned ${data.small_trial.assigned} strategies. It left ${data.small_trial.arms_unassigned} combinations untested and supported ${data.small_trial.changes} changes. The full simulation explores a much larger training population.</p>`:""}`;
+ ranges(s);journey();
+}
+function setup(){
+ intro("intro",`${total} studio profiles · ${eligible} enter simulation · ${total-eligible} held for review. Accepted means signed, technically verified and accepted at final human review in the model. No real calls, approvals or licenses occurred.`);
+ intro("accept-title",`Mean accepted by day ${horizon}`);
+ intro("timing-label","Day 0 starts the first review. Five profiles start each week. All intervals are simulated calendar days.");
+ $("scenario").innerHTML=opts("world",worlds.map(w=>w.label),scenarioIndex);
+ $("pack-policy").innerHTML=opts("pack",["Adaptive","Fixed","Control"],packIndex);
+ const labels=["Profile clue","Buyer need","Studio concern"];
+ $("choices").innerHTML=fields.map((key,i)=>`<label>${labels[i]}<select id="choose-${key}">${learning.filter(r=>r[key]).map(r=>`<option value="${esc(r[key])}">${esc(r.context.split(" · ").at(-1))}</option>`).join("")}</select></label>`).join("");
+ $("choices").addEventListener("change",chosenPack);
+ $("timeline-policy").innerHTML=opts("strategy",strategies.map(k=>names[k]),strategyIndex);
+ $("timeline-day").innerHTML=opts("day",days.map(d=>"Day "+d),dayIndex);
+ $("learning").innerHTML=`<div class="scroll"><table class="data labels"><thead><tr><th>Training context</th><th>Choice</th><th class="num">Assigned examples</th></tr></thead>
+ <tbody>${learning.map(row=>`<tr><td>${esc(row.context)}</td><td>${fields.filter(k=>row[k]).map(k=>esc(option(k,row).label)).join(" · ")||"—"}</td><td class="num">${fmt(row.support)}</td></tr>`).join("")}</tbody></table></div>
+ <p class="caption">${Number.isFinite(data.assigned)?fmt(data.assigned)+" invented training assignments. ":""}Each test run uses ${fmt(eligible)} eligible profiles. Assigned examples count training opportunities given the selected option in that context. They include outcomes other than acceptance. Human approval remains required for each approach, agreement and final review.</p>`;
+ listen("scenario","world",i=>{scenarioIndex=i;results()});
+ listen("stress","market",i=>{scenarioIndex=i;results();$("scenario").scrollIntoView({block:"start"});$("scenario").querySelectorAll("button")[i].focus({preventScroll:true})});
+ listen("pack-policy","pack",i=>{packIndex=i;chosenPack()});
+ listen("timeline-policy","strategy",i=>{strategyIndex=i;journey()});
+ listen("timeline-day","day",i=>{dayIndex=i;journey()});
+ chosenPack();results();
+}
+const magnitude=Math.max(...sorted.map(c=>c.result.mean),.001);
+const floor=Math.min(...sorted.map(c=>c.result.mean));
+function phrase(c){
+ return fields.map(k=>option(k,c).label).join(" · ");
+}
+function matrix(){
+ const pick=sorted[comboIndex],active=arms.route.findIndex(a=>a.id===pick.route);
+ const current=option("route",pick);
+ setActive("route-filter",active);
+ intro("route-info",current.text);
+ $("matrix").innerHTML=`<table aria-label="Average acceptances for each question and offer">
+  <thead><tr><th>Question ↓<br>Offer →</th>${arms.offer.map(o=>`<th scope="col">${esc(o.label)}</th>`).join("")}</tr></thead>
+  <tbody>${arms.question.map(q=>`<tr><th scope="row">${esc(q.label)}</th>${arms.offer.map(o=>{
+   const i=indexFor({route:pick.route,question:q.id,offer:o.id});
+   const m=sorted[i].result.mean;
+   const shade=(m-floor)/Math.max(.0001,magnitude-floor);
+   const tone=`hsl(163 45% ${fmt(98-shade*35)}%)`;
+   return `<td><button data-cell="${i}" style="--tile:${tone}" aria-pressed="${i===comboIndex}" aria-label="${esc(q.label)} with ${esc(o.label)}, ${fmt(m,3)} accepted">${fmt(m,3)}</button></td>`;
+  }).join("")}</tr>`).join("")}</tbody></table>`;
+ intro("matrix-key",`Darker cells have higher simulated means. The scale spans ${fmt(floor,3)} to ${fmt(sorted[0].result.mean,3)} across all ${fmt(sorted.length)} combinations.`);
+ const s=pick.result,base=sorted[indexFor(control)].result.mean,delta=s.mean-base;
+ const tags=[matches(pick,chosen)?"Training selection":"",matches(pick,control)?"Control":"",fmt(s.mean,3)===fmt(sorted[0].result.mean,3)?"Highest test mean":""].filter(Boolean);
+ $("combo").innerHTML=`<div class="card-title"><h3>Selected combination</h3><span class="pill blue">${esc(worlds[0].label)}</span></div>
+ <div class="mini-stat"><div><b>${fmt(s.mean,3)}</b><small>Mean accepted</small></div><div><b class="${diffColor(delta)}">${signed(delta)}</b><small>vs. control</small></div><div><b>${pct(s.zero)}</b><small>No acceptance</small></div></div>
+ ${tags.map(t=>`<span class="pill">${t}</span>`).join(" ")}
+ ${pack(pick)}
+ <div class="line"></div>
+ <p class="small">Median signing · <strong>${day(s.sign_day)}</strong> &nbsp; Median acceptance · <strong>${day(s.accept_day)}</strong></p>
+ <p class="small">Medians include milestones reached by day ${fmt(horizon)}. Zero-outcome runs count toward the mean.</p>
+ <div class="row compact spaced"><button data-open="0">Top test result</button><button data-open="${indexFor(chosen)}">Training selection</button><button data-open="${indexFor(control)}">Control</button></div>`;
+ $("all-table").querySelectorAll("tr[data-index]").forEach(r=>r.classList.toggle("sel",Number(r.dataset.index)===comboIndex));
+}
+function displayCombo(i,move=false){
+ comboIndex=i;matrix();
+ if(move){
+  const target=$("combo");
+  target.tabIndex=-1;
+  target.focus({preventScroll:true});
+  target.scrollIntoView({block:"nearest"});
+ }
+}
+function combinations(){
+ intro("test-intro",`${worlds[0].label} scenario · ${sorted.length} combinations. The first selection was chosen in training. The highest test mean is descriptive and can overstate performance when many options are compared.`);
+ intro("matrix-label",`Mean accepted by day ${fmt(horizon)} per ${fmt(eligible)} profiles`);
+ intro("all-label",`Inspect all ${sorted.length} combinations, sorted by mean acceptances`);
+ $("route-filter").innerHTML=opts("route",arms.route.map(r=>r.label),0);
+ $("all-table").innerHTML=`<table class="data compact"><thead><tr><th>View</th>${fields.map(k=>`<th>${label[k]}</th>`).join("")}${["Quotes","Signed","Accepted","P10–P90","Median day¹"].map(t=>`<th class="num">${t}</th>`).join("")}</tr></thead>
+  <tbody>${sorted.map((c,i)=>{
+   const t=currentDay(c.result);
+   return `<tr data-index="${i}"><td><button data-test="${i}" aria-label="View ${esc(phrase(c))}">${i+1} ↗</button></td>
+    ${fields.map(k=>`<td>${esc(option(k,c).label)}</td>`).join("")}
+    <td class="num">${fmt(t.quoted,3)}</td><td class="num">${fmt(t.signed,3)}</td><td class="num strong">${fmt(c.result.mean,3)}</td>
+    <td class="num">${fmt(c.result.p10)}–${fmt(c.result.p90)}</td><td class="num">${day(c.result.accept_day)}</td></tr>`;
+  }).join("")}</tbody></table><p class="caption">¹ Median day of acceptance among cases accepted within ${fmt(horizon)} days. P10–P90 is the middle 80% range of simulated accepted counts. Numbered buttons inspect one combination above.</p>`;
+ const grouped=fields.map(k=>arms[k].map(a=>{
+  const cases=sorted.filter(r=>r[k]===a.id);
+  return {name:a.label,mean:data.marginal?.[k]?.[a.id]??cases.reduce((s,c)=>s+c.result.mean,0)/cases.length};
+ }).sort((a,b)=>b.mean-a.mean));
+ $("averages").innerHTML=grouped.map((group,i)=>`<article class="box"><h3>${label[fields[i]]}</h3>
+ ${group.map(a=>`<div class="summary-line"><div class="between"><span>${esc(a.name)}</span><b>${fmt(a.mean,3)}</b></div>${bar(100*a.mean/magnitude)}</div>`).join("")}</article>`).join("");
+ listen("route-filter","route",i=>displayCombo(indexFor({...sorted[comboIndex],route:arms.route[i].id})));
+ listen("matrix","cell",i=>{
+  displayCombo(i);$("matrix").querySelector('[data-cell="'+i+'"]').focus({preventScroll:true});
+  if(matchMedia("(max-width:915px)").matches)$("combo").scrollIntoView({block:"nearest"});
+ });
+ listen("combo","open",i=>displayCombo(i,true));
+ listen("all-table","test",i=>displayCombo(i,true));
+ matrix();
+}
+function conversation(c){
+ if(!c){$("conversation").innerHTML='<p class="muted">No matching studio. Change the search or status filter.</p>';return}
+ const header=`<div class="card-title"><span class="tag">Studio profile</span><span class="pill ${c.hold?"warn":"blue"}">${c.hold?"Hold":"Fictional rehearsal"}</span></div>
+ <h2>${esc(c.studio)}</h2><p class="muted">${esc(c.title)}</p>`;
+ if(c.hold){
+  $("conversation").innerHTML=header+`<div class="notice caution"><b>Human review required</b><p>${esc(c.hold)}</p></div>
+   <p class="caption">No rehearsal or outcome was generated. The hold has no bearing on willingness to license.</p>`;return;
+ }
+ $("conversation").innerHTML=header+`<div class="notice"><b>Research angle</b><p>${esc(c.hook)}</p></div>
+ <div class="summary-line"><b>Proposed role</b> · ${esc(c.role)}</div>
+ <div class="summary-line"><b>Simulated context</b> · ${esc(c.context)}</div>
+ <details><summary>${esc(phrase(c))}</summary>${pack(c)}</details>
+ <div class="title"><h3>Practice dialogue</h3><p class="small">Both sides are invented. Nothing here represents this studio’s response, intent or permission.</p></div>
+ ${c.turns.map(t=>`<div class="turn"><span>${esc(t.speaker)}</span><p>${esc(t.text)}</p></div>`).join("")}
+ <p class="notice caution">Any real approach, terms or final acceptance require separate human approval. This view has no delivery or sending capability.</p>`;
+}
+function directory(){
+ const q=$("find").value.trim().toLowerCase();
+ const ids=cards.map((c,i)=>i).filter(i=>{
+  const c=cards[i];
+  return (cardFilter===0||(cardFilter===1?!c.hold:!!c.hold))&&(c.studio+" "+c.title).toLowerCase().includes(q);
+ });
+ if(!ids.includes(cardIndex))cardIndex=ids[0];
+ intro("count",`${ids.length} of ${total} studio profiles`);
+ setActive("card-filter",cardFilter);
+ $("profiles").innerHTML=ids.map(i=>`<button data-card="${i}" class="profile" aria-pressed="${i===cardIndex}">${cards[i].hold?'<span class="pill warn">Hold</span>':""}
+  ${esc(cards[i].studio)}<small>${esc(cards[i].title)}</small></button>`).join("");
+ $("profiles").scrollTop=0;
+ conversation(cards[cardIndex]);
+}
+function rehearsals(){
+ $("card-filter").innerHTML=opts("filter",["All","Rehearsals","Holds"],0);
+ listen("profiles","card",i=>{
+  cardIndex=i;
+  $("profiles").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(Number(b.dataset.card)===i)));
+  conversation(cards[i]);
+  if(matchMedia("(max-width:690px)").matches)$("conversation").scrollIntoView({block:"start"});
+ });
+ listen("card-filter","filter",i=>{cardFilter=i;directory()});
+ $("find").addEventListener("input",directory);
+ directory();
+}
+function page(){
+ const view=["tests","calls"].includes(location.hash.slice(1))?location.hash.slice(1):"results";
+ document.querySelectorAll("main>section").forEach(el=>el.hidden=el.id!==view);
+ document.querySelectorAll(".tabs button").forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.page===view)));
+ window.scrollTo(0,0);
+}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>{location.hash=b.dataset.page;page()}));
+$("top").onclick=()=>{window.scrollTo(0,0);document.querySelector('.tabs [aria-pressed="true"]').focus()};
+window.addEventListener("hashchange",page);
+setup();combinations();rehearsals();page();
+</script>
+</html>

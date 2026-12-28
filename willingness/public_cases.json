@@ -1,0 +1,758 @@
+{
+  "namespace": "public_research",
+  "review_date_utc": "2026-12-26",
+  "panels": {
+    "direct": {
+      "label": "Direct licensing",
+      "query": "\"html5 games\" \"source code\" games white label license buy games html5 licensing games reskin",
+      "hits": 24,
+      "cases": [
+        {
+          "rank": 3,
+          "name": "Forestry Games",
+          "url": "https://files.forestrygames.com/",
+          "kind": "catalog",
+          "offer": "code",
+          "note": "Priced licenses include source. Different tiers change project counts. Visual files unclear in indexed text.",
+          "indexed_only": true,
+          "scope": "menu"
+        },
+        {
+          "rank": 4,
+          "name": "DoonDook reskin guide",
+          "url": "https://doondook.studio/html5-game-reskin-a-cost-effective-method-to-showcase-your-games/",
+          "kind": "catalog",
+          "offer": "unclear",
+          "note": "A service to change visuals does not establish delivery of editable source."
+        },
+        {
+          "rank": 9,
+          "name": "Fabbox Studios",
+          "url": "https://fabboxstudios.com/",
+          "kind": "catalog",
+          "offer": "code",
+          "note": "Paid source and build. Listing thumbnails are marketing material."
+        },
+        {
+          "rank": 10,
+          "name": "License Game",
+          "url": "https://www.licensegame.com/source-code",
+          "kind": "catalog",
+          "offer": "generic",
+          "note": "Advertises source plus assets across the marketplace. No verified title, ownership or specific art inventory."
+        },
+        {
+          "rank": 12,
+          "name": "onebtnplay",
+          "url": "https://onebtnplay.com/license-html5-games/",
+          "kind": "catalog",
+          "offer": "unclear",
+          "note": "Protected web build with simple and exclusive options. No clear editable source offer on this page.",
+          "scope": "menu"
+        },
+        {
+          "rank": 15,
+          "name": "Famobi shop",
+          "url": "https://html5games-shop.portals.famobi.com/faq",
+          "kind": "catalog",
+          "offer": "code",
+          "note": "Source files come with each game. The FAQ invites a discussion about extended rights for reskinning. No art list.",
+          "scope": "invitation"
+        },
+        {
+          "rank": 18,
+          "name": "MefjuDev",
+          "url": "https://www.mefjudev.com/templates/category/html5-games",
+          "kind": "template",
+          "offer": "named",
+          "note": "Commercial Phaser templates list editable JavaScript and generated pixel art. Check origin and fit."
+        },
+        {
+          "rank": 22,
+          "name": "Seven HTML5 games",
+          "url": "https://chiarly6.itch.io/html5-games-source-code-bundle",
+          "kind": "catalog",
+          "offer": "code",
+          "note": "Listed bundle price for game source. Separate visual files and current checkout unclear."
+        },
+        {
+          "rank": 24,
+          "name": "Zync Games",
+          "url": "https://www.zyncgames.com/",
+          "kind": "catalog",
+          "offer": "code",
+          "note": "Priced catalog with source. Verify title authority and external IP separately."
+        }
+      ]
+    },
+    "upgrade": {
+      "label": "Paid source upgrade",
+      "query": "site:itch.io \"if you pay\" \"source code\" \"a downloadable game\" -adult -nsfw",
+      "hits": 24,
+      "cases": [
+        {
+          "rank": 1,
+          "name": "Taskforce",
+          "url": "https://marksheeky.itch.io/taskforce",
+          "kind": "title",
+          "offer": "code",
+          "note": "Amiga source upgrade is noncommercial. Hold."
+        },
+        {
+          "rank": 2,
+          "name": "Flappy Text",
+          "url": "https://dodger399.itch.io/flappy-text",
+          "kind": "title",
+          "offer": "code",
+          "note": "The extra payment unlocks only part of the code.",
+          "indexed_only": true
+        },
+        {
+          "rank": 3,
+          "name": "one-shot mirrors",
+          "url": "https://cometsans.itch.io/mirrors",
+          "kind": "title",
+          "offer": "code",
+          "note": "Free game with a paid source option. Art unspecified.",
+          "indexed_only": true
+        },
+        {
+          "rank": 4,
+          "name": "Clack!",
+          "url": "https://bobfrank.itch.io/clack",
+          "kind": "title",
+          "offer": "code",
+          "note": "The source price differs from the builds. No paid art inventory."
+        },
+        {
+          "rank": 5,
+          "name": "Kitchen Chaos",
+          "url": "https://leo-caf.itch.io/kitchen-chaos",
+          "kind": "title",
+          "offer": "code",
+          "note": "Source archive behind a payment threshold. The engine name gives no art inventory."
+        },
+        {
+          "rank": 6,
+          "name": "High Toon",
+          "url": "https://eroxxie.itch.io/high-toon",
+          "kind": "title",
+          "offer": "code",
+          "note": "Source archive listed at a separate amount. Art unspecified.",
+          "indexed_only": true
+        },
+        {
+          "rank": 7,
+          "name": "Adventure maze",
+          "url": "https://fpaez.itch.io/adventure-maze",
+          "kind": "title",
+          "offer": "code",
+          "note": "Optional paid Godot source. Pixel art is a tag."
+        },
+        {
+          "rank": 8,
+          "name": "You vs YouTubers",
+          "url": "https://duviz.itch.io/you-vs-youtubers",
+          "kind": "title",
+          "offer": "code",
+          "note": "Paid source file appears in the indexed download list. Other assets unclear.",
+          "indexed_only": true
+        },
+        {
+          "rank": 11,
+          "name": "Strike Force Arena",
+          "url": "https://dinith.itch.io/strike-force-arena",
+          "kind": "title",
+          "offer": "code",
+          "note": "Graphics described for players. The paid download names only the source."
+        },
+        {
+          "rank": 18,
+          "name": "Graverobber",
+          "url": "https://zebulah.itch.io/graverobber",
+          "kind": "title",
+          "offer": "code",
+          "note": "Paid source file. Its size does not establish what art it contains."
+        },
+        {
+          "rank": 21,
+          "name": "Street Brawler",
+          "url": "https://stackagency.itch.io/street-brawler",
+          "kind": "template",
+          "offer": "code",
+          "note": "Android description lists art, but the priced file names iOS source. Platform mismatch."
+        },
+        {
+          "rank": 22,
+          "name": "Primordia",
+          "url": "https://wonderpouchstudios.itch.io/primordia",
+          "kind": "title",
+          "offer": "code",
+          "note": "An assets ZIP sits outside the paid code tier. Reconcile version and terms before pairing."
+        }
+      ]
+    },
+    "project": {
+      "label": "Teaching project",
+      "query": "site:itch.io \"tutorial\" \"project files\" \"source code\" \"buy now\" game -adult -nsfw",
+      "hits": 17,
+      "cases": [
+        {
+          "rank": 13,
+          "name": "Godot Monster Truck",
+          "url": "https://gw-tuts.itch.io/monster-truck",
+          "kind": "template",
+          "offer": "named",
+          "note": "Paid packaged tutorial project includes a modified truck model with third-party attribution. Hold that model.",
+          "maintenance": "Latest packaged release distinguished from older source."
+        },
+        {
+          "rank": 14,
+          "name": "Unity project pack",
+          "url": "https://rheyan.itch.io/unity-source-pack/devlog/1700926/my-first-pack-of-unity-source-projects-is-live",
+          "kind": "catalog",
+          "offer": "code",
+          "note": "A developer offers small projects for study. No explicit art inventory on the announcement.",
+          "maintenance": "Project pack includes a staged release and engine update notice."
+        },
+        {
+          "rank": 15,
+          "name": "Steal an Egg",
+          "url": "https://kinglabbok.itch.io/steal-an-egg-roblox-template",
+          "kind": "template",
+          "offer": "named",
+          "note": "Versioned template with scripts and creature models. One-experience terms and AI-assisted material need review.",
+          "maintenance": "The versioned archive includes a specific installer fix."
+        },
+        {
+          "rank": 16,
+          "name": "Godot racing starter",
+          "url": "https://gameidea-studio.itch.io/godot-3d-racing-game-starter",
+          "kind": "template",
+          "offer": "code",
+          "note": "Project source is included. Assets have separate terms and inclusion in the paid bundle is unclear."
+        },
+        {
+          "rank": 17,
+          "name": "Tutien Path",
+          "url": "https://aceknight97.itch.io/tutien-path-full-source-code-and-assets",
+          "kind": "title",
+          "offer": "named",
+          "note": "Seller ties the project to an Early Access game and describes recurring updates to logic, models and animation. Separate evaluation terms needed.",
+          "maintenance": "Specific cadence for updating the package alongside the game."
+        }
+      ]
+    },
+    "broad": {
+      "label": "Broader tutorial search",
+      "query": "site:itch.io \"full project\" \"tutorial\" \"buy now\" Godot project game -adult -nsfw -jimmyvegas",
+      "hits": 14,
+      "cases": [
+        {
+          "rank": 1,
+          "name": "Reload tutorial",
+          "url": "https://ruderudytutorials.itch.io/animate-weapon-full-project",
+          "kind": "component",
+          "offer": "unclear",
+          "note": "Priced archive with conflicting title language. No clear list of contents."
+        },
+        {
+          "rank": 2,
+          "name": "Battle system",
+          "url": "https://sarajs.itch.io/saras-turn-based-battle-system",
+          "kind": "component",
+          "offer": "generic",
+          "note": "Paid source and assets. The explicitly named sprites are listed in the demo.",
+          "maintenance": "Numbered episodes add source to the sold project."
+        },
+        {
+          "rank": 3,
+          "name": "Village shop tutorial",
+          "url": "https://aquumgifts.itch.io/cozy-farm-village/devlog/1695863/tutorial-a-village-shop-in-godot-4-with-a-9-slice-window-and-coins-one-script-16x16-pixel-art",
+          "kind": "component",
+          "offer": "unclear",
+          "note": "Public script and separate pixel packs. No single priced source and art package established."
+        },
+        {
+          "rank": 4,
+          "name": "Sports Leaderboard",
+          "url": "https://just-a-guy-dev.itch.io/sports-leaderboard",
+          "kind": "component",
+          "offer": "named",
+          "note": "Godot code with sample team logos and layout. A UI component only."
+        },
+        {
+          "rank": 5,
+          "name": "Learn RPG Maker MV",
+          "url": "https://cleanwaterdev.itch.io/learnrpgmakermv/devlog/551842/scripts-tutorial-now-available",
+          "kind": "other",
+          "offer": "unclear",
+          "note": "An instructional update. No paired source offer identified."
+        },
+        {
+          "rank": 8,
+          "name": "Floatext Advanced",
+          "url": "https://welded-bones.itch.io/floatext-advanced",
+          "kind": "component",
+          "offer": "unclear",
+          "note": "Paid plugin terms. No identified game project with production visuals."
+        },
+        {
+          "rank": 10,
+          "name": "Coin Rush ebook",
+          "url": "https://mohamedsonny.itch.io/godot-mobile-game-ebook-arabic",
+          "kind": "template",
+          "offer": "code",
+          "note": "Book includes a Godot project and describes its code. Art unclear."
+        },
+        {
+          "rank": 11,
+          "name": "Revenant vertical slice",
+          "url": "https://shikosama.itch.io/revenant-of-tsushima/devlog/1655644/revenant-of-tsushima-vertical-slice-demo-public-test-now-available",
+          "kind": "title",
+          "offer": "unclear",
+          "note": "Paid playable test. No editable project offer established."
+        },
+        {
+          "rank": 12,
+          "name": "PolyStudio",
+          "url": "https://polytricity.itch.io/polystudio",
+          "kind": "other",
+          "offer": "unclear",
+          "note": "A modeling tool. Creating visuals differs from offering a game project."
+        },
+        {
+          "rank": 13,
+          "name": "A Forgetful Loop",
+          "url": "https://bighandinsky.itch.io/forgetful-loop/devlog/190918/how-a-timeline-changes",
+          "kind": "title",
+          "offer": "unclear",
+          "note": "Production timeline mentions art and code. No paired files offered here."
+        }
+      ]
+    },
+    "store": {
+      "label": "Second storefront mention",
+      "query": "site:itch.io \"project files\" \"source code\" \"steam\" \"buy now\" full game -adult -nsfw -tutorial",
+      "hits": 4,
+      "cases": [
+        {
+          "rank": 2,
+          "name": "Salt Sun",
+          "url": "https://baziliqgames.itch.io/salt-sun",
+          "kind": "title",
+          "offer": "named",
+          "note": "Playable demo and a paid Godot project with art and automated checks. Steam appears as optional integration. AI-assisted material and private-file terms need review."
+        },
+        {
+          "rank": 3,
+          "name": "Top Down Sprite Maker",
+          "url": "https://flinkerflitzer.itch.io/tdsm",
+          "kind": "other",
+          "offer": "unclear",
+          "note": "A tool. The page explicitly excludes generative AI training. Hold.",
+          "scope": "restriction"
+        },
+        {
+          "rank": 4,
+          "name": "Beat ’Em Up 2D",
+          "url": "https://osarion.itch.io/beat-em-up-template2d",
+          "kind": "template",
+          "offer": "generic",
+          "note": "Paid Unity template with source and assets. No explicit visual file inventory observed. Standalone redistribution excluded."
+        }
+      ]
+    },
+    "updates": {
+      "label": "Source update mention",
+      "query": "site:itch.io \"source code\" \"updates\" \"buy now\" \"game\" full project game updates -adult -nsfw -jimmyvegas",
+      "hits": 24,
+      "cases": [
+        {
+          "rank": 1,
+          "name": "Cat & Onion",
+          "url": "https://zylinski.itch.io/cat-and-onion/devlog/853950/source-code-improvements",
+          "kind": "title",
+          "offer": "code",
+          "note": "A separate update improves the source included with purchase for study. No named art in this update.",
+          "maintenance": "A dated source release improves readability for purchasers."
+        },
+        {
+          "rank": 2,
+          "name": "Umbra Carpaților",
+          "url": "https://voievodumbracarpatilor.itch.io/umbra-carpatilor-source-code",
+          "kind": "title",
+          "offer": "named",
+          "note": "Seller describes a playable browser RPG, code and models with external provenance. Future updates are explicitly excluded. Hold for origin review."
+        },
+        {
+          "rank": 3,
+          "name": "Nevado",
+          "url": "https://ajordaz.itch.io/nevado",
+          "kind": "title",
+          "offer": "generic",
+          "note": "Higher tier names source and assets. Handmade graphics appear as a gameplay feature, with no visual file list in the tier."
+        },
+        {
+          "rank": 5,
+          "name": "3D terrain demo",
+          "url": "https://programmer-jeff.itch.io/3d-terrain-demo",
+          "kind": "component",
+          "offer": "unclear",
+          "note": "Optional payment for a demonstration with code. No required price established."
+        },
+        {
+          "rank": 6,
+          "name": "Game Launcher PRO",
+          "url": "https://legendstore.itch.io/game-launcher-patcher-updater-pro",
+          "kind": "other",
+          "offer": "code",
+          "note": "Priced launcher source. Tool for updates, outside the game scope."
+        },
+        {
+          "rank": 7,
+          "name": "Kobo Redux",
+          "url": "https://olofson.itch.io/kobo-redux",
+          "kind": "title",
+          "offer": "unclear",
+          "note": "Paid media and binaries. The public code and its accompanying themes are a separate offer.",
+          "indexed_only": true
+        },
+        {
+          "rank": 8,
+          "name": "Voxel Drive Kit",
+          "url": "https://realmmadness.itch.io/voxel-drive-kit/devlog/1835373/voxel-drive-kit-is-out-now-unity-6-urp-racing-template",
+          "kind": "template",
+          "offer": "generic",
+          "note": "Priced Unity project with source and assets. Gameplay effects alone do not identify the art files."
+        },
+        {
+          "rank": 10,
+          "name": "Helix Jump Style",
+          "url": "https://pokemon900.itch.io/helix-jump-style-complete-unity-3d-game-project-for-android-ios",
+          "kind": "template",
+          "offer": "code",
+          "note": "Paid source and template updates. Visual inventory unspecified."
+        },
+        {
+          "rank": 11,
+          "name": "Asteroid2 Together",
+          "url": "https://m1s3ry.itch.io/asteroid2-together-engine-for-gamemaker-studio-2",
+          "kind": "title",
+          "offer": "code",
+          "note": "Documented paid source for a playable game. Specific art unclear.",
+          "maintenance": "Version 1.1 changelog covers the paid game project."
+        },
+        {
+          "rank": 12,
+          "name": "PATCH updating system",
+          "url": "https://emanzione.itch.io/patch-ultimate-patching-system",
+          "kind": "other",
+          "offer": "code",
+          "note": "Plus version offers source for an updater. This is tooling."
+        }
+      ]
+    }
+  },
+  "examples": [
+    {
+      "name": "Catafractum",
+      "route": "direct",
+      "kind": "catalog",
+      "offer": "generic",
+      "url": "https://www.catafractum.com/pricing/",
+      "note": "Standard commercial license includes code and assets. Obtain a specific title and inventory."
+    },
+    {
+      "name": "Polar Games",
+      "route": "direct",
+      "kind": "catalog",
+      "offer": "named",
+      "url": "https://polargames.com.br/marketplace/white-label/",
+      "note": "White-label pricing with readable code and editable art for an end product. Verify any other use."
+    },
+    {
+      "name": "Ravalmatic",
+      "route": "direct",
+      "kind": "catalog",
+      "offer": "code",
+      "url": "https://www.ravalmatic.com/buy-html5-games/",
+      "note": "Separate line-item price for source. Confirm visual project files."
+    },
+    {
+      "name": "HTML Games Code",
+      "route": "direct",
+      "kind": "catalog",
+      "offer": "code",
+      "url": "https://www.htmlgamescode.com/license/",
+      "note": "Paid source catalog. No matched original art inventory established."
+    },
+    {
+      "name": "Atari licensing",
+      "route": "inquiry",
+      "kind": "catalog",
+      "offer": "unclear",
+      "url": "https://atari.com/pages/licensing",
+      "note": "A brand licensing channel may route a question. No game production files identified."
+    },
+    {
+      "name": "DOGWALK",
+      "route": "upgrade",
+      "kind": "title",
+      "offer": "named",
+      "url": "https://store.steampowered.com/app/3833380/DOGWALK_Supporter_Pack/",
+      "note": "Supporter edition includes the editable Godot project and production art. Open release elsewhere. Check the exact scene and art layers."
+    },
+    {
+      "name": "Knight of the Golden Rose",
+      "route": "upgrade",
+      "kind": "title",
+      "offer": "named",
+      "url": "https://kiyummi.itch.io/the-knight-of-the-golden-rose",
+      "note": "A contribution threshold unlocks the game’s art and Ren’Py source. New evaluation scope unconfirmed."
+    },
+    {
+      "name": "Primitive Catcher",
+      "route": "upgrade",
+      "kind": "title",
+      "offer": "generic",
+      "url": "https://danielrheingamedev.itch.io/primitiven-faenger",
+      "note": "Game and all-assets project have different price thresholds. Confirm the visual files."
+    },
+    {
+      "name": "Snake Acid",
+      "route": "upgrade",
+      "kind": "title",
+      "offer": "code",
+      "url": "https://ash-k.itch.io/snakeacid",
+      "note": "Source terms are noncommercial. External contributions need review. Hold."
+    },
+    {
+      "name": "Try Not to Fall",
+      "route": "upgrade",
+      "kind": "title",
+      "offer": "code",
+      "url": "https://voxel-dev.itch.io/try-not-to-fall",
+      "note": "Paid Godot project with cautions around external assets. No confirmed visual inventory."
+    },
+    {
+      "name": "Slipways Classic",
+      "route": "upgrade",
+      "kind": "title",
+      "offer": "code",
+      "url": "https://krajzeg.itch.io/slipways",
+      "note": "Priced PICO-8 source. Art credit alone is not an inventory."
+    },
+    {
+      "name": "Flash source collection",
+      "route": "archive",
+      "kind": "catalog",
+      "offer": "code",
+      "url": "https://gregoryaveryweir.itch.io/flash-source-code-collection",
+      "note": "Paid personal study archive explicitly invites separate discussions. No use grant or reliable build established."
+    },
+    {
+      "name": "Orb",
+      "route": "archive",
+      "kind": "title",
+      "offer": "generic",
+      "url": "https://parallelrealities.itch.io/orb",
+      "note": "Paid unfinished game archive lists source, data and other assets. Verify build and visuals."
+    },
+    {
+      "name": "Fluff n Tuff",
+      "route": "project",
+      "kind": "title",
+      "offer": "named",
+      "url": "https://xanderwood.itch.io/tuff-fluff-game-pack",
+      "note": "A make-your-own edition includes the Construct source, sprites and animations and offers a membership route."
+    },
+    {
+      "name": "The Slayer",
+      "route": "project",
+      "kind": "template",
+      "offer": "named",
+      "url": "https://kims-making-games.itch.io/the-slayer-godot-46-mobile-rpg-project-files-apk-full-tutorial-project",
+      "note": "A paid Godot tutorial project uses pixel art from a separately credited pack. Check the original contributor."
+    },
+    {
+      "name": "Beyond",
+      "route": "art",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://mundanepixel.itch.io/beyondassets",
+      "note": "Paid pack includes unused work from a specific game. No code claim."
+    },
+    {
+      "name": "Mail Rush",
+      "route": "art",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://grayger26.itch.io/pixel-art-village-asset-pack",
+      "note": "A separate pay-what-you-want art pack tied to a title. No mandatory price or code established."
+    },
+    {
+      "name": "Amnesia Fortnight",
+      "route": "prototype",
+      "kind": "catalog",
+      "offer": "unclear",
+      "url": "https://www.doublefine.com/games/amnesia-fortnight/2012",
+      "note": "A prototype bundle and documentary demonstrate packaging. No project-file offer established."
+    },
+    {
+      "name": "EVE Online",
+      "route": "research",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://www.eveonline.com/news/view/eve-online-and-ai-research",
+      "note": "Offline research collaboration. No sale of source or art implied."
+    },
+    {
+      "name": "Dungeon Defenders",
+      "route": "kit",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://store.steampowered.com/app/202522/",
+      "note": "The kit names code and art but the add-on itself is free."
+    },
+    {
+      "name": "Fox Shooter",
+      "route": "kit",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://store.steampowered.com/app/4471050",
+      "note": "Free extension lists assets, source and build files."
+    },
+    {
+      "name": "Infinite Fantasy Battlefront",
+      "route": "kit",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://store.steampowered.com/app/5666440/",
+      "note": "A free editable project includes art. The base game is separate."
+    },
+    {
+      "name": "Rizzo Island Museum",
+      "route": "archive",
+      "kind": "title",
+      "offer": "unclear",
+      "url": "https://dreameater-games.itch.io/rizzo-island-museum",
+      "note": "No AI tag and asset restrictions. Exclude from prospecting."
+    },
+    {
+      "name": "Arcade Center",
+      "route": "terms",
+      "kind": "catalog",
+      "offer": "code",
+      "url": "https://marmisdigitech.itch.io/arcade-center",
+      "note": "Nine games with code. Seller invites an extended license discussion and excludes source resale. Confirm the exact price and use."
+    },
+    {
+      "name": "Catfolk NPC set",
+      "route": "terms",
+      "kind": "other",
+      "offer": "unclear",
+      "url": "https://necromatador.itch.io/catfolk-npc-set-1",
+      "note": "Separate commercial broadcast terms are open to discussion. AI input and training are explicitly excluded. Hold."
+    },
+    {
+      "name": "3D animal models",
+      "route": "terms",
+      "kind": "other",
+      "offer": "unclear",
+      "url": "https://www.massimorighi.com/commercial-ai-training-license/",
+      "note": "Adjacent example only. Seller explicitly offers AI training terms for selected models. No paired game code and no authorization for our proposed scope."
+    }
+  ],
+  "holdout": {
+    "label": "New changelog search",
+    "query": "site:itch.io \"source code\" \"changelog\" \"buy now\" game full project -nsfw -adult -jimmyvegas",
+    "hits": 35,
+    "cases": [
+      {
+        "rank": 1,
+        "name": "Solar Descent",
+        "kind": "title",
+        "offer": "code",
+        "note": "The seller bars use of assets. A price and matching version are insufficient. Hold.",
+        "maintenance": "The game and paid source share revision 1.10 and a change history.",
+        "url": "https://qhoang.itch.io/solar-descent"
+      },
+      {
+        "rank": 3,
+        "name": "Orbit Rush",
+        "kind": "title",
+        "offer": "code",
+        "note": "The template matches the playable build but explicitly comes without asset files. A blanket update promise alone fails the maintenance check.",
+        "url": "https://shipitfrog.itch.io/orbit-rush"
+      },
+      {
+        "rank": 6,
+        "name": "Pulse Ship Skin Editor",
+        "kind": "other",
+        "offer": "code",
+        "note": "Editor source. Texture editing capability does not show delivery of game art.",
+        "maintenance": "The source archive has a version and specific dependency changes.",
+        "url": "https://thp.itch.io/shipedit"
+      },
+      {
+        "rank": 9,
+        "name": "Daftar Al-Agal",
+        "kind": "other",
+        "offer": "code",
+        "note": "Priced ledger source, unrelated to games. An included changelog has no specific revision in the excerpt.",
+        "url": "https://daftaralagal.itch.io/daftar-al-agal",
+        "indexed_only": true
+      },
+      {
+        "rank": 10,
+        "name": "One Tap Flying",
+        "kind": "template",
+        "offer": "generic",
+        "note": "Unity project with the Assets directory. Initial release only, no named art inventory.",
+        "url": "https://sirivani080.itch.io/flappy-birdstyle-unity-game-full-source-code"
+      },
+      {
+        "rank": 13,
+        "name": "Population & Workforce System",
+        "kind": "component",
+        "offer": "named",
+        "note": "Source and UI icons. Initial version of a Godot component with AI-assisted material.",
+        "url": "https://sergey-22.itch.io/godot-population-workforce-system"
+      },
+      {
+        "rank": 14,
+        "name": "Surrounded",
+        "kind": "title",
+        "offer": "unclear",
+        "note": "The paid product lists a Windows build. No editable project identified.",
+        "url": "https://jasonnumberxiii.itch.io/surrounded"
+      },
+      {
+        "rank": 19,
+        "name": "Investigation Journal",
+        "kind": "component",
+        "offer": "named",
+        "note": "Paid Ren’Py plugin with code and demo PNGs. AI assistance disclosed.",
+        "url": "https://apexaiassets.itch.io/renpy-investigation-journal-evidence-ui-plugin"
+      },
+      {
+        "rank": 21,
+        "name": "Loading Screen with Facts",
+        "kind": "component",
+        "offer": "code",
+        "note": "C# and example scene. Visual files unclear.",
+        "maintenance": "A second version of the source package is linked to a version-specific changelog.",
+        "url": "https://jonjongamesofficial.itch.io/loading-screen-with-facts-for-unity-source-code"
+      },
+      {
+        "rank": 25,
+        "name": "HUK Quest Studio",
+        "kind": "other",
+        "offer": "code",
+        "note": "Quest tool with C# source. Lists a changelog but no concrete source change observed.",
+        "url": "https://hukstudio.itch.io/huk-quest-studio"
+      }
+    ]
+  }
+}

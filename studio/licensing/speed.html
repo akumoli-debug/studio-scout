@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Studio Scout · Licensing timeline</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f32;--muted:#4a6363;--line:#d9e3df;--green:#006752;--mint:#e1f3eb;--amber:#92400d;--cream:#fff2e1}
+body{margin:0;background:#f4f6f3;color:var(--ink);font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{margin:auto;width:min(1160px,93%)}.row,nav,.brand{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.row{justify-content:space-between}
+header{background:var(--ink);color:white;padding:15px 0}.brand{font-weight:700;font-size:19px;letter-spacing:-.04em;gap:8px}
+a{color:var(--green);text-underline-offset:4px}nav{gap:22px}nav a{font-weight:550;color:white;text-decoration:none;font-size:14px}a:hover{text-decoration:underline}
+h1,h2,h3,p,blockquote{margin:0}h1,h2,h3,blockquote{letter-spacing:-.035em;line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(31px,3.5vw,44px);font-weight:680;margin:6px 0 9px}h2{font-size:24px}h3{font-size:18px}
+small,.note,footer{color:var(--muted);font-size:13px}small{display:block}p+h3{margin-top:16px}.intro{padding:30px 0 18px}.intro p{color:var(--muted)}
+.tag,dt{font-size:11.5px;font-weight:720;text-transform:uppercase;letter-spacing:.095em;color:var(--green)}header .tag{color:#aee5ce}
+section{margin-bottom:26px;scroll-margin-top:20px}.box{min-width:0;padding:21px 23px;background:white;border:1px solid var(--line);border-radius:14px;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(315px,1fr);gap:14px}.box p,.note{margin-top:8px}.box h3+small{margin-top:5px}
+.heading{margin-bottom:12px}.heading h2{margin:4px 0 6px}.aside{background:var(--ink);color:white;border-color:var(--ink)}
+.aside p,.aside small{color:#d3e7e1}.aside .tag{color:#a9f0ce}.metric{font-size:clamp(30px,3vw,42px);font-weight:650;line-height:1.15;letter-spacing:-.04em;margin:10px 0 3px}
+.aside h3{font-size:21px}.aside dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 14px;margin:13px 0 8px}
+.aside dt{color:#c9e4dc;font-weight:560;text-transform:none;letter-spacing:0;font-size:13px}.aside dd{font-size:21px;letter-spacing:-.025em;margin:0;font-weight:660}
+.rule{border-top:1px solid #456668;margin:18px 0}.accent{background:var(--mint);color:var(--green);border-radius:7px;padding:10px 14px;margin-top:10px;font-size:14px}
+.notice{color:var(--amber);background:var(--cream)}.scroll{overflow-x:auto;max-width:100%;margin-top:11px}
+table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px}
+th,td{padding:10px 11px;border-bottom:1px solid #e7eeeb}th:first-child{text-align:left;white-space:normal;line-height:1.32}
+thead th{color:var(--muted);font-size:12px;font-weight:650;background:#f4f7f5}tbody th{font-weight:570}tbody tr:last-child>*{border:0}
+#durations tr.long{background:var(--cream);color:var(--amber)}.meter{display:block;height:6px;border-radius:5px;background:#e6eeec;min-width:120px;margin-top:7px}
+.meter i{display:block;height:100%;background:#478878;border-radius:inherit}.long .meter i{background:#c76527}
+#durations td,#durations th{padding:8px}.highlight{background:var(--mint);font-weight:680;color:var(--green)}
+select,button{font:inherit;color:var(--ink);cursor:pointer;background:white;border:1px solid #aabcba;padding:9px 10px;border-radius:8px;max-width:100%;min-height:42px}
+select{font-size:14px;min-width:0;text-overflow:ellipsis}button:hover,select:hover{background:#eaf5ef;border-color:var(--green)}
+:focus-visible{outline:3px solid #d47715;outline-offset:3px}label,summary{font-weight:640;font-size:14px}summary{cursor:pointer;color:var(--green)}
+.choice{display:flex;align-items:center;gap:10px;max-width:100%;flex-wrap:wrap}.choice select{max-width:min(100%,400px)}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px}
+.compare th:first-child{width:48%}.compare thead th{white-space:normal}
+#effect{font-size:15px}.plan{background:#e2efe9;border-color:#cfdfd6}.plan h3{margin:17px 0 8px}
+blockquote{font-size:clamp(19px,2vw,24px);font-weight:570;line-height:1.3;margin:10px 0 20px}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:7px;margin:5px 0 8px}
+.controls button{font-size:17px;font-weight:630;line-height:1;padding:8px;width:42px}
+.case{margin-top:15px}.case dl{margin:12px 0 0}.case dt{margin-top:10px}.case dd{margin:2px 0 0}
+#reviews{margin:8px 0 0;padding-left:22px}#reviews li{padding:7px 0;border-top:1px solid var(--line);font-size:14px}#reviews b{display:block}
+details{margin-top:15px}.reach table{min-width:665px}.reach tbody tr:hover{background:#eff6f2}.reach tr.reference{background:#e6f3ef}
+footer{padding:17px 0 28px;border-top:1px solid var(--line)}.note strong{color:var(--ink)}
+@media(max-width:960px){.grid{grid-template-columns:1fr}.box{padding:17px}.aside dl{max-width:500px}.aside .rule{margin:14px 0}.aside .metric{margin:6px 0}nav{gap:14px}header .tag{font-size:10px}}
+@media(max-width:730px){.wrap{width:94%}nav{order:3;width:100%;justify-content:space-between;gap:6px}.intro{padding:22px 0 15px}
+ .compare{grid-template-columns:1fr}header .tag{letter-spacing:.06em}.box{padding:15px}th,td{padding:9px 7px;font-size:13px}
+ h2{font-size:21px}.choice{width:100%}.choice select{width:100%;max-width:100%}.meter{min-width:76px}.aside dt{font-size:12px}.aside dl{gap:5px}
+ #durations th,#durations td{padding:7px 5px;font-size:12px}#durations thead th{white-space:normal}.aside dd{font-size:19px}}
+@media print{body{background:white}.wrap{width:100%}header,nav,footer,.controls,label[for=studio]{display:none}.box,.aside{break-inside:avoid}
+ .aside,.aside .tag,.aside small,.aside p,.aside dt{background:white;color:var(--ink)}.scroll{overflow:visible}table th,table td{font-size:10px;padding:5px}.grid,.compare{display:block}.box{margin-bottom:10px}.reach table{min-width:0}}
+</style>
+</head>
+<body id="top">
+<header>
+ <div class="wrap row">
+  <div class="brand">
+   <svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true" fill="none">
+    <circle cx="16" cy="16" r="14.4" stroke="#91d8bd" stroke-width="1.7"/><path d="M23.8 7.4 18.4 18 8.2 24.5 13.5 14z" fill="#a3f4cf"/><circle cx="16" cy="16" r="2.1" fill="#102f33"/>
+   </svg>Studio Scout
+  </div>
+  <nav aria-label="Report sections"><a href="#time">Delays</a><a href="#workflow">Workflow</a><a href="#proposal">Studio plans</a><a href="#reach">Reach test</a></nav>
+  <span class="tag">Offline · Synthetic</span>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>This local report uses JavaScript to display its embedded simulation.</noscript>
+ <div class="intro">
+  <div class="tag">Game licensing study · Independent simulation</div>
+  <h1>Where does a licensing deal lose time?</h1>
+  <p id="sample"></p>
+ </div>
+ <section id="time" class="grid" aria-label="Original workflow bottlenecks">
+  <article class="box">
+   <h2>Time spent at each stage</h2>
+   <p class="note" id="duration-note"></p>
+   <div class="scroll" tabindex="0" role="region" aria-label="Stage durations in calendar days">
+    <table id="durations" aria-describedby="duration-note">
+     <thead><tr><th scope="col">Original workflow</th><th scope="col">Mean</th><th scope="col">Median</th><th scope="col">P90</th><th scope="col">Longest stage</th></tr></thead>
+     <tbody id="stages"></tbody>
+    </table>
+   </div>
+   <p class="note">P90 is the 90th percentile in days. The last column includes ties for the longest stage.</p>
+  </article>
+  <article class="box aside">
+   <div class="tag">Longest average wait</div>
+   <div id="longest" class="metric"></div><h3 id="stage"></h3>
+   <p id="explain"></p><p id="extra"></p>
+   <div class="rule"></div>
+   <h3>Where opportunities stall</h3>
+   <dl id="losses"></dl>
+   <small id="loss-note"></small>
+  </article>
+ </section>
+ <section id="workflow">
+  <div class="heading row">
+   <div><div class="tag">01 · Change the schedule</div><h2>Could the same deals close earlier?</h2></div>
+   <div class="choice"><label for="method">Compare with</label><select id="method"></select></div>
+  </div>
+  <article class="box">
+   <div id="comparison" aria-live="polite" aria-atomic="true"></div>
+   <p class="note">Timing test only. The model keeps the same decisions and compares dates. Calls, qualified quotes and signatures are measured through day 180. Acceptance requires signature, delivery, technical reproduction and final human review.</p>
+   <p class="note">The median first day includes only cohorts with an acceptance by day 180. The capped mean counts a wait of 180 days for every cohort still without one. Individual license times include acceptances through day 365. A dash means no estimate.</p>
+   <details open>
+    <summary>What did the scheduling agent learn?</summary>
+    <p class="note" id="training"></p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Scheduling choices with limited staff">
+     <table>
+      <thead><tr><th scope="col">Early slots per batch</th><th scope="col">Revisions</th><th scope="col">Choice</th><th scope="col">Early starts</th><th scope="col">Capped wait</th><th scope="col">Day 180</th><th scope="col">Day 365</th></tr></thead>
+      <tbody id="learned"></tbody>
+     </table>
+    </div>
+    <p class="note">Each slot covers early preparation for one case. Later cases follow the normal process. Revisions are extra days on contracts prepared early. The final two columns show mean accepted licenses per batch. These choices stay in the simulation.</p>
+   </details>
+   <details>
+    <summary>Who prepares each step and who reviews it?</summary>
+    <ol id="reviews"></ol>
+   </details>
+  </article>
+ </section>
+ <section id="proposal">
+  <div class="heading">
+   <div class="tag">02 · Change the offer</div>
+   <h2>Start with a specific purchase proposal</h2>
+   <p class="note">A separate commercial hypothesis. The studio examples are invented possibilities. Ownership, interest and availability remain unverified.</p>
+  </div>
+  <div class="grid">
+   <article class="box plan">
+    <div class="tag">Opening question · Rehearsal only</div>
+    <blockquote id="question"></blockquote>
+    <h3>What the buyer would offer</h3><p id="offer"></p>
+    <h3>Before any approach</h3>
+    <p>Require a named buyer, verified authority, approved price range and exact permitted use. A human must check consent, suppression, recipient and the proposed approach. Missing evidence puts the case on hold.</p>
+   </article>
+   <article class="box">
+    <label for="studio">Inspect a studio plan</label>
+    <div class="controls">
+     <select id="studio"></select>
+     <button id="prev" aria-label="Previous studio">←</button><button id="next" aria-label="Next studio">→</button>
+    </div>
+    <small id="position"></small>
+    <div class="case" id="case" aria-live="polite" aria-atomic="true"></div>
+   </article>
+  </div>
+  <div class="accent notice"><strong>No price, permission or funding is approved.</strong> Commercial terms, rights, signature, technical checks and final acceptance each remain under human control. This report cannot contact a studio, transfer data or commit funds.</div>
+ </section>
+ <section id="reach">
+  <div class="heading">
+   <div class="tag">03 · Test the downside</div>
+   <h2>How many studios would need to take a call?</h2>
+   <p class="note">Reach is the assumed chance of a conversation per authorized profile. Compare the proposal with the original workflow under different assumptions.</p>
+  </div>
+  <article class="box reach">
+   <p class="note" id="follow"></p>
+   <div class="scroll" tabindex="0" role="region" aria-label="Break-even reach by assumption">
+    <table aria-label="Reach needed to match the mean accepted count for two workflows">
+     <thead><tr><th scope="col">Commercial assumption</th><th scope="col">Original · 180d</th><th scope="col">Parallel · 180d</th><th scope="col">Original · 365d</th><th scope="col">Parallel · 365d</th></tr></thead>
+     <tbody id="thresholds"></tbody>
+    </table>
+   </div>
+   <p class="note">Break-even means matching mean accepted licenses by the chosen day. The parallel benchmark gives both approaches the same preparation advantage. A dash means no threshold. These scenarios do not predict any studio’s willingness to license.</p>
+   <details open>
+    <summary>Inspect all reach scenarios</summary>
+    <div class="scroll" tabindex="0" role="region" aria-label="Sensitivity to different call rates">
+     <table aria-describedby="bid-note">
+      <thead><tr><th scope="col">Assumption</th><th scope="col">Reach</th><th scope="col">Calls</th><th scope="col">First day</th><th scope="col">Capped wait</th><th scope="col">Zero</th><th scope="col">Day 120</th><th scope="col">Day 180</th><th scope="col">Day 365</th></tr></thead>
+      <tbody id="bids"></tbody>
+     </table>
+    </div>
+    <p class="note" id="bid-note"></p>
+   </details>
+  </article>
+ </section>
+</main>
+<footer class="wrap row"><span id="run"></span><a href="../README.md">Methods and assumptions</a><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="study">__SPEED_DATA__</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const {runs,seed,eligible,total,completed,stages,methods,losses,bids,thresholds,plans,question,offer,reviews,bid_prep,extended_cases,extended_days,learning} = JSON.parse(byId("study").textContent);
+const original = methods[0];
+const fmt = (x,n=0) => Number.isFinite(x) ? x.toLocaleString("en-US",{minimumFractionDigits:n,maximumFractionDigits:n}) : "—";
+const pct = x => Number.isFinite(x) ? fmt(100*x,1)+"%" : "—";
+const count = x => fmt(x,3);
+const days = x => fmt(x,1);
+const show = (id,text) => {byId(id).textContent = text};
+const append = (parent,tag,text,cls="") => {
+ const el = document.createElement(tag);
+ el.textContent = text ?? "";
+ if(cls) el.className=cls;
+ parent.appendChild(el);
+ return el;
+};
+function row(parent,label,values,style=""){
+ const tr=append(parent,"tr","",style);
+ const th=append(tr,"th",label);
+ th.scope="row";
+ values.forEach(value=>append(tr,"td",value));
+ return th;
+}
+function overview(){
+ show("sample",fmt(runs)+" simulated cohorts · "+fmt(eligible)+" of "+fmt(total)+" profiles per cohort · "+fmt(total-eligible)+" held for review. No studio was contacted.");
+ show("duration-note",fmt(completed)+" original simulated licenses accepted by day 365. Bars compare mean calendar days.");
+ const peak=stages.filter(s=>Number.isFinite(s.mean)).sort((a,b)=>b.mean-a.mean)[0];
+ for(const s of stages){
+  const th=row(byId("stages"),s.label,[days(s.mean),days(s.median),days(s.p90),pct(s.largest_share)],s===peak?"long":"");
+  const bar=append(th,"span","","meter");
+  bar.setAttribute("aria-hidden","true");
+  append(bar,"i","").style.width=(peak?.mean>0 && Number.isFinite(s.mean) ? Math.max(0,100*s.mean/peak.mean) : 0)+"%";
+ }
+ show("longest",peak?days(peak.mean)+" days":"—");
+ show("stage",peak?.label ?? "No accepted cases");
+ show("explain",peak?"This interval was the longest for "+pct(peak.largest_share)+" of accepted cases. Check which buyer tasks can start earlier while preserving independent reviews.":"Stage times require at least one completed case.");
+ if(extended_cases>0) show("extra",fmt(extended_cases)+" accepted cases had extended contract review, adding "+days(extended_days/extended_cases)+" days on average for those cases. All timing tests preserve this delay.");
+ for(const [title,value] of [["No response",losses.no_response],["Calls held",losses.called],["Fit unverified",losses.fit_unverified]]){
+  const item=append(byId("losses"),"div","");
+  append(item,"dt",title);append(item,"dd",count(value));
+ }
+ show("loss-note","Original means per "+fmt(eligible)+" profiles. Unverified fit is a subset of calls. Silence says nothing about interest.");
+ show("run","Studio Scout · Simulation seed "+fmt(seed)+" · No live actions");
+}
+function compareTable(parent,title,chosen,fields){
+ const box=append(parent,"div","","scroll");
+ const t=append(box,"table","");
+ t.setAttribute("aria-label",title);
+ const head=append(append(t,"thead",""),"tr","");
+ for(const heading of [title,"Original","Selected"]) append(head,"th",heading).scope="col";
+ const body=append(t,"tbody","");
+ for(const [key,label,format] of fields) row(body,label,[format(original[key]),format(chosen[key])]);
+}
+function compare(){
+ const opt=methods[Number(byId("method").value)];
+ const target=byId("comparison");
+ target.textContent="";
+ const diff=opt.saved_days;
+ const result=days(Math.abs(diff))+(diff<0?" extra days":" days saved");
+ append(target,"h3",opt.label);
+ append(target,"p",opt.detail);
+ if(opt.early_cases>0) append(target,"p","Buyer preparation starts early on "+count(opt.early_cases)+" cases per cohort, including those that never close. The model assumes staff are available.","note");
+ const effect=append(target,"div","","accent"+(diff<0?" notice":""));
+ append(effect,"strong",Number.isFinite(diff)?result+" on average across the same "+fmt(completed)+" licenses accepted by day 365 in the original workflow.":"No matched licenses to compare.");
+ if(opt.paired){
+  const {earlier,equal,later}=opt.paired;
+  append(effect,"div","Capped wait for a first acceptance was shorter in "+fmt(earlier)+" cohorts, unchanged in "+fmt(equal)+" and longer in "+fmt(later)+".");
+ }
+ const grid=append(target,"div","","compare");
+ compareTable(grid,"Mean per "+fmt(eligible)+" profiles",opt,[
+  ["calls","Calls",count],["quoted","Qualified quotes",count],["signed","Signatures",count],
+  ["accepted120","Accepted by day 120",count],["accepted180","Accepted by day 180",count],["accepted365","Accepted by day 365",count]
+ ]);
+ compareTable(grid,"Timing and risk",opt,[
+  ["first_day","Median first day",days],["wait180","Capped mean wait",days],["empty","Zero by day 180",pct],
+  ["mean_days","Mean license days",days],["median_days","Median license days",days],["n","Licenses timed",fmt]
+ ]);
+}
+function selectPlan(offset=0){
+ const pick=byId("studio");
+ const index=(Number(pick.value)+offset+plans.length)%plans.length;
+ pick.value=String(index);
+ const current=plans[index],box=byId("case");
+ box.textContent="";
+ show("position",fmt(index+1)+" of "+fmt(plans.length)+" · "+(current.hold?"On hold":"Hypothesis only"));
+ append(box,"h3",current.title);
+ if(current.hold){
+  append(box,"p",current.hold,"accent notice");
+  append(box,"p","This profile remains outside the experiment. Resolve the hold before reconsideration.","note");
+  return;
+ }
+ const dl=append(box,"dl","");
+ for(const [title,content] of [["Proposed package",current.package],["Exclude",current.exclude],["What to verify",current.check]]){
+  append(dl,"dt",title);append(dl,"dd",content || "Unknown");
+ }
+}
+function scenarios(){
+ show("follow","The bid allows "+fmt(bid_prep)+" additional days for preparation and uses parallel buyer review. Direct follow-through uses the original direct approach’s assumptions after a call. Strong follow-through assumes the best fit for both the question and the offer. Midpoint uses rates halfway between.");
+ for(const t of thresholds) row(byId("thresholds"),t.assumption,[pct(t.reach180),pct(t.parallel180),pct(t.reach365),pct(t.parallel365)]);
+ for(const b of [original,...bids]){
+  row(byId("bids"),b===original?original.label:b.assumption,[pct(b.reach),count(b.calls),days(b.first_day),days(b.wait180),pct(b.empty),count(b.accepted120),count(b.accepted180),count(b.accepted365)],b===original?"reference":"");
+ }
+ show("bid-note","Calls and the last three columns are mean counts per "+fmt(eligible)+" profiles. The last three count acceptances. First day is the median first acceptance among cohorts with one by day 180. Capped wait includes all cohorts through day 180. Zero is the share without an acceptance by then.");
+}
+function setup(){
+ overview();
+ show("training","The agent compared three schedules in two waves of "+fmt(learning[0].wave)+" fictional batches. An early start had to save at least one day on average in both waves and preserve acceptance counts. The table shows results on "+fmt(runs)+" separate test batches. Baseline capped wait was "+days(original.wait180)+" days.");
+ for(const setting of learning){
+  const stats=setting.test[setting.selected];
+  row(byId("learned"),fmt(setting.slots),[fmt(setting.rework)+" days",setting.selected,count(stats.started),days(stats.wait180)+" days",count(stats.accepted180),count(stats.accepted365)]);
+ }
+ for(const [when,role,task] of reviews){
+  const li=append(byId("reviews"),"li","");
+  append(li,"b",when+" · "+role);append(li,"span",task);
+ }
+ methods.forEach((m,i)=>{if(i>0) append(byId("method"),"option",m.label).value=String(i)});
+ byId("method").value="1";
+ byId("method").addEventListener("change",compare);
+ compare();
+ show("question",question);show("offer",offer);
+ plans.forEach((p,i)=>{append(byId("studio"),"option",p.studio+" · "+p.title+(p.hold?" · Hold":"")).value=String(i)});
+ byId("studio").value="0";
+ byId("studio").addEventListener("change",()=>selectPlan());
+ byId("prev").addEventListener("click",()=>selectPlan(-1));
+ byId("next").addEventListener("click",()=>selectPlan(1));
+ selectPlan();scenarios();
+}
+setup();
+</script>
+</body>
+</html>

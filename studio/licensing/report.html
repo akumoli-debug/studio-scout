@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Studio Scout · Game data partnerships</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#142e31;--muted:#506469;--faint:#e4e9e7;--line:#d4dedb;--green:#006b5a;--mint:#e1f4ed;--blue:#405496;--red:#9d4229;--peach:#fbeddf;--paper:#fff;--slate:#677987}
+body{margin:0;background:#f4f6f4;color:var(--ink);font:15px/1.52 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{appearance:none;font:inherit;color:inherit;background:white;border:1px solid var(--line);border-radius:7px;padding:8px 11px;min-height:38px}
+button,select{cursor:pointer}button{font-weight:600}button:hover,select:hover{border-color:var(--green)}:focus-visible{outline:3px solid #cf7401;outline-offset:3px}
+a{color:var(--green);text-underline-offset:3px;overflow-wrap:anywhere}a:hover{color:#1a418e}button{transition:background .12s}
+input::placeholder{color:#657677}select{padding-right:31px;background:linear-gradient(45deg,transparent 50%,var(--muted) 51%) right 15px center/5px 5px no-repeat,linear-gradient(135deg,var(--muted) 50%,transparent 51%) right 10px center/5px 5px no-repeat,white}
+p,h1,h2,h3,h4{margin:0}h1,h2,h3{letter-spacing:-.033em;line-height:1.18}h1{font-size:clamp(28px,3.2vw,43px);font-weight:675}h2{font-size:23px}h3{font-size:18px}h4{font-size:14px}
+small,.small,.muted{color:var(--muted)}small,.small{font-size:13px;line-height:1.48}.small{display:block}.tag,.meta,th{font-size:11px;letter-spacing:.095em;font-weight:710;text-transform:uppercase}.tag{color:var(--green)}
+.wrap{width:min(1320px,93%);margin:auto}.row,.between,.nav,.brand,.tabs,.filters,.metrics,.flags,.sources,.pills{display:flex;align-items:center;gap:10px}.between,.nav{justify-content:space-between}.row,.between,.flags,.sources{flex-wrap:wrap}
+header{background:#102f33;color:#fff}.nav{padding:15px 0;gap:20px}.brand{font-size:20px;font-weight:690;letter-spacing:-.045em;white-space:nowrap}.brand svg{width:30px;height:30px}.nav .meta{margin-left:auto;color:#c0e7d9;letter-spacing:.08em}
+.nav a{color:#e1f6ee;font-size:13px}.nav .divider{color:#4f7779}.tabs{background:#24464a;border-radius:9px;padding:4px;gap:3px}.tabs button{border:0;background:none;color:#ebf4f2;font-size:14px;padding:7px 15px;min-height:33px}.tabs button[aria-pressed=true]{background:white;color:var(--ink)}
+.tabs button:hover:not([aria-pressed=true]){background:#355a5e}
+.intro{padding:32px 0 22px}.intro .tag{margin-bottom:9px}.intro p{color:var(--muted);margin-top:10px;max-width:83ch}.box{background:var(--paper);border:1px solid var(--line);border-radius:13px}
+.comparison{display:grid;grid-template-columns:1.35fr 1fr;gap:18px}.summary{padding:22px 25px}.gridbar{display:grid;grid-template-columns:145px 1fr 54px;align-items:center;gap:15px;margin-top:17px;font-size:14px}.gridbar strong{font-size:17px;text-align:right}
+.segments{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}.segments i{height:19px;background:#e7edeb;border-radius:3px}.segments i.legacy{background:var(--slate)}.segments i.fixed{background:var(--green)}
+.takeaway{margin-top:14px;font-size:14px}.comparison .small{margin-top:10px}.fact{flex:1;min-width:0}.fact strong{display:block;font-size:27px;letter-spacing:-.045em;line-height:1.15}.fact+.fact{border-left:1px solid var(--line);padding-left:19px}.metrics{gap:19px;margin:15px 0}.fact small{display:block;margin-top:4px}.summary.notice{background:#e6f1eb;border-color:#cbdfd5}.notice .small{color:#32594f}.notice .fact+.fact{border-color:#bad4c8}
+.section-title{margin:28px 0 13px}.section-title small{margin-top:5px;display:block}.toolbar,.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.toolbar{justify-content:space-between;margin-bottom:11px}.tools{flex:1;justify-content:flex-end}.tools input{min-width:150px;max-width:230px;flex:1}.toolbar>*{font-size:13px}
+.filters,.pills{gap:5px;flex-wrap:wrap}.pills button,.filters button{font-size:13px;min-height:35px;padding:7px 10px}.filters button[aria-pressed=true],.pills button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.desk{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(355px,1fr);gap:15px;align-items:start}
+.tablebox{overflow:hidden}table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}th,td{padding:12px 13px;border-bottom:1px solid var(--faint)}th{background:#f9fbfa;color:var(--muted);white-space:nowrap;letter-spacing:.055em}tbody tr:last-child td{border-bottom:0}
+.num{text-align:right;white-space:nowrap}.center{text-align:center}.lead{color:var(--green);font-weight:740}.company{min-width:150px;overflow-wrap:anywhere}
+.company button{border:0;padding:0;background:transparent;font-size:15px;text-align:left;line-height:1.25;min-height:22px;display:block}.company small{display:block;margin-top:3px}.team{font-size:13px;white-space:nowrap}
+.interactive{cursor:pointer}.interactive:hover,.interactive.selected{background:#eef8f4}.interactive.selected{box-shadow:inset 3px 0 var(--green)}.interactive:hover button,.selected button{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.positive{color:var(--green);font-weight:650}.negative{color:var(--red);font-weight:650}.up{color:#28659b}.hold{color:var(--red)}.pill{border-radius:5px;display:inline-block;font-size:12px;font-weight:620;padding:3px 7px;background:var(--mint);color:var(--green)}.pill.warn{color:var(--red);background:var(--peach)}.pill.soft{color:#415759;background:#edf1f1}
+.detail{position:sticky;top:14px;padding:23px;max-height:calc(100vh - 28px);overflow-y:auto;overflow-wrap:anywhere}.detail h2{margin:10px 0 4px}.detail h4{margin-bottom:5px}.detail p{font-size:14px;line-height:1.55}.detail .chunk{border-top:1px solid var(--faint);padding-top:15px;margin-top:15px}.detail .tag{font-size:10px}
+.flags,.sources{margin-top:10px;gap:5px}.sources a{font-size:13px;background:#eff6f4;padding:3px 7px;border-radius:4px}.question{margin-top:16px;border-left:3px solid var(--green);padding:12px 15px;background:#f1f8f5}.question.blocked{border-color:var(--red);background:#fff5ed}.question p{margin-top:4px}
+.secondary{margin-top:12px;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}.secondary>div:first-child{flex:1 1 350px}.secondary .small{margin-top:3px}.secondary .metrics{margin:0}.secondary .fact{flex:auto}.secondary .fact strong,.detail .fact:last-child strong{font-size:20px}.secondary .fact small{white-space:nowrap}
+.sensitivity{margin:13px 3px 0}.sensitivity h4{margin-bottom:4px}.sensitivity p{margin:4px 0}.sensitivity b{color:var(--ink)}
+.empty{padding:38px 20px;text-align:center}.empty button{margin-top:10px}.inline{padding:0!important}.inline .detail{border-radius:0;border:0;border-top:2px solid var(--green)}
+.sim .intro .tag{color:var(--blue)}.sim .summary{padding:21px 23px}.sim .intro p{max-width:94ch}.chart-head{margin-bottom:16px}
+.legend{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 16px}.legend>div{border-left:3px solid var(--hue);padding-left:10px}.legend small{display:block;margin-top:3px}
+.scroll{overflow:auto}.markets th,.markets td{padding:13px 12px}.markets .metric{position:relative;min-width:102px;text-align:right}.meter{display:block;background:#e9eeec;border-radius:3px;height:6px;margin-top:6px}.meter i,.track i{display:block;background:var(--hue);height:100%;border-radius:3px}.world{max-width:215px}.world button{padding:0;min-height:27px;background:none;border:0;text-align:left;line-height:1.3}.world .small{margin-top:3px}.note{font-size:13px;color:var(--muted);margin-top:14px}
+.scenario{margin-top:15px}.scenario h3{margin-bottom:7px}.scenario p{max-width:88ch}.scenario .scroll{margin-top:14px}.scenario th,.scenario td{padding:12px 10px}.agent-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.agent-grid p{margin:9px 0 15px}
+.agent-grid .box{padding:20px}.agent-grid .line{display:grid;grid-template-columns:minmax(110px,1fr) 1fr 60px;gap:13px;align-items:center;margin-top:9px;font-size:13px;overflow-wrap:anywhere}.track{height:10px;border-radius:3px;background:#edf0f2;--hue:var(--blue)}
+footer{border-top:1px solid var(--line);margin:30px 0 25px;padding-top:16px;font-size:13px;color:var(--muted)}footer .row{gap:16px}
+[hidden]{display:none!important}
+@media(max-width:1130px){
+ .teamcol{display:none}.desk{grid-template-columns:minmax(0,1.5fr) minmax(325px,1fr)}th,td{padding:11px 9px}.summary{padding:20px}.tools{justify-content:flex-start}
+}
+@media(max-width:940px){
+ .wrap{width:95%}.nav{gap:10px;flex-wrap:wrap}.nav .divider,.nav>a{display:none}.comparison{grid-template-columns:1fr}.desk{display:block}.teamcol{display:table-cell}.detail{position:static;max-height:none;overflow:visible;padding:18px}.legend{grid-template-columns:repeat(2,1fr)}.metrics{margin-bottom:10px}.intro{padding:23px 0 17px}
+}
+@media(max-width:700px){
+ .wrap{width:94%}.tabs{order:3;flex-basis:100%}.tabs button{flex:1}.nav .meta{font-size:10px}.nav{padding:11px 0}.intro .tag{font-size:10px}.intro h1{font-size:29px}.summary,.sim .summary{padding:16px}.comparison,.agent-grid{gap:10px}.gridbar{grid-template-columns:105px 1fr 45px;gap:7px;font-size:13px}.gridbar strong{font-size:15px}.segments{gap:2px}.segments i{height:14px}.metrics{gap:11px}.fact strong{font-size:23px}.fact+.fact{padding-left:11px}.section-title{margin-top:22px}.tools{width:100%;flex:1 0 100%}.tools input{max-width:none}.teamcol,.movecol{display:none}th,td{padding:11px 6px;font-size:13px}th{font-size:10px}.company{min-width:100px}.company button{font-size:14px}.company small,.pill{font-size:12px}.small{font-size:12.5px}
+ .agent-grid{grid-template-columns:1fr}.markets,.markets tbody{display:block}.markets thead{display:none}.markets tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:11px 7px;border-top:1px solid var(--line)}.markets td{border:none;padding:5px 8px!important;min-width:0}.markets td[data-label]{text-align:left;white-space:normal}.markets .world{grid-column:1/-1;max-width:none}.markets td[data-label]::before{content:attr(data-label);display:block;color:var(--muted);font-size:11px;font-weight:600;line-height:1.3;margin-bottom:2px}.legend b{font-size:14px}
+}
+@media(max-width:390px){.pills button,.filters button{padding:7px;font-size:12px}.nav .meta{font-size:9px}.oldcol{display:none}.tools select{max-width:130px}}
+@media print{.wrap{width:100%}body{background:white}.tabs,.tools,.filters,.toolbar{display:none}header{background:none;color:var(--ink)}.desk{display:block}.detail{position:static;overflow:visible;max-height:none}.scroll{overflow:visible}table{font-size:10px}.box,tr{break-inside:avoid}.sim{break-before:page}th,td,.markets td{padding:6px}.markets .metric{min-width:auto}}
+</style>
+<header>
+ <div class="wrap nav">
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="14.4" stroke="#91d8bd" stroke-width="1.7"/><path d="M23.8 7.4 18.4 18 8.2 24.5 13.5 14z" fill="#a3f4cf"/><circle cx="16" cy="16" r="2.1" fill="#102f33"/></svg>Studio Scout</div>
+  <nav aria-label="Study view" class="tabs"><button id="desk-tab" aria-pressed="true">Studio review</button><button id="sim-tab" aria-pressed="false">Simulation</button></nav>
+  <span class="meta">Offline · Review only</span><span class="divider">|</span><a href="../README.md">Methods ↗</a>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>Enable JavaScript locally to read the embedded study. No network access is required.</noscript>
+ <section id="desk" aria-labelledby="desk-title">
+  <div class="intro">
+   <div class="tag">Game data partnerships · <span id="date"></span></div>
+   <h1 id="desk-title">Which studios deserve a closer look?</h1>
+   <p>Two rankings of the same studios. One prioritizes available code and art. The other looks for evidence of a team’s production history against the provisional studio scope.</p>
+  </div>
+  <div class="comparison" id="comparison"></div>
+  <div class="box secondary" id="secondary" hidden></div>
+  <div class="sensitivity small" id="sensitivity" hidden></div>
+  <div class="section-title between"><h2>Studio evidence</h2><span role="status" id="count" class="small"></span></div>
+  <div class="toolbar">
+   <div class="filters" id="filters" aria-label="Filter results"></div>
+   <div class="tools"><input type="search" id="search" placeholder="Find a studio or game" aria-label="Find a studio or game"><select id="sort" aria-label="Sort studios"><option value="rank">New rank</option><option value="old_rank">Old rank</option><option value="move">Biggest rise</option><option value="studio">Studio A–Z</option></select></div>
+  </div>
+  <div class="desk">
+   <div class="box tablebox">
+    <table aria-label="Studio ranking comparison">
+     <thead><tr><th class="center">New</th><th>Studio and title</th><th class="center oldcol">Old</th><th class="center movecol">Move</th><th class="teamcol">Team</th><th>Defect found</th></tr></thead>
+     <tbody id="list"></tbody>
+    </table>
+    <div class="empty" id="empty" hidden>No studios match these filters.<br><button id="reset">Reset search</button></div>
+   </div>
+   <aside id="detail" aria-label="Selected studio evidence" class="box detail"></aside>
+  </div>
+ </section>
+ <section class="sim" id="sim" hidden aria-labelledby="sim-title">
+  <div class="intro">
+   <div class="tag">Synthetic outcomes only · <span id="seeds"></span></div>
+   <h1 id="sim-title">Does learning improve delivery?</h1>
+   <p>These scenarios test how the policies behave when market assumptions change. Every policy gets the same number of opportunities within a scenario. No studio response, sale or delivery was observed.</p>
+  </div>
+  <div class="box summary">
+   <div class="chart-head between"><h2>Accepted deliveries per 100 opportunities</h2><span class="pill soft">Synthetic</span></div>
+   <div id="legend" class="legend"></div>
+   <div class="scroll">
+    <table class="markets" aria-label="Synthetic acceptance rates"><thead><tr><th>Scenario</th><th class="num">Legacy</th><th class="num">New fixed</th><th class="num">Learned</th><th class="num">Retrained</th><th class="num">Learned − fixed</th><th class="num">Win / Tie / Loss</th></tr></thead><tbody id="worlds"></tbody></table>
+   </div>
+   <p class="note" id="market-note"></p>
+  </div>
+  <div class="box summary scenario" id="scenario" aria-live="polite"></div>
+  <div class="section-title"><h2>Which choices did the agents learn?</h2><small>Each count shows how often aligned training selected an action across seeds. These policies stay in simulation.</small></div>
+  <div class="agent-grid" id="agents"></div>
+ </section>
+ <footer class="between"><span>Independent study · Human review required · No outreach or purchase</span><div class="row"><a href="../README.md">Methods and limitations ↗</a><button id="top">Back to top ↑</button></div></footer>
+</main>
+<script type="application/json" id="study">__STUDY_DATA__</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("study").textContent);
+const {rows,comparison:c,simulation:sim}=data;
+const esc=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
+const number=(v,digits=0)=>Number.isFinite(v)?v.toLocaleString("en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits}):"—";
+const pct=v=>Math.min(100,Math.max(0,Number(v)||0));
+const signed=(v,digits=0)=>(v>0?"+":"")+number(v,digits);
+const direction=v=>v>0?"positive":v<0?"negative":"muted";
+const button=(text,index,active,action)=>`<button data-${action}="${index}" aria-pressed="${active}">${esc(text)}</button>`;
+function source(url,index=0){
+  try {
+    const link=new URL(url);
+    if(link.protocol!=="https:"||link.username||link.password) return "";
+    const name=link.hostname.replace(/^www\./,"");
+    return `<a href="${esc(link.href)}" target="_blank" rel="noopener noreferrer">${index?index+" · ":""}${esc(name)} ↗</a>`;
+  } catch { return ""; }
+}
+const held=r=>r.rank==null||Boolean(r.hold);
+const topNew=r=>!held(r)&&r.rank<=10;
+const topOld=r=>r.old_rank>0&&r.old_rank<=10;
+const team={band:"10–500",scope:"Check unit",small:"Under 10",unknown:"Unknown"};
+const cues={release:"Released game",sales:"Sales",workflow:"Workflow",technology:"Technology",history:"History",code:"Code",art:"Art",trace:"Replay or trace"};
+const filters=[
+  ["All",()=>true],["New top 10",topNew],["Old top 10",topOld],
+  ["Entered",r=>topNew(r)&&!topOld(r)],["Dropped",r=>topOld(r)&&!topNew(r)],
+  ["Defect found",r=>r.validation.found],["Reporting guide",r=>r.secondary?.found],["Holds",held]
+];
+const mobile=matchMedia("(max-width:940px)");
+let active=0,selected=null;
+function dotrow(label,kind,n){
+  const cells=Array.from({length:10},(_,i)=>`<i class="${i<n?kind:""}"></i>`).join("");
+  return `<div class="gridbar"><b>${label}</b><div class="segments" aria-hidden="true">${cells}</div><strong>${number(n)}/10</strong></div>`;
+}
+function overview(){
+  const d=c.new-c.old;
+  $("date").textContent=data.date;
+  $("comparison").innerHTML=`
+    <article class="box summary">
+      <h3>Studios with an official record of a visual defect</h3>
+      ${dotrow("Code and art","legacy",c.old)}
+      ${dotrow("Studio history","fixed",c.new)}
+      <p class="takeaway"><b class="${direction(d)}">${d===0?"Same count":number(Math.abs(d))+" "+(d>0?"more":"fewer")+" with the new ranking"}.</b> Both lists include ${number(c.overlap)} of the same studios.</p>
+      <span class="small">Expected hits with random tie breaks · Code and art ${number(c.old_tie,2)} / Studio history ${number(c.new_tie,2)}</span>
+    </article>
+    <article class="box summary notice">
+      <h3>What the evidence supports</h3>
+      <div class="metrics">
+        <div class="fact"><strong>${rows.length}</strong><small>Studios reviewed</small></div>
+        <div class="fact"><strong>${number(c.available)}</strong><small>Defect found</small></div>
+        <div class="fact"><strong>${rows.filter(held).length}</strong><small>Held for review</small></div>
+      </div>
+      <p class="small">A public record of a visual fix is one clue about production history. It cannot establish whether the source files survive, who owns them or whether the studio would license them.</p>
+      <p class="small">Sources already used for ranking are excluded from the checks. Simulated feedback never changes this list.</p>
+    </article>`;
+  const s=data.secondary;
+  if(s){
+    $("secondary").hidden=false;
+    $("secondary").innerHTML=`<div><div class="row"><b>Public bug reporting instructions</b><span class="pill warn">Post hoc</span></div>
+      <span class="small">Added after seeing the primary results. Did the studio ask for a build version, reproduction steps or diagnostic files?</span></div>
+      <div class="metrics"><div class="fact"><strong>${number(s.old)}/10</strong><small>Code and art</small></div>
+      <div class="fact"><strong>${number(s.new)}/10</strong><small>Studio history</small></div>
+      <div class="fact"><strong>${number(s.available)}/${rows.length}</strong><small>All studios</small></div></div>`;
+  }
+  if(Number.isFinite(c.old_common)){
+    const compare=(m,label)=>`<p><b>${label}</b> · Before exclusions ${number(m.old_raw)} vs ${number(m.new_raw)} · With the same eligibility rules ${number(m.old_common)} vs ${number(m.new)} · Shared sources excluded ${number(m.removed)}</p>`;
+    const fragile=c.old_raw===c.new_raw||c.old_common===c.new||c.old===c.new;
+    $("sensitivity").innerHTML=`<h4>${fragile?"The primary comparison is fragile.":"Check the sensitivity of the rankings."}</h4>
+      Each pair compares the old and new top 10, in that order. The shared eligibility check applies the new holds to both rankings after source exclusions.
+      ${compare(c,"Visual defects")}
+      ${s&&Number.isFinite(s.old_common)?compare(s,"Reporting guides · post hoc"):""}`;
+    $("sensitivity").hidden=false;
+  }
+  $("filters").innerHTML=filters.map(([name],i)=>button(name,i,i===0,"filter")).join("");
+}
+function outcome(check){
+  if(check.excluded)return '<span class="pill warn">Overlap excluded</span>';
+  return check.found?'<span class="pill">Found</span>':'<span class="pill soft">Unknown</span>';
+}
+function validation(check,label){
+  if(!check)return "";
+  return `<div class="chunk">
+    <div class="between"><h4>${label}</h4>${outcome(check)}</div>
+    <p>${esc(check.note)}</p>
+    <div class="sources">${check.excluded?"":source(check.url)}<small>${number(check.queries)} search${check.queries===1?"":"es"}</small></div>
+  </div>`;
+}
+function details(r){
+  const links=r.urls.map((url,i)=>source(url,i+1)).join("");
+  return `
+    <div class="between"><span class="tag">Evidence review</span>
+      <span class="pill ${held(r)?"warn":""}">${held(r)?"Hold":topNew(r)?"New top 10":"Research only"}</span></div>
+    <h2>${esc(r.studio)}</h2>
+    <p class="muted">${esc(r.title)}</p>
+    <div class="metrics">
+      <div class="fact"><strong>${held(r)?"—":"#"+number(r.rank)}</strong><small>New rank</small></div>
+      <div class="fact"><strong>#${number(r.old_rank)}</strong><small>Old rank</small></div>
+      <div class="fact"><strong>${esc(team[r.team]||"Unknown")}</strong><small>Team estimate</small></div>
+    </div>
+    <div class="small">Rule scores · New ${held(r)?"held":number(r.score,1)} / Old ${number(r.old_score,1)}<br>Each uses its own scale. Neither is a probability.</div>
+    <div class="chunk">
+      <h4>Public evidence</h4><p>${esc(r.note)}</p>
+      <div class="flags">${r.flags.map(s=>`<span class="pill soft">${esc(cues[s]||s)}</span>`).join("")}</div>
+      <div class="sources">${links}</div>
+    </div>
+    ${validation(r.validation,"Visual defect check")}
+    ${validation(r.secondary,"Reporting guide · post hoc")}
+    ${held(r)?`<div class="question blocked"><h4>Resolve before proceeding</h4><p>${esc(r.hold||"Review required.")}</p></div>`:
+    `<div class="question"><h4>Question to investigate</h4><p>${esc(r.question)}</p><p class="muted">Relevant role · ${esc(r.role)}</p></div>`}
+  `;
+}
+function renderDesk(){
+  const query=$("search").value.trim().toLowerCase();
+  const sort=$("sort").value;
+  const delta=r=>held(r)?-Infinity:r.old_rank-r.rank;
+  const value=r=>sort==="move"?-delta(r):r[sort]??Infinity;
+  const alpha=(a,b)=>a.studio.localeCompare(b.studio,"en");
+  const visible=rows.filter(r=>filters[active][1](r)&&[r.studio,r.title,r.domain].join(" ").toLowerCase().includes(query))
+                    .sort((a,b)=>(sort==="studio"?0:value(a)-value(b))||alpha(a,b));
+  if(!visible.includes(selected))selected=mobile.matches?null:visible[0];
+  $("count").textContent=number(visible.length)+" of "+rows.length+" · Select a studio to inspect its sources";
+  $("empty").hidden=Boolean(visible.length);
+  $("detail").hidden=mobile.matches||!selected;
+  $("detail").innerHTML=$("detail").hidden?"":details(selected);
+  $("detail").scrollTop=0;
+  $("filters").querySelectorAll("button").forEach((b,i)=>b.setAttribute("aria-pressed",String(active===i)));
+  $("list").innerHTML=visible.map(r=>{
+    const change=delta(r),index=rows.indexOf(r),open=r===selected;
+    const move=held(r)?"—":change>0?"↑ "+number(change):change<0?"↓ "+number(-change):"–";
+    const control=mobile.matches?`aria-expanded="${open}"`:`aria-pressed="${open}" aria-controls="detail"`;
+    return `<tr data-row="${index}" class="interactive ${open?"selected":""}">
+       <td class="center">${held(r)?'<span class="pill warn">Hold</span>':`<b class="lead">${number(r.rank)}</b>`}</td>
+       <td class="company"><button data-index="${index}" ${control}>${esc(r.studio)}</button><small>${esc(r.title)}</small></td>
+       <td class="center oldcol">${number(r.old_rank)}</td>
+       <td class="center movecol ${change>0?"up":"muted"}">${move}</td>
+       <td class="team teamcol">${esc(team[r.team]||"Unknown")}</td>
+       <td>${outcome(r.validation)}</td>
+      </tr>${open&&mobile.matches?`<tr><td colspan="6" class="inline"><div class="detail">${details(r)}</div></td></tr>`:""}`;
+  }).join("");
+}
+$("search").addEventListener("input",renderDesk);
+$("sort").addEventListener("change",renderDesk);
+$("filters").addEventListener("click",e=>{
+  const b=e.target.closest("[data-filter]");
+  if(b){active=Number(b.dataset.filter);renderDesk();}
+});
+$("reset").onclick=()=>{active=0;$("search").value="";renderDesk();$("search").focus();};
+$("list").addEventListener("click",e=>{
+  const row=e.target.closest("[data-row]");
+  if(!row)return;
+  const index=Number(row.dataset.row);
+  selected=mobile.matches&&selected===rows[index]?null:rows[index];
+  renderDesk();
+  const b=$("list").querySelector(`[data-index="${index}"]`);
+  b.focus({preventScroll:true});
+  if(mobile.matches)b.scrollIntoView({block:"start"});
+});
+mobile.addEventListener("change",()=>{selected=null;renderDesk();});
+
+const policies=[
+  ["legacy","Legacy","Original code and art ranking","#677987"],
+  ["fixed","New fixed","Studio history rules without learning","#006b5a"],
+  ["learned","Learned","Trained in the aligned scenario, then frozen","#495fb2"],
+  ["refreshed","Retrained","Fresh training in each scenario","#a16b27"]
+];
+const rate=p=>p.slots?100*p.accepted/p.slots:0;
+const gain=w=>rate(w.policies.learned)-rate(w.policies.fixed);
+const scale=Math.max(1,...sim.worlds.flatMap(w=>policies.map(([k])=>rate(w.policies[k]))));
+function marketOverview(){
+  $("seeds").textContent=number(sim.seeds)+" seeds";
+  $("legend").innerHTML=policies.map(([,name,description,hue])=>`<div style="--hue:${hue}"><b>${name}</b><small>${description}</small></div>`).join("");
+  $("worlds").innerHTML=sim.worlds.map((w,i)=>{
+    const d=gain(w);
+    const metrics=policies.map(([k,name,,hue])=>{
+      const val=rate(w.policies[k]);
+      return `<td class="metric" data-label="${name}">${number(val,2)}<span class="meter" aria-hidden="true"><i style="width:${pct(100*val/scale)}%;--hue:${hue}"></i></span></td>`;
+    }).join("");
+    return `<tr data-market="${i}" class="interactive"><td class="world"><button aria-controls="scenario" aria-pressed="false">${esc(w.name)}</button></td>
+      ${metrics}<td data-label="Learned − fixed" class="num ${direction(d)}">${signed(d,2)}</td>
+      <td data-label="Win / Tie / Loss" class="num">${number(w.wins)} / ${number(w.ties)} / ${number(w.losses)}</td></tr>`;
+  }).join("");
+  $("market-note").textContent="All bars start at zero and use the same scale. The last two columns compare learned and fixed policies by deliveries per 100 and by paired seed outcomes. Select a scenario to see its full funnel.";
+  $("agents").innerHTML=sim.agents.map(a=>{
+    const choices=Object.entries(a.choices).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0],"en"));
+    return `<article class="box"><div class="between"><h3>${esc(a.name)}</h3><span class="pill soft">Baseline · ${esc(a.baseline)}</span></div><p class="small">${esc(a.description)}</p>
+      ${choices.map(([action,n])=>`<div class="line"><span>${esc(action)}</span><div class="track" aria-hidden="true"><i style="width:${pct(100*n/sim.seeds)}%"></i></div><b class="num">${number(n)} / ${number(sim.seeds)}</b></div>`).join("")}</article>`;
+  }).join("");
+}
+function scenario(index){
+  const w=sim.worlds[index];
+  document.querySelectorAll("[data-market]").forEach((row,i)=>{
+    row.classList.toggle("selected",i===index);
+    row.querySelector("button").setAttribute("aria-pressed",String(i===index));
+  });
+  const funnel=policies.map(([k,name])=>{
+    const p=w.policies[k];
+    return `<tr><td><b>${name}</b></td>
+      ${["slots","scoped","quoted","signed","accepted","repeat"].map(key=>`<td class="num ${key==="accepted"?"lead":""}">${number(p[key])}</td>`).join("")}
+      <td class="num">${number(p.hours,1)}</td><td class="num">${number(p.cost,1)}</td>
+      <td class="num">${p.accepted?number(p.cost/p.accepted,2):"—"}</td></tr>`;
+  }).join("");
+  $("scenario").innerHTML=`<div class="between"><h3>${esc(w.name)} · All evaluation trials</h3><span class="pill soft">Synthetic totals</span></div><p class="muted">${esc(w.description)}</p>
+    <div class="scroll" tabindex="0" aria-label="Scenario details">
+      <table><thead><tr><th>Policy</th>${["Slots","Scoped","Quoted","Signed","Accepted","Repeat","Hours","Cost","Cost / accepted"].map(t=>`<th class="num">${t}</th>`).join("")}</tr></thead><tbody>${funnel}</tbody></table>
+    </div><div class="note">Hours and costs are modeled. Costs use arbitrary units. A dash means no accepted deliveries to divide by.</div>`;
+}
+$("worlds").addEventListener("click",e=>{
+  const tr=e.target.closest("[data-market]");
+  if(!tr)return;
+  scenario(Number(tr.dataset.market));
+  tr.querySelector("button").focus({preventScroll:true});
+  if(mobile.matches)$("scenario").scrollIntoView({block:"start"});
+});
+function view(){
+  const practice=location.hash==="#simulation";
+  $("desk").hidden=practice;
+  $("sim").hidden=!practice;
+  $("desk-tab").setAttribute("aria-pressed",String(!practice));
+  $("sim-tab").setAttribute("aria-pressed",String(practice));
+  window.scrollTo(0,0);
+}
+$("desk-tab").onclick=()=>{location.hash="review";};
+$("sim-tab").onclick=()=>{location.hash="simulation";};
+$("top").onclick=()=>{window.scrollTo(0,0);$("sim").hidden?$("desk-tab").focus():$("sim-tab").focus();};
+window.addEventListener("hashchange",view);
+overview();
+renderDesk();
+marketOverview();
+scenario(0);
+view();
+</script>
+</html>

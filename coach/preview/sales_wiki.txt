@@ -1,0 +1,67 @@
+Studio Scout | Call coach | f3cf74802480bd86
+Synthetic rehearsal · fictional calls only
+Ranked by distinct companies. A cleared objection does not establish a sale or license.
+
+GROWTH CALLS  /  7 companies
+
+1. What will this test catch?  ·  4 companies
+2 cleared  /  2 blocked  /  0 pending  /  0 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  Which failure would your current benchmark miss? Let’s make that the pass condition.
+Show  ·  In the fictional ferry test, a one-line fix passes one of three checks. The corrected bow passes all three. Would that distinction change a decision?
+AI practice question  ·  What is the added value of the proposed solution?
+Next call  ·  Ask for one failure mode, then run the docking test against it.
+Boundary  ·  Never present the ferry result as model performance or customer evidence.
+
+2. The cost is unclear  ·  2 companies
+0 cleared  /  1 blocked  /  1 pending  /  0 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  Which part is hardest to price, the work to prepare the files or the right to use them?
+Show  ·  We can sketch two separate lines for preparation and a limited license. Which one needs review first?
+AI practice question  ·  What is the most difficult part of pricing the files?
+Next call  ·  Separate the two costs and identify who reviews the estimate.
+Boundary  ·  Do not name a rate, promise payment or imply a purchase.
+
+3. It won’t fit our workflow  ·  1 company
+0 cleared  /  0 blocked  /  0 pending  /  1 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  What’s the smallest input your existing evaluation harness can run?
+Show  ·  The mock task pairs one input trace with one expected frame. Which field would your harness need next?
+Next call  ·  Map one input and one expected output before discussing scale.
+Boundary  ·  Avoid promising compatibility or access to any partner files.
+
+PUBLISHER LICENSING  /  8 companies
+
+1. Pulling one piece is too much work  ·  4 companies
+2 cleared  /  1 blocked  /  1 pending  /  0 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  Could a closed bug ticket identify a replay, the matching sprite and one routine from the same build?
+Show  ·  The ferry brief pairs one move with one visual check. Could we start with a list of what exists, without any files?
+Next call  ·  Start with a resolved defect. Ask for an inventory and a separate effort estimate.
+Boundary  ·  Do not request an entire repository or assume extraction is free.
+
+2. Where will the data go?  ·  2 companies
+2 cleared  /  0 blocked  /  0 pending  /  0 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  Which uses must be excluded before your team can consider an evaluation?
+Show  ·  Our proposed scope is 90 days of internal evaluation only. Training and onward sharing are excluded. What else needs review?
+Next call  ·  Restate the proposed purpose and ask what must be excluded.
+Boundary  ·  Any expanded use needs separate review. Never imply a license exists.
+
+3. Who can authorize this?  ·  1 company
+0 cleared  /  1 blocked  /  0 pending  /  0 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  Who controls the original art, and who can approve use of the matching routine?
+Show  ·  We can mark code, art and third-party material separately on a blank checklist. Which line needs a different reviewer?
+AI practice question  ·  What is the chain of title for the artwork, and who is the decision maker for approval of the matching routine?
+Next call  ·  Map the rights holder for each component before requesting files.
+Boundary  ·  A publisher credit or a verbal yes cannot clear rights.
+
+4. Source code cannot leave  ·  1 company
+0 cleared  /  0 blocked  /  1 pending  /  0 unreviewed
+Insufficient reviewed outcomes
+Ask  ·  Which metadata, if any, could you discuss without exposing source code?
+Show  ·  The fictional example uses a file inventory first. Would an empty checklist be appropriate for your security reviewer?
+AI practice question  ·  What metadata, if any, could you discuss without exposing source code?
+Next call  ·  Keep files in place and ask whether a metadata review is permissible.
+Boundary  ·  Never request credentials, bypass controls or promise secure transfer.

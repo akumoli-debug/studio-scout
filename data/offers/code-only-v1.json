@@ -1,0 +1,20 @@
+{
+  "id": "code-only-v1",
+  "allowed_uses": [
+    "evaluation"
+  ],
+  "min_days": 1,
+  "max_days": 180,
+  "required_kinds": [
+    "code"
+  ],
+  "access": "recipient_only",
+  "windows": [
+    60,
+    180,
+    365
+  ],
+  "privacy_required": true,
+  "provisional": true,
+  "phrase": "original source code"
+}

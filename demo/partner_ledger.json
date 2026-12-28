@@ -1,0 +1,38 @@
+[
+  [
+    {
+      "clause": "I noticed your change to record boat replay inputs to diagnose drift.",
+      "source_id": "gh-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "author": "tavi-vellumkite",
+      "url": "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "excerpt": "Record boat replay inputs to diagnose drift",
+      "source_type": "commit"
+    },
+    {
+      "clause": "On the podcast, you mentioned that you replay a single boat crossing to check for drift.",
+      "source_id": "pod-1",
+      "author": "Tavi Orel",
+      "url": "https://example.org/transcript",
+      "excerpt": "We replay a single boat crossing to check for drift.",
+      "source_type": "podcast"
+    }
+  ],
+  [
+    {
+      "clause": "On the podcast, you mentioned that you replay a single boat crossing to check for drift.",
+      "source_id": "pod-1",
+      "author": "Tavi Orel",
+      "url": "https://example.org/transcript",
+      "excerpt": "We replay a single boat crossing to check for drift.",
+      "source_type": "podcast"
+    },
+    {
+      "clause": "Record boat replay inputs to diagnose drift",
+      "source_id": "gh-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "author": "tavi-vellumkite",
+      "url": "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "excerpt": "Record boat replay inputs to diagnose drift",
+      "source_type": "commit"
+    }
+  ]
+]

@@ -1,0 +1,210 @@
+{
+  "simulated": true,
+  "seeds": 20,
+  "first_seed": 7100,
+  "rounds": 8,
+  "shift_round": 5,
+  "train_per_round": 60,
+  "validation_per_era": 180,
+  "final_test_per_seed": 240,
+  "summary": {
+    "pair": {
+      "control": 23.42,
+      "trained": 71.02,
+      "delta": 47.61,
+      "sd": 3.35,
+      "ci95": [
+        46.17,
+        49.04
+      ],
+      "better": 20,
+      "worse": 0,
+      "flat": 0
+    },
+    "lead": {
+      "control": 50.5,
+      "trained": 82.25,
+      "delta": 31.75,
+      "sd": 8.79,
+      "ci95": [
+        28.0,
+        35.58
+      ],
+      "better": 20,
+      "worse": 0,
+      "flat": 0
+    },
+    "style": {
+      "control": 33.56,
+      "trained": 71.25,
+      "delta": 37.69,
+      "sd": 6.2,
+      "ci95": [
+        34.92,
+        40.21
+      ],
+      "better": 20,
+      "worse": 0,
+      "flat": 0
+    }
+  },
+  "adaptive_vs_ordinary": {
+    "pair": {
+      "control": 71.02,
+      "trained": 71.02,
+      "delta": 0.0,
+      "sd": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "flat": 20
+    },
+    "lead": {
+      "control": 82.75,
+      "trained": 82.25,
+      "delta": -0.5,
+      "sd": 4.46,
+      "ci95": [
+        -2.34,
+        1.42
+      ],
+      "better": 7,
+      "worse": 9,
+      "flat": 4
+    },
+    "style": {
+      "control": 71.25,
+      "trained": 71.25,
+      "delta": 0.0,
+      "sd": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "better": 0,
+      "worse": 0,
+      "flat": 20
+    }
+  },
+  "blocked": {
+    "cases": 180,
+    "control_false_drafts": 0,
+    "ordinary_false_drafts": 0,
+    "trained_false_drafts": 0
+  },
+  "totals": {
+    "generated": 9600,
+    "observed": 6242,
+    "missing": 2442,
+    "late": 916,
+    "delayed": 3895,
+    "duplicates": 1140
+  },
+  "rejected": {
+    "before": 27.78,
+    "candidate": 1.67,
+    "decision": "reject: validation gain below 1 point"
+  },
+  "rollback": {
+    "namespace": "simulation",
+    "operations": [
+      {
+        "round": 1,
+        "new": 900,
+        "results": {
+          "pair": {
+            "train": 238,
+            "validation": 62,
+            "decision": "promote",
+            "old_loss": 0.25,
+            "new_loss": 0.18628
+          },
+          "style": {
+            "train": 238,
+            "validation": 62,
+            "decision": "promote",
+            "old_loss": 0.25,
+            "new_loss": 0.23553
+          },
+          "lead": {
+            "train": 238,
+            "validation": 62,
+            "decision": "promote",
+            "old_loss": 0.25,
+            "new_loss": 0.22612
+          }
+        }
+      },
+      {
+        "action": "freeze",
+        "round": 1,
+        "frozen": true
+      },
+      {
+        "decision": "frozen",
+        "round": 1
+      },
+      {
+        "action": "rollback",
+        "round": 1,
+        "frozen": true
+      },
+      {
+        "action": "resume",
+        "round": 1,
+        "frozen": false
+      },
+      {
+        "round": 1,
+        "decision": "idle",
+        "new": 0
+      }
+    ],
+    "restored_previous_weights": true,
+    "active_version": "v0",
+    "history": [
+      {
+        "round": 1,
+        "new": 900,
+        "results": {
+          "pair": {
+            "train": 238,
+            "validation": 62,
+            "decision": "promote",
+            "old_loss": 0.25,
+            "new_loss": 0.18628
+          },
+          "style": {
+            "train": 238,
+            "validation": 62,
+            "decision": "promote",
+            "old_loss": 0.25,
+            "new_loss": 0.23553
+          },
+          "lead": {
+            "train": 238,
+            "validation": 62,
+            "decision": "promote",
+            "old_loss": 0.25,
+            "new_loss": 0.22612
+          }
+        }
+      },
+      {
+        "action": "freeze",
+        "round": 1
+      },
+      {
+        "action": "rollback",
+        "round": 1
+      },
+      {
+        "action": "resume",
+        "round": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "studio": "SCS Software",
+    "title": "Euro Truck Simulator 2",
+    "domain": "scssoft.com"
+  },
+  {
+    "id": 2,
+    "studio": "Hinterland Studio",
+    "title": "The Long Dark",
+    "domain": "hinterland.com"
+  },
+  {
+    "id": 3,
+    "studio": "Motion Twin",
+    "title": "Dead Cells",
+    "domain": "motiontwin.com"
+  },
+  {
+    "id": 4,
+    "studio": "System Era Softworks",
+    "title": "Astroneer",
+    "domain": "systemera.net"
+  },
+  {
+    "id": 5,
+    "studio": "Fatshark",
+    "title": "Warhammer Vermintide 2",
+    "domain": "fatshark.se"
+  },
+  {
+    "id": 6,
+    "studio": "11 bit studios",
+    "title": "Frostpunk",
+    "domain": "11bitstudios.com"
+  },
+  {
+    "id": 7,
+    "studio": "Keen Software House",
+    "title": "Space Engineers",
+    "domain": "keenswh.com"
+  },
+  {
+    "id": 8,
+    "studio": "Shiro Games",
+    "title": "Northgard",
+    "domain": "shirogames.com"
+  },
+  {
+    "id": 9,
+    "studio": "Abbey Games",
+    "title": "Reus 2",
+    "domain": "abbeygames.com"
+  },
+  {
+    "id": 10,
+    "studio": "Introversion Software",
+    "title": "Prison Architect",
+    "domain": "introversion.co.uk"
+  },
+  {
+    "id": 11,
+    "studio": "Crate Entertainment",
+    "title": "Grim Dawn",
+    "domain": "crateentertainment.com"
+  },
+  {
+    "id": 12,
+    "studio": "Team Cherry",
+    "title": "Hollow Knight",
+    "domain": "teamcherry.com.au"
+  },
+  {
+    "id": 13,
+    "studio": "Re-Logic",
+    "title": "Terraria",
+    "domain": "re-logic.com"
+  },
+  {
+    "id": 14,
+    "studio": "Lo-Fi Games",
+    "title": "Kenshi",
+    "domain": "lofigames.com"
+  },
+  {
+    "id": 15,
+    "studio": "Ludeon Studios",
+    "title": "RimWorld",
+    "domain": "ludeon.com"
+  },
+  {
+    "id": 16,
+    "studio": "Rebellion",
+    "title": "Sniper Elite 5",
+    "domain": "rebellion.com"
+  },
+  {
+    "id": 17,
+    "studio": "Hello Games",
+    "title": "No Man’s Sky",
+    "domain": "hellogames.org"
+  },
+  {
+    "id": 18,
+    "studio": "Ninja Kiwi",
+    "title": "Bloons TD 6",
+    "domain": "ninjakiwi.com"
+  },
+  {
+    "id": 19,
+    "studio": "TaleWorlds Entertainment",
+    "title": "Mount & Blade II Bannerlord",
+    "domain": "taleworlds.com"
+  },
+  {
+    "id": 20,
+    "studio": "Facepunch Studios",
+    "title": "Rust",
+    "domain": "facepunch.com"
+  },
+  {
+    "id": 21,
+    "studio": "Subset Games",
+    "title": "Into the Breach",
+    "domain": "subsetgames.com"
+  },
+  {
+    "id": 22,
+    "studio": "ConcernedApe",
+    "title": "Stardew Valley",
+    "domain": "stardewvalley.net"
+  },
+  {
+    "id": 23,
+    "studio": "Free Lives",
+    "title": "Broforce",
+    "domain": "freelives.net"
+  },
+  {
+    "id": 24,
+    "studio": "Spiderweb Software",
+    "title": "Geneforge 2 Infestation",
+    "domain": "spiderwebsoftware.com"
+  },
+  {
+    "id": 25,
+    "studio": "Weather Factory",
+    "title": "Book of Hours",
+    "domain": "weatherfactory.biz"
+  },
+  {
+    "id": 26,
+    "studio": "Kitfox Games",
+    "title": "Boyfriend Dungeon",
+    "domain": "kitfoxgames.com"
+  },
+  {
+    "id": 27,
+    "studio": "Positech Games",
+    "title": "Democracy 4",
+    "domain": "positech.co.uk"
+  },
+  {
+    "id": 28,
+    "studio": "Nerial",
+    "title": "Reigns",
+    "domain": "nerial.co.uk"
+  },
+  {
+    "id": 29,
+    "studio": "Suspicious Developments",
+    "title": "Tactical Breach Wizards",
+    "domain": "pentadact.com"
+  },
+  {
+    "id": 30,
+    "studio": "The Behemoth",
+    "title": "Castle Crashers",
+    "domain": "thebehemoth.com"
+  }
+]

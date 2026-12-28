@@ -1,0 +1,519 @@
+{
+  "namespace": "public_research",
+  "as_of": "2026-12-26",
+  "entries": [
+    {
+      "id": 1,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "workflow",
+        "history",
+        "technology",
+        "code",
+        "art"
+      ],
+      "note": "A map QA account describes growth beyond 400. The studio documents truck sales, Prism3D and a Blender pipeline. Verify the team boundary and which map revisions link to tests.",
+      "question": "Could a map QA lead count reported placement errors tied to the original prefab version and a corrected build?",
+      "urls": [
+        "https://blog.scssoft.com/2026/06/under-hood-in-game-map-qa.html?m=0",
+        "https://www.scssoft.com/technology",
+        "https://www.scssoft.com/projects/scs-blender-tools?lang=en",
+        "https://blog.scssoft.com/2022/10/euro-truck-simulator-2s-10th-anniversary.html",
+        "https://store.steampowered.com/app/227300/"
+      ]
+    },
+    {
+      "id": 2,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "Hinterland describes collaboration tools and self-publishing. The development diary reports sales. Confirm staffing and who controls the production archive.",
+      "question": "Can the producer separate the original survival project history from later publishing and adaptation work?",
+      "urls": [
+        "https://www.hinterland.com/about",
+        "https://www.hinterland.com/latest/dev-diary/dev-diary-may-2023",
+        "https://www.thelongdark.com/news/dev-diary-march-2021/",
+        "https://store.steampowered.com/app/305620/"
+      ]
+    },
+    {
+      "id": 3,
+      "team": "small",
+      "flags": [
+        "release",
+        "sales"
+      ],
+      "note": "The studio reports eight people, outside contributions and substantial historical sales. Recheck current size before considering any studio-wide scope.",
+      "question": "Which entity employs the continuing team and controls the original production period?",
+      "urls": [
+        "https://motiontwin.com/en/?id=22",
+        "https://motiontwin.com/faq",
+        "https://motiontwin.com/presskit/81",
+        "https://store.steampowered.com/app/588650/"
+      ]
+    },
+    {
+      "id": 4,
+      "team": "band",
+      "flags": [
+        "release",
+        "workflow",
+        "history"
+      ],
+      "note": "An earlier studio retrospective puts the team around 60–65. A later Astroneer update discusses handling tickets after an expansion. Recheck headcount and ticket ownership.",
+      "question": "How many expansion tickets point to a build and an internal verification result, excluding community submissions?",
+      "urls": [
+        "https://blog.systemera.net/seven-years-bcf4a4c5bc89",
+        "https://blog.astroneer.space/system-era/astroneer-in-2026/",
+        "https://store.steampowered.com/app/361420/"
+      ]
+    },
+    {
+      "id": 5,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "code",
+        "art"
+      ],
+      "note": "Fatshark reports over 200 employees and commercial sales. Its SDK and tools for asset mods document technical capability. Underlying franchise rights need separate review.",
+      "question": "Can the technical producer identify studio-authored code and animation versions independent of franchise art and mods?",
+      "urls": [
+        "https://www.fatshark.se/about/",
+        "https://www.fatshark.se/news/warhammer-vermintide2-mod-tools-out-now",
+        "https://www.fatshark.se/news/2019/1/14/warhammer-vermintide-2-available-on-xbox-one-today",
+        "https://store.steampowered.com/app/552500/"
+      ]
+    },
+    {
+      "id": 6,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "code"
+      ],
+      "note": "Reporting describes multiple substantial teams and historical sales. The original Liquid Engine has been retired. Check staff scope and whether a runnable build survives.",
+      "question": "Does a production archive retain the old engine toolchain, build identifier and reference scenes for the first release?",
+      "urls": [
+        "https://ir.11bitstudios.com/wp-content/uploads/2025/01/Annual-Report-of-11-bit-studios-S.A.-for-2022.pdf#page=88",
+        "https://11bitstudios.com/pl/the-reveal-of-frostpunk-1886/",
+        "https://ir.11bitstudios.com/wp-content/uploads/2025/04/Investor-Conference-April-2025.pdf#page=46",
+        "https://store.steampowered.com/app/323190/"
+      ]
+    },
+    {
+      "id": 7,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "code"
+      ],
+      "note": "A historical profile lists 70 people. Keen reports substantial sales, an in-house engine and historical source access. Public code access does not establish current scope.",
+      "question": "Could a release lead isolate a first-party change on one engine revision and confirm that its earlier build still runs?",
+      "urls": [
+        "https://www.keenswh.com/contact/",
+        "https://www.keenswh.com/wp-content/uploads/2022/11/Keen-SWH-Introduction.pdf#page=2",
+        "https://www.keenswh.com/keen-software-house-unveils-space-engineers-the-companys-new-title/",
+        "https://www.spaceengineersgame.com/space-engineers-full-source-code-access-total-modifications-and-100000-usd-fund/",
+        "https://www.keenswh.com/space-engineers-13-years-of-the-need-to-create/",
+        "https://store.steampowered.com/app/244850/"
+      ]
+    },
+    {
+      "id": 8,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "art"
+      ],
+      "note": "Shiro reports a 70-person studio and Northgard sales. A map editor documents visual layout controls. Exclude community maps and verify staff continuity.",
+      "question": "How many first-party campaign maps retain both editor revisions and an internal QA record?",
+      "urls": [
+        "https://jobs.shirogames.com/more-about-us/",
+        "https://northgard.net/map-editor/",
+        "https://store.steampowered.com/app/466560/"
+      ]
+    },
+    {
+      "id": 9,
+      "team": "unknown",
+      "flags": [
+        "release"
+      ],
+      "note": "The studio has prior releases and has sought external animation production. Verify the actual Reus 2 team and any contracted layers before making an asset assumption.",
+      "question": "Can the producer distinguish internally authored animations from commissions on this title?",
+      "urls": [
+        "https://abbeygames.com/about/",
+        "https://abbeygames.com/freelance-2d-animator-spine/",
+        "https://store.steampowered.com/app/1875060/"
+      ]
+    },
+    {
+      "id": 10,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "history",
+        "code"
+      ],
+      "note": "The original developer documents a sale of the title to Paradox in 2018. A scripting history survives, but control of the archive is unresolved.",
+      "question": "Which company retained production history and which rights transferred with the game?",
+      "urls": [
+        "https://introversion.co.uk/prisonarchitect/",
+        "https://www.introversion.co.uk/prisonarchitect/builds",
+        "https://store.steampowered.com/app/233450/"
+      ],
+      "hold": "Title transferred. Resolve custody first."
+    },
+    {
+      "id": 11,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "art"
+      ],
+      "note": "The company reports sales and growth to 29 people. Its editor guide describes internal production tools and access to core project data. Confirm original asset provenance.",
+      "question": "Could a release lead count editor-authored scenes with matching original art, version metadata and a QA disposition?",
+      "urls": [
+        "https://www.crateentertainment.com/about/",
+        "https://forums.crateentertainment.com/t/10-years-ago-today/151865",
+        "https://www.grimdawn.com/downloads/Grim%20Dawn%20Modding%20Guide.pdf#page=2",
+        "https://www.grimdawn.com/downloads/Grim%20Dawn%20Modding%20Guide.pdf#page=3",
+        "https://store.steampowered.com/app/219990/"
+      ]
+    },
+    {
+      "id": 12,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "Historical posts describe a very small team and substantial sales. Present staffing, outside contributions and rights need confirmation.",
+      "question": "Which periods of development had a stable internal team, and who owns each period’s production records?",
+      "urls": [
+        "https://www.teamcherry.com.au/about/",
+        "https://www.teamcherry.com.au/hollow-knight-silksong-revealed",
+        "https://www.teamcherry.com.au/blog/hk-done-quick-over-100000-sold-art-pizza-thumbs-up",
+        "https://store.steampowered.com/app/367520/"
+      ]
+    },
+    {
+      "id": 13,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "art"
+      ],
+      "note": "Re-Logic lists 11 team members. Terraria reports sales and texture pack support. Verify studio-authored textures separately from community packs.",
+      "question": "Can the art lead distinguish a studio sprite revision and its validation scene from replacement textures?",
+      "urls": [
+        "https://re-logic.com/team",
+        "https://forums.terraria.org/index.php?threads%2Fcelebrating-15-years-of-terraria.149950%2F=",
+        "https://forums.terraria.org/index.php?threads%2Fthere-back-again-a-summary-of-journeys-end.87997%2F=",
+        "https://store.steampowered.com/app/105600/"
+      ]
+    },
+    {
+      "id": 14,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "art"
+      ],
+      "note": "The studio reports sales and 33 people working on the sequel. An earlier modding pack describes skinned characters. Recheck overlap with the original team.",
+      "question": "Which original character revisions and QA scenes remain usable independently of the sequel and modding materials?",
+      "urls": [
+        "https://lofigames.com/about/about-us/",
+        "https://lofigames.com/zh/kenshi-free-camera-mode-unreal-kenshi-2-news-qa-plus-a-brand-new-screenshot/",
+        "https://lofigames.com/updated-modders-pack-now-available/",
+        "https://store.steampowered.com/app/233860/"
+      ]
+    },
+    {
+      "id": 15,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "workflow",
+        "technology",
+        "code"
+      ],
+      "note": "RimWorld sales, engine migration and comparative performance testing are documented. Verify team size and whether paired pre-migration builds remain reproducible.",
+      "question": "Can the team estimate how many internal test scenes still run on both sides of the engine migration?",
+      "urls": [
+        "https://ludeon.com/blog/2018/01/one-million-copies-sold/",
+        "https://ludeon.com/blog/2026/10/announcing-the-waylith-engine-and-update-1-7/",
+        "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/",
+        "https://store.steampowered.com/app/294100/"
+      ]
+    },
+    {
+      "id": 16,
+      "team": "scope",
+      "flags": [
+        "release"
+      ],
+      "note": "The group describes over 500 people across several lines of business. Identify a specific production entity before applying the listing’s size range.",
+      "question": "Which development unit controls this game’s records and how large is that unit?",
+      "urls": [
+        "https://www.rebellion.com/about-us/",
+        "https://www.rebellion.com/games/sniper-elite-5/",
+        "https://store.steampowered.com/app/1029690/"
+      ]
+    },
+    {
+      "id": 17,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "workflow",
+        "history"
+      ],
+      "note": "The studio documents continued work on the game. A build role describes multi-platform compilation and artist tooling. This is a process clue, with archive coverage unverified.",
+      "question": "Can build engineering count releases with an asset revision and a platform-specific test result?",
+      "urls": [
+        "https://hellogames.org/2021/08/11/no-mans-sky-celebrates-5-year-anniversary/",
+        "https://hellogames.org/jobs/build-engineer",
+        "https://store.steampowered.com/app/275850/"
+      ]
+    },
+    {
+      "id": 18,
+      "team": "band",
+      "flags": [
+        "release"
+      ],
+      "note": "The parent describes a multi-site team and a paid game. Historical staffing snapshots differ. Verify current staffing and which office owns build and support histories.",
+      "question": "Which location can account for versioned internal test records across mobile and desktop releases?",
+      "urls": [
+        "https://www.mtg.com/playamp/ninja-kiwi/",
+        "https://www.mtg.com/wp-content/uploads/2022/10/MTG-Game-Makers-Day-Presentation-PDF.pdf#page=68",
+        "https://www.mtg.com/wp-content/uploads/2025/10/02-MTG-Capital-Markets-Day-2025_Uploaded-version_Transformation.pdf#page=5",
+        "https://store.steampowered.com/app/960090/"
+      ]
+    },
+    {
+      "id": 19,
+      "team": "band",
+      "flags": [
+        "release",
+        "history",
+        "technology",
+        "code",
+        "art"
+      ],
+      "note": "The company describes over 90 developers. Its engine team documents graphics programming and the kit requires matching versions of game and tools. Check which original files remain.",
+      "question": "Can an engine lead identify compatible editor builds, mesh revisions and QA records from one patch line?",
+      "urls": [
+        "https://www.taleworlds.com/en/Company",
+        "https://www.taleworlds.com/en/Games/Bannerlord/Blog/3",
+        "https://www.taleworlds.com/en/News/399",
+        "https://store.steampowered.com/app/261550/"
+      ]
+    },
+    {
+      "id": 20,
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "workflow",
+        "technology",
+        "trace"
+      ],
+      "note": "Facepunch describes over 110 people, Rust sales, internal playtesting systems and a replay mechanism. Demo playback cannot establish synchronized inputs.",
+      "question": "Can the QA team count internal replays with an exact build and a separate input clock, excluding live player data?",
+      "urls": [
+        "https://facepunch.com/",
+        "https://rust.facepunch.com/news/10-years-of-rust",
+        "https://wiki.facepunch.com/rust/Demos",
+        "https://facepunch.com/publishing",
+        "https://store.steampowered.com/app/252490/"
+      ]
+    },
+    {
+      "id": 21,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "history"
+      ],
+      "note": "The project credits multiple specialists and a later edition added content. Verify continuing employees and which assets came from partners.",
+      "question": "Can the producer separate original development records from mobile port and platform partner materials?",
+      "urls": [
+        "https://www.subsetgames.com/contact.html",
+        "https://subsetgames.com/itb_ae.html",
+        "https://store.steampowered.com/app/590380/"
+      ]
+    },
+    {
+      "id": 22,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "The original release was made solo. Later work involved a team and substantial sales are reported. Current team composition and record control are unclear.",
+      "question": "What period has a sustained team and linked internal issue, build and verification records?",
+      "urls": [
+        "https://www.stardewvalley.net/faq/",
+        "https://www.stardewvalley.net/press/",
+        "https://www.stardewvalley.net/programmer_needed/",
+        "https://store.steampowered.com/app/413150/"
+      ]
+    },
+    {
+      "id": 23,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "technology"
+      ],
+      "note": "The press kit documents a level editor, Unity and an external publisher. Check the original team’s control of shipped campaign levels.",
+      "question": "Can production separate developer-authored level revisions from user-created content and publisher-controlled records?",
+      "urls": [
+        "https://freelives.net/broforce-press-kit/",
+        "https://freelives.net/about/",
+        "https://store.steampowered.com/app/274190/"
+      ]
+    },
+    {
+      "id": 24,
+      "team": "unknown",
+      "flags": [
+        "release"
+      ],
+      "note": "The long-running studio describes a small operation and a way for artists to contribute. Check staffing and isolate original material for the remake.",
+      "question": "Which source and visual revisions belong to the remake, and which are licensed or externally supplied?",
+      "urls": [
+        "https://www.spiderwebsoftware.com/come_aboard.html",
+        "https://www.spiderwebsoftware.com/geneforge2/",
+        "https://store.steampowered.com/app/2480560/"
+      ]
+    },
+    {
+      "id": 25,
+      "team": "small",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "The two-person studio describes commercial performance and an expansion. Recheck team scale before considering this brief.",
+      "question": "Has the sustained production team changed since the published two-person description?",
+      "urls": [
+        "https://weatherfactory.biz/book-of-hours-streamer-press-kit/",
+        "https://weatherfactory.biz/book-of-years/",
+        "https://store.steampowered.com/app/1028310/"
+      ]
+    },
+    {
+      "id": 26,
+      "team": "unknown",
+      "flags": [
+        "release"
+      ],
+      "note": "Kitfox develops and publishes games. Confirm the team and archive for this in-house project independently of the wider publishing portfolio.",
+      "question": "Can the producer identify the systems for this specific title without including unrelated publishing clients?",
+      "urls": [
+        "https://www.kitfoxgames.com/en/about",
+        "https://www.kitfoxgames.com/en",
+        "https://store.steampowered.com/app/674930/"
+      ]
+    },
+    {
+      "id": 27,
+      "team": "small",
+      "flags": [
+        "release",
+        "technology",
+        "code",
+        "art"
+      ],
+      "note": "Positech describes a one-person business, a proprietary simulation engine, adjustable game data and art with external dependencies. Technical depth does not resolve staffing.",
+      "question": "Does another entity control a continuing production team, or is this outside the studio brief?",
+      "urls": [
+        "https://www.positech.co.uk/about.html",
+        "https://positech.co.uk/democracy4/faq.html",
+        "https://www.positech.co.uk/democracy4/modding.html",
+        "https://www.positech.co.uk/democracy4/mod_simulation.html",
+        "https://store.steampowered.com/app/1410710/"
+      ]
+    },
+    {
+      "id": 28,
+      "team": "band",
+      "flags": [
+        "release"
+      ],
+      "note": "A Devolver filing describes a team of 20 and aggregate franchise activity. Check current headcount, original game revenue and custody after acquisition.",
+      "question": "Can the studio separate the first game’s records and rights from later licensed variants and parent systems?",
+      "urls": [
+        "https://investors.devolverdigital.com/files/downloads-and-publications/Devolver-Digital-Annual-Report-2021.pdf#page=15",
+        "https://www.nerial.co.uk/",
+        "https://store.steampowered.com/app/474750/"
+      ]
+    },
+    {
+      "id": 29,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "history"
+      ],
+      "note": "A developer account describes the original prototype and the evolution of a small studio. Confirm current staffing and which prototype materials survived into production.",
+      "question": "Which prototype-to-release changes still link a design decision to a build and test outcome?",
+      "urls": [
+        "https://www.pentadact.com/category/making-games/",
+        "https://www.pentadact.com/2018-02-02-pitch-tactical-breach-wizards/",
+        "https://store.steampowered.com/app/1043810/"
+      ]
+    },
+    {
+      "id": 30,
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "art"
+      ],
+      "note": "The studio reports substantial historical sales and later development of alternate player and weapon art. Verify team scale and first-party asset boundaries.",
+      "question": "Can the producer count official before-and-after art revisions tied to the same gameplay case, excluding workshop uploads?",
+      "urls": [
+        "https://blog.thebehemoth.com/2019/09/17/castle-crashers-remastered-has-arrived/",
+        "https://blog.thebehemoth.com/2025/01/10/painter-boss-paradise-dlc-development-update/",
+        "https://store.steampowered.com/app/204360/"
+      ]
+    }
+  ]
+}

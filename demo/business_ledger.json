@@ -1,0 +1,38 @@
+[
+  [
+    {
+      "clause": "I saw the studio update “Record replay inputs for each river crossing”.",
+      "source_id": "release-1",
+      "author": "Vellum Kite Workshop",
+      "url": "https://example.org/announcements",
+      "excerpt": "Record replay inputs for each river crossing",
+      "source_type": "studio update"
+    },
+    {
+      "clause": "On the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course.",
+      "source_id": "pod-1",
+      "author": "Tavi Orel",
+      "url": "https://example.org/transcript",
+      "excerpt": "Our replay tests use a single crossing so we can spot a boat drifting off course.",
+      "source_type": "podcast"
+    }
+  ],
+  [
+    {
+      "clause": "On the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course.",
+      "source_id": "pod-1",
+      "author": "Tavi Orel",
+      "url": "https://example.org/transcript",
+      "excerpt": "Our replay tests use a single crossing so we can spot a boat drifting off course.",
+      "source_type": "podcast"
+    },
+    {
+      "clause": "Record replay inputs for each river crossing",
+      "source_id": "release-1",
+      "author": "Vellum Kite Workshop",
+      "url": "https://example.org/announcements",
+      "excerpt": "Record replay inputs for each river crossing",
+      "source_type": "studio update"
+    }
+  ]
+]

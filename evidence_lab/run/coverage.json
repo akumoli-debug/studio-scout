@@ -1,0 +1,495 @@
+{
+  "records": 13,
+  "pages": 40,
+  "excluded": {
+    "repository": 5
+  },
+  "families": [
+    {
+      "topic": "proof",
+      "family": "reproduction",
+      "aliases": [
+        "input log",
+        "replay trace",
+        "replay",
+        "trace",
+        "repro steps",
+        "recorded inputs",
+        "input capture",
+        "deterministic replay"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "proof",
+      "family": "visual check",
+      "aliases": [
+        "golden frame",
+        "expected image",
+        "expected frame",
+        "frame",
+        "pixel diff",
+        "screenshot comparison",
+        "reference render"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "proof",
+      "family": "defect",
+      "aliases": [
+        "bug ticket",
+        "regression test",
+        "bug",
+        "defect",
+        "regression",
+        "issue tracker",
+        "reproduction case",
+        "failure case",
+        "hotfix"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "proof",
+      "family": "quality",
+      "aliases": [
+        "test fixture",
+        "pass criteria",
+        "benchmark",
+        "unit test",
+        "test suite",
+        "qa report",
+        "acceptance test",
+        "evaluation metric"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "adoption",
+      "family": "formats",
+      "aliases": [
+        "data schema",
+        "export format",
+        "schema",
+        "format",
+        "serializer",
+        "file format",
+        "json",
+        "gltf",
+        "fbx",
+        "png"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "adoption",
+      "family": "automation",
+      "aliases": [
+        "test harness",
+        "headless build",
+        "harness",
+        "build script",
+        "continuous integration",
+        "command line",
+        "automation"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "adoption",
+      "family": "runtime",
+      "aliases": [
+        "engine version",
+        "build requirements",
+        "build revision",
+        "engine",
+        "sdk",
+        "plugin",
+        "runtime",
+        "toolchain"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "adoption",
+      "family": "interaction",
+      "aliases": [
+        "controller input",
+        "action sequence",
+        "input",
+        "input events",
+        "event stream",
+        "state transition",
+        "trace",
+        "tick"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "budget",
+      "family": "availability",
+      "aliases": [
+        "licensing offer",
+        "license invitation",
+        "license",
+        "licensing",
+        "commercial license",
+        "licensed data"
+      ],
+      "records": 5,
+      "fresh": 0
+    },
+    {
+      "topic": "budget",
+      "family": "pricing",
+      "aliases": [
+        "source pricing",
+        "fee schedule",
+        "pricing",
+        "quote",
+        "estimate",
+        "license fee",
+        "rate card",
+        "royalty"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "budget",
+      "family": "catalog",
+      "aliases": [
+        "game catalog",
+        "title library",
+        "catalog",
+        "catalogue",
+        "backlist",
+        "portfolio",
+        "bundle",
+        "asset pack"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "budget",
+      "family": "preparation",
+      "aliases": [
+        "extraction fee",
+        "preparation cost",
+        "extraction estimate",
+        "work estimate",
+        "fixed bid",
+        "engineering hours"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "timing",
+      "family": "release",
+      "aliases": [
+        "release notes",
+        "patch notes",
+        "changelog",
+        "update log",
+        "launch date",
+        "release date",
+        "roadmap"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "timing",
+      "family": "maintenance",
+      "aliases": [
+        "maintenance window",
+        "support schedule",
+        "long term support",
+        "maintenance release",
+        "release cycle"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "timing",
+      "family": "sample",
+      "aliases": [
+        "playable sample",
+        "vertical slice",
+        "prototype",
+        "sample",
+        "demo scene",
+        "example project",
+        "module"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "timing",
+      "family": "archive",
+      "aliases": [
+        "archived build",
+        "legacy title",
+        "back catalog",
+        "preservation",
+        "back catalogue",
+        "classic edition"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "isolation",
+      "family": "code",
+      "aliases": [
+        "source code",
+        "game logic",
+        "source release",
+        "source pricing",
+        "code",
+        "script",
+        "routine",
+        "shader",
+        "module",
+        "function",
+        "implementation"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "isolation",
+      "family": "visuals",
+      "aliases": [
+        "sprite sheet",
+        "artwork",
+        "art",
+        "assets",
+        "sprite",
+        "texture",
+        "animation",
+        "mesh",
+        "graphics",
+        "visuals",
+        "concept art",
+        "model"
+      ],
+      "records": 2,
+      "fresh": 0
+    },
+    {
+      "topic": "isolation",
+      "family": "layout",
+      "aliases": [
+        "level layout",
+        "tile map",
+        "tilemap",
+        "prefab",
+        "scene graph",
+        "level editor",
+        "level data",
+        "map file",
+        "scene file"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "isolation",
+      "family": "separability",
+      "aliases": [
+        "standalone example",
+        "dependency list",
+        "isolated component",
+        "independent module",
+        "file inventory",
+        "standalone build"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "authority",
+      "family": "counterparty",
+      "aliases": [
+        "publisher credit",
+        "developer credit",
+        "publisher",
+        "developer",
+        "co publisher",
+        "publishing partner"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "authority",
+      "family": "licensing route",
+      "aliases": [
+        "licensing contact",
+        "business inquiries",
+        "licensing desk",
+        "licensing form",
+        "partnerships",
+        "licensing invitation"
+      ],
+      "records": 5,
+      "fresh": 0
+    },
+    {
+      "topic": "authority",
+      "family": "ownership review",
+      "aliases": [
+        "chain of title",
+        "ownership statement",
+        "copyright notice",
+        "ownership",
+        "rightsholder",
+        "rights holder"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "authority",
+      "family": "contributions",
+      "aliases": [
+        "contractor credits",
+        "vendor list",
+        "external contributor",
+        "outsourced art",
+        "contractor",
+        "contributor"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "scope",
+      "family": "purpose",
+      "aliases": [
+        "evaluation use",
+        "internal testing",
+        "evaluation",
+        "internal use",
+        "pilot",
+        "purpose limitation"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "scope",
+      "family": "terms",
+      "aliases": [
+        "license terms",
+        "usage terms",
+        "standard terms",
+        "player terms",
+        "permitted use",
+        "asset permissions",
+        "permissions"
+      ],
+      "records": 2,
+      "fresh": 0
+    },
+    {
+      "topic": "scope",
+      "family": "retention",
+      "aliases": [
+        "retention period",
+        "deletion policy",
+        "retention",
+        "destruction schedule",
+        "deletion deadline"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "scope",
+      "family": "distribution",
+      "aliases": [
+        "distribution terms",
+        "transfer terms",
+        "redistribution",
+        "sublicense",
+        "onward transfer",
+        "recipient list"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "security",
+      "family": "metadata",
+      "aliases": [
+        "asset inventory",
+        "file manifest",
+        "metadata",
+        "inventory",
+        "manifest",
+        "file list",
+        "index of files"
+      ],
+      "records": 1,
+      "fresh": 0
+    },
+    {
+      "topic": "security",
+      "family": "restricted review",
+      "aliases": [
+        "private review",
+        "local inspection",
+        "secure review",
+        "on premises",
+        "clean room",
+        "read only"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "security",
+      "family": "dependencies",
+      "aliases": [
+        "dependency inventory",
+        "third party list",
+        "component list",
+        "software bill of materials",
+        "sbom",
+        "dependencies"
+      ],
+      "records": 0,
+      "fresh": 0
+    },
+    {
+      "topic": "security",
+      "family": "build identity",
+      "aliases": [
+        "revision id",
+        "version identifier",
+        "build id",
+        "revision",
+        "checksum",
+        "build tag",
+        "version history"
+      ],
+      "records": 1,
+      "fresh": 0
+    }
+  ]
+}

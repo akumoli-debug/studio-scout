@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer"><meta http-equiv="x-dns-prefetch-control" content="off">
+<title>Studio Scout • Willingness to license</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f1;color:#143831;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main,header{width:min(1110px,93%);margin:auto}
+header,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:21px 0}
+.brand{font-weight:800;letter-spacing:-.5px;font-size:20px}.logo{font:bold 18px/1 monospace;color:#d0fc98;background:#163c32;border-radius:8px;padding:6px 8px;margin-right:8px}
+small,.sub{color:#546b62;font-size:14px}.label{font-weight:750;font-size:11px;letter-spacing:1.65px;text-transform:uppercase}
+.hero{background:#103c33;color:white;display:grid;grid-template-columns:1.55fr 1fr;gap:40px;align-items:center;padding:35px 40px;border-radius:22px}
+.hero p{margin:0 0 4px;max-width:580px;color:#e2f0e8}.hero .label{color:#cefa97}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(34px,4vw,51px);letter-spacing:-2px;line-height:1.03;margin:12px 0 17px}h2{font-size:26px;letter-spacing:-.9px;line-height:1.18}h3{font-size:18px;line-height:1.25}
+.proof{border:1px solid #51796c;border-radius:14px;padding:19px 22px;background:#19493e}.proof p{font-size:15px}
+nav{justify-content:start;padding:20px 0 16px;gap:7px}button,select{font:inherit;cursor:pointer;color:inherit;background:#fff;border:1px solid #c8d6cc;border-radius:10px;font-size:14px;padding:10px 15px;font-weight:650;max-width:100%}
+button:hover,select:hover{border-color:#187559}button[aria-pressed=true]{background:#153e34;color:#fff;border-color:#153e34}
+:focus-visible{outline:3px solid #d89031;outline-offset:2px}article,.box{background:white;border-radius:18px;border:1px solid #d8e1d9;padding:26px 31px}article .line{margin-bottom:12px}
+.line h2,.line h3,.line p{margin-bottom:0}a{color:#11664f;text-underline-offset:3px}section[hidden]{display:none}section{display:grid;gap:16px}
+.bars{margin:13px 0 10px}.bar{display:grid;grid-template-columns:230px 1fr 68px 22px;gap:18px;align-items:center;text-align:left;border:1px solid transparent;background:transparent;padding:9px 12px;border-radius:10px;width:100%;font-size:15px}
+.track{display:block;background:#edf2ee;height:12px;border-radius:4px;overflow:hidden}.ink{display:block;background:#448c72;height:100%;border-radius:4px}
+.bar[aria-pressed=true]{background:#e4f3d8;color:#173a32;border-color:#c4dfb2}.bar[aria-pressed=true] .ink{background:#146046}
+.num{text-align:right;font:650 16px/1.4 ui-monospace,monospace}.arrow{text-align:center}.callout{margin-top:16px;border-left:3px solid #d98d38;background:#fff6e7;padding:14px 17px;font-size:15px;border-radius:0 10px 10px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid>*{min-width:0}code{font:13px/1.5 ui-monospace,monospace;overflow-wrap:anywhere;background:#edf2ed;padding:2px 5px;border-radius:4px}
+.results{display:grid;gap:0;margin-top:15px}.record{display:grid;grid-template-columns:1fr 1fr 2.4fr;gap:20px;font-size:15px;padding:14px 0;border-top:1px solid #e1e8e1}.record>div{min-width:0;overflow-wrap:anywhere}
+b,strong{font-weight:700}.chip{background:#edf2ee;font-size:13px;color:#42594e;padding:4px 8px;border-radius:6px;display:inline-block}.ok{background:#dcf6c8;color:#184e32}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:21px 0}.stat{background:#eef4ea;padding:17px;border-radius:12px}.stat span{display:block;font-size:31px;letter-spacing:-1px;font-weight:700}.bad{color:#a44419}.good{color:#0b6643}
+.scroll{overflow:auto}table{width:100%;font-size:15px;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums;white-space:nowrap}th,td{padding:10px 13px;border-bottom:1px solid #e1e8e1}th{color:#50665d;font-size:13px}th:first-child,td:first-child{text-align:left}tr.mark{background:#e0f4d1}summary{cursor:pointer;font-weight:650}details{margin-top:16px}
+ol{padding-left:20px}li{padding-bottom:7px}.ask{font-size:19px;line-height:1.4;font-weight:550}.bright{background:#e6f7d5;border-color:#cde7b2}
+footer{padding:24px 0 36px;color:#53685e;font-size:13px}
+@media(max-width:770px){.hero,.grid{grid-template-columns:1fr;gap:15px}.hero,article,.box{padding:20px}header{gap:6px}.proof{padding:13px 15px}.bar{grid-template-columns:1fr 56px 15px;gap:6px;padding:9px}.track{grid-column:1/4;grid-row:2;height:7px}.record{grid-template-columns:1fr;gap:6px}nav{display:grid;grid-template-columns:1fr 1fr}button{padding:10px 7px}article,.box,.hero{min-width:0}.stats{grid-template-columns:1fr}.stat{padding:10px 15px}.stat span{font-size:25px}select{width:100%}.sub{font-size:13px}.line{align-items:start}.label{letter-spacing:1.1px}.record small{display:inline}}
+</style></head>
+<body><header><div class="brand"><span class="logo">S/</span>Studio Scout</div><div class="label">Acquisition research &nbsp; / &nbsp; Offline</div></header>
+<main>
+<div class="hero"><div><div class="label">Willingness to license</div><h1>Look for a second product.</h1>
+<p>Some developers sell an editable edition alongside the game. Start with a paid project that names the visuals, shows a playable build and explains how revisions match.</p></div>
+<div class="proof"><div class="label">Best next test</div><h3 style="margin:8px 0">A playable game sold as a project</h3><p>Compare it with direct licensing. Check the file list first. Maintenance history alone failed the follow-up test. A separate agreement would have to cover internal AI evaluation.</p></div></div>
+<nav aria-label="Report sections"><button data-view="evidence" aria-pressed="true">Page audit</button><button data-view="guide">Signal guide</button><button data-view="sim">Offline RL</button><button data-view="review">Manual review</button></nav>
+<section id="evidence"><article>
+<div class="line"><h2 id="count"></h2><select id="measure" aria-label="Evidence filter">
+<option value="paid_source">Paid source</option><option value="with_assets">+ Assets of any kind</option><option value="named_visuals" selected>+ Specific visuals</option><option value="title_with_assets">Playable title + any assets</option><option value="title_with_visuals">Playable title + specific visuals</option><option value="maintenance">Project maintenance</option><option value="scope_options">Alternative licensing terms</option><option value="scope_invite">Invitation to discuss terms</option></select></div>
+<p id="definition" class="sub"></p>
+<div id="bars" class="bars"></div>
+<small>Select a row to inspect its sources. Each bar divides matches by listings reviewed from that search. These are public observations, with no buyer outcomes.</small>
+<div class="callout" id="caveat"></div><p class="sub" style="margin:14px 0 0">The <b>Signal guide</b> shows the ten-page follow-up and the separate negotiation examples.</p></article>
+<article id="notes"><div class="line"><h2 id="group"></h2><small id="subset"></small></div><code id="query"></code><div id="list" class="results"></div><small>Open a source only to verify its listing. No project files were obtained. “Indexed” means the assessment used a search excerpt.</small></article>
+<article><h3>What the search can establish</h3><p>These are small, sequential web searches. The first distinctive seller page was retained, including weak results. Previously studied seller pages, duplicate creators and third-party forum results were screened out. Source and upgrade searches used different platforms. Search order, exclusions and unequal samples affect the comparison.</p>
+<p class="sub" id="prior"></p><p class="sub">The broader tutorial query is a sensitivity check. Second storefront and update searches were added after seeing the earlier results. No single search estimates a market conversion rate.</p></article></section>
+<section id="guide" hidden><article><div class="label">Exploratory comparison across searches</div><h2>Who maintains a second edition?</h2><p>Among paid code offers, check for a revised archive, a specific project fix or a schedule for keeping the files in sync. Below are the shares naming visuals alongside code.</p><div class="stats" id="paired"></div><div class="callout" id="sensitivity"></div>
+<details><summary>Inspect the ten new seller pages</summary><p class="sub">First ten distinct new sellers for the changelog search. Off-topic hits stay visible. The rule was fixed before this search.</p><code id="follow-query"></code><div id="follow-list" class="results"></div></details></article>
+<div class="grid"><div class="box bright"><div class="label">Specific negotiation clue</div><h2>A seller invites new terms</h2><p>A creator selling an older study archive may explicitly invite a conversation about other uses. This is a stronger reason to ask about a separate scope than a price alone. Check for missing dependencies and missing art.</p></div><div class="box"><div class="label">Traditional control</div><h2>A direct source license</h2><p>Keep source catalogs, white-label offers and quoted source add-ons. Separate them from general licensing desks, branding services, playable builds and free mod kits.</p></div></div>
+<article><div class="line"><h2>Illustrative offers and counterexamples</h2><select id="filter" aria-label="Signal family"></select></div><p class="sub">Handpicked to understand the mechanisms. Excluded from search counts and all learning. A listing does not verify the seller’s authority, an AI license or a completed sale.</p><div class="results" id="examples"></div></article></section>
+<section id="sim" hidden><article><div class="line"><h2>Fictional day-60 outcomes</h2><select id="world" aria-label="Fictional scenario"><option value="aligned">One route helps</option><option value="neutral">No route advantage</option><option value="quote_trap" selected>More quotes, fewer deals</option><option value="direct_advantage">Direct licensing wins</option></select></div>
+<p id="story"></p><div id="metrics" class="stats"></div><div class="scroll"><table><thead><tr><th>Search policy</th><th>Slots</th><th>Replies</th><th>Quotes</th><th>Signed</th><th>Accepted</th><th>No reward observed</th></tr></thead><tbody id="funnel"></tbody></table></div><p class="sub" id="model" style="margin-top:18px"></p>
+<div class="callout" id="support"></div>
+<details><summary>How to read the stress test</summary><p>Every alternative gets the same number of turns as the informative route. The direct policy uses all slots for conventional licensing. Other policies reserve half for direct licensing. Training rotates the remaining slots in shuffled blocks during the initial pilot. Once every route has enough resolved results, the longer experiment explores using upper confidence bounds. Policies face the same simulated gates and random draws.</p><p>Only observed terminal decisions reach the learner after two cycles. Pending cases, contact vetoes, holds, missing outcomes and silent prospects give no reward. A signature alone does not count as success.</p><p>The learner compares acceptances per resolved observation. Ties and insufficient evidence keep direct licensing for the held-out test. The table counts every assigned test slot. The minimum sample is an exploratory simulation setting and cannot authorize a real change.</p><p>Results are conditional on fictional assumptions and abundant eligible supply. Small differences between fixed alternatives reflect simulation noise. Public annotations and private records never train this model.</p></details>
+</article></section>
+<section id="review" hidden><div class="grid"><div class="box"><div class="label">Proposed pilot</div><h2>Change one source at a time</h2><p>Match by title type, team size, release age, engine and review effort. Keep the offer and wording fixed. Record unmatched opportunities separately. Count each contracting company once.</p><p>Track the path from a verified decision-maker to a quote, then signature and accepted package. Compare day-60 acceptance per assigned company and hours per accepted title.</p></div>
+<div class="box bright"><div class="label">Question for internal rehearsal</div><h2>Start with a file list</h2><p class="ask">Would your team consider pricing one movement routine and its matching visual assets for a limited internal AI evaluation? Could we first review a file list with the revision and any exclusions, without receiving any files?</p><small>Draft only. Keep model training, redistribution and player data out of this evaluation. Price preparation separately.</small></div></div>
+<article><h2>Three human decisions</h2><ol><li><b>Before outreach</b> verify the evidence, authority, contact permissions, suppression status and exact draft. Recheck any edits.</li><li><b>Commercial review</b> verify what was actually offered, the quoted scope, the legal entity, exclusions and any preparation fee.</li><li><b>Final review</b> require an executed agreement and human legal and technical review for acceptance. Match code, art, layout and replay to one revision. Record failures too.</li></ol><p class="sub">Local review only. There is no mail transport, payment, signature or automatic approval. Public examples cannot enter the outcome ledger.</p></article></section>
+<footer id="foot"></footer></main>
+<script>
+"use strict";
+const {audit:a,trial:t}=__SCOUT_DATA__;
+
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US'), diff=n=>(n>0?'+':'')+fmt(n);
+const tag=(type,txt,cls)=>{const x=document.createElement(type);x.textContent=txt;if(cls)x.className=cls;return x};
+const sum=key=>Object.values(a.summary).reduce((s,d)=>s+d[key],0);
+const labels={...a.channels,terms:"Other terms and limits",kit:"Free kit",research:"Research partnership",prototype:"Prototype bundle",art:"Reissued art",inquiry:"Licensing desk"};
+const offers={named:"Code + named visuals",generic:"Code + generic assets",code:"Paid code, art unclear",unclear:"No clear paid source"};
+const views=document.querySelectorAll("nav button");
+views.forEach(b=>b.onclick=()=>{
+  views.forEach(x=>x.setAttribute("aria-pressed",String(x===b)));
+  document.querySelectorAll("section").forEach(s=>s.hidden=s.id!==b.dataset.view);
+});
+function records(id,rows){
+  const parent=el(id);parent.replaceChildren();
+  for(const item of rows){
+    const row=tag('div','','record'),name=tag('div',''),link=tag('a',item.name);
+    const url=new URL(item.url);
+    if(url.protocol==="https:"&&!url.username&&!url.password){
+      link.href=url.href;link.target="_blank";link.rel="noopener noreferrer";
+    }
+    const info=item.route?labels[item.route]:"Result "+item.rank;
+    name.append(link,tag('br',''),tag('small',info+" · "+item.kind+(item.indexed_only?" · Indexed":"")));
+    const flag=tag('div','');
+    flag.append(tag("span",offers[item.offer],item.offer==="named"?"chip ok":"chip"));
+    if(item.scope)flag.append(tag("br",""),tag("span",({menu:"Choice of terms",invitation:"Discussion invited",restriction:"AI restriction"})[item.scope],"chip"));
+    if(item.maintenance)flag.append(tag("br",""),tag("span","Project maintenance","chip"));
+    row.append(name,flag,tag("div",item.note));parent.append(row);
+    if(item.maintenance)row.lastChild.append(tag("br",""),tag("small",item.maintenance));
+  }
+}
+let selected="project";
+const desc={
+  maintenance:"A specific update, packaging change or synchronization schedule for the paid source product. Generic lifetime updates do not count.",
+  scope_options:"A separate check for different usage licenses or an invitation to negotiate a wider use. A paid upgrade alone does not qualify.",
+  scope_invite:"The listing explicitly invites discussion of a different use or rights tier. This may cover something as narrow as game reskinning.",
+  paid_source:"The page describes a commercial offer for editable code. This can include a tool or an incomplete project.",
+  with_assets:"The same paid source offer also mentions assets. Generic wording can include material other than visuals.",
+  named_visuals:"The same paid package identifies code and a visual item such as art, models or sprites. Includes templates and components.",
+  title_with_assets:"The listing also describes a playable title or demo. Generic mentions of assets still count.",
+  title_with_visuals:"The paid offer names code and specific visuals for a playable title or demo. Templates, components and catalog pages are excluded."
+};
+function audit(){
+  const m=el('measure').value;
+  el("count").textContent=sum(m)+" of "+sum("listings")+" listings match";
+  el("definition").textContent=desc[m];
+  el("bars").replaceChildren();
+  for(const [k,stats] of Object.entries(a.summary)){
+    const btn=tag('button','','bar'),track=tag('span','','track'),ink=tag('span','','ink');
+    btn.setAttribute("aria-pressed",String(k===selected));btn.dataset.group=k;
+    ink.style.width=100*stats[m]/stats.listings+"%";track.append(ink);
+    btn.append(tag('span',a.panels[k].label),track,tag('span',stats[m]+" / "+stats.listings,'num'),tag("span",k===selected?"↓":"›","arrow"));
+    btn.onclick=()=>{selected=k;audit();document.querySelector('.bar[aria-pressed=true]').focus({preventScroll:true});el("notes").scrollIntoView({block:"nearest"})};
+    el("bars").append(btn);
+  }
+  const group=a.panels[selected];
+  el("group").textContent=group.label;
+  el("subset").textContent=group.cases.length+" reviewed · "+group.hits+" search hits";
+  el("query").textContent=group.query;
+  records("list",group.cases);
+  const d=a.summary;
+  if(m==="maintenance"){el("caveat").textContent=el("sensitivity").textContent;return}
+  if(m.startsWith("scope")){
+    el("caveat").textContent="Direct licensing supplied the clearest negotiation evidence. The one explicit invitation concerned reskinning. None of these pages verified the exact paid AI evaluation package. No recorded refusal can be inferred from silence.";
+    return;
+  }
+  el("caveat").textContent="The teaching search yielded "+d.project.named_visuals+" named pairs in "+d.project.listings+" listings. Only "+d.project.title_with_visuals+" was tied to a playable title. A broader repeat yielded "+d.broad.title_with_visuals+" such titles in "+d.broad.listings+". The storefront search had just "+d.store.listings+" new listings. Treat it as a lead to investigate.";
+}
+el("measure").onchange=()=>{selected=el("measure").value.startsWith("scope")?"direct":"project";audit()};
+el("prior").textContent="The original "+a.existing.records+" records contain "+(a.existing.hints.direct||0)+" direct licensing hints. "+(a.existing.states.review||0)+" have a reviewed offer for this test. "+sum("indexed_only")+" of the additional public listings rely on indexed excerpts.";
+el("filter").append(new Option("All examples ("+a.examples.length+")","all"));
+const m=sum("maintenance"), n=sum("maintained_pair"), p=a.summary.project, h=a.holdout.counts;
+for(const [k,v] of [["Maintenance evidence",n+" / "+m],["No such evidence",(sum("named_visuals")-n)+" / "+(sum("paid_source")-m)],["Maintained, playable + visuals",sum("maintained_title")+" / "+m]]){
+  const box=tag("div",k,"stat");box.append(tag("span",v));el("paired").append(box);
+}
+el("sensitivity").textContent="All "+n+" matches with maintenance evidence came from the first teaching search. Outside it, "+(n-p.maintained_pair)+" of "+(m-p.maintenance)+" remained. On ten new pages, "+h.maintained_pair+" of "+h.maintenance+" maintained offers named visuals versus "+(h.named_visuals-h.maintained_pair)+" of "+(h.paid_source-h.maintenance)+" other paid source offers. Both hits were components. Keep maintenance as a verification step.";
+el("follow-query").textContent=a.holdout.query;
+records("follow-list",a.holdout.cases);
+for(const [k,v] of Object.entries(labels))if(a.examples.some(x=>x.route===k))el("filter").append(new Option(v,k));
+el("filter").onchange=()=>records("examples",a.examples.filter(x=>el("filter").value==="all"||el("filter").value===x.route));
+function trial(){
+  const w=el("world").value, totals=t.totals[w],direct=totals.direct,learned=totals.learned;
+  el("story").textContent={
+    aligned:"One alternative produces better quotes and deliveries. Its identity rotates across runs.",
+    neutral:"All routes have identical chances. Shared random draws remove differences due to luck.",
+    quote_trap:"The previously promising route now produces more quotes and fewer usable deliveries. Compare the frozen policy with a retrained policy.",
+    direct_advantage:"Every alternative is weaker than direct licensing. The learner can move the second half of its slots back to direct."
+  }[w];
+  el("metrics").replaceChildren();
+  for(const [name,v] of [["Extra quotes",learned.quoted-direct.quoted],["Change in acceptances",learned.accepted-direct.accepted],["After retraining vs direct",totals.refreshed.accepted-direct.accepted]]){
+    const box=tag("div",name,"stat");box.append(tag("span",diff(v),v<0?"bad":v>0?"good":""));el("metrics").append(box);
+  }
+  el("funnel").replaceChildren();
+  for(const [key,label] of Object.entries({...a.channels,pilot:"Small pilot",learned:"Frozen learner",refreshed:"Retrained"})){
+    const line=tag("tr","",key==="learned"?"mark":"");
+    line.append(tag("td",label));
+    for(const k of ["slots","replied","quoted","signed","accepted","unobserved"])line.append(tag("td",fmt(totals[key][k])));
+    el("funnel").append(line);
+  }
+  el("model").textContent="Synthetic only • "+t.seeds+" seeds × "+t.alternatives.length+" rotations × "+t.slots+" held-out slots. Training used "+t.pilot_slots+" pilot slots or "+fmt(t.cycles*t.batch)+" full slots per run. All changes above use direct licensing as the comparison.";
+  const d=t.decisions.pilot;
+  el("support").textContent="The short pilot requires "+t.min_observed+" resolved outcomes per route. Across "+(t.seeds*t.alternatives.length)+" simulated training runs, "+(d.insufficient_evidence||0)+" lacked support and "+(d.tie||0)+" tied. Direct licensing won "+(d.retain_direct||0)+" comparisons. The learner proposed an alternative in "+(d.propose||0)+".";
+}
+el("world").onchange=trial;
+el("foot").textContent="Studio Scout  /  Public pages reviewed "+a.reviewed+" UTC  /  No live results, transfers or outreach";
+audit();el("filter").onchange();trial();
+</script></body></html>

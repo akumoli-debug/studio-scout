@@ -1,0 +1,1939 @@
+{
+  "namespace": "offline_study",
+  "date": "2026-12-26",
+  "rows": [
+    {
+      "id": 20,
+      "studio": "Facepunch Studios",
+      "title": "Rust",
+      "domain": "facepunch.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "workflow",
+        "technology",
+        "trace"
+      ],
+      "note": "Facepunch describes over 110 people, Rust sales, internal playtesting systems and a replay mechanism. Demo playback cannot establish synchronized inputs.",
+      "urls": [
+        "https://facepunch.com/",
+        "https://rust.facepunch.com/news/10-years-of-rust",
+        "https://wiki.facepunch.com/rust/Demos",
+        "https://facepunch.com/publishing",
+        "https://store.steampowered.com/app/252490/"
+      ],
+      "score": 90,
+      "old_score": 12,
+      "role": "Release engineering",
+      "question": "Can the QA team count internal replays with an exact build and a separate input clock, excluding live player data?",
+      "hold": "",
+      "rank": 1,
+      "old_rank": 7,
+      "missing_proxies": [
+        "art",
+        "code"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 20,
+        "found": true,
+        "note": "Player characters' eyes stopped appearing closed at the wrong time.",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Rust&appids=252490&enddate=1766430050&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 20,
+        "found": true,
+        "note": "Facepunch asks for the most recent Rust crash dump and a description of what was happening in the game.",
+        "url": "https://support.facepunchstudios.com/hc/en-us/articles/5060859342737-How-to-find-Rust-s-crash-dmp-files?sort_by=votes",
+        "queries": 2
+      }
+    },
+    {
+      "id": 1,
+      "studio": "SCS Software",
+      "title": "Euro Truck Simulator 2",
+      "domain": "scssoft.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "workflow",
+        "history",
+        "technology",
+        "code",
+        "art"
+      ],
+      "note": "A map QA account describes growth beyond 400. The studio documents truck sales, Prism3D and a Blender pipeline. Verify the team boundary and which map revisions link to tests.",
+      "urls": [
+        "https://blog.scssoft.com/2026/06/under-hood-in-game-map-qa.html?m=0",
+        "https://www.scssoft.com/technology",
+        "https://www.scssoft.com/projects/scs-blender-tools?lang=en",
+        "https://blog.scssoft.com/2022/10/euro-truck-simulator-2s-10th-anniversary.html",
+        "https://store.steampowered.com/app/227300/"
+      ],
+      "score": 90,
+      "old_score": 24,
+      "role": "Release engineering",
+      "question": "Could a map QA lead count reported placement errors tied to the original prefab version and a corrected build?",
+      "hold": "",
+      "rank": 2,
+      "old_rank": 3,
+      "missing_proxies": [
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 1,
+        "found": false,
+        "note": "Unobserved. The 1.50 notes describe rendering upgrades, but no specific corrected visual defect was identified.",
+        "url": "https://blog.scssoft.com/2024/05/euro-truck-simulator-2-150-update.html",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 1,
+        "found": true,
+        "note": "The official SCS simulator forum requires the game log with reports and identifies the Euro Truck Simulator 2 log location.",
+        "url": "https://forum.scssoft.com/viewtopic.php?f=187&t=16653",
+        "queries": 2
+      }
+    },
+    {
+      "id": 6,
+      "studio": "11 bit studios",
+      "title": "Frostpunk",
+      "domain": "11bitstudios.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "code"
+      ],
+      "note": "Reporting describes multiple substantial teams and historical sales. The original Liquid Engine has been retired. Check staff scope and whether a runnable build survives.",
+      "urls": [
+        "https://ir.11bitstudios.com/wp-content/uploads/2025/01/Annual-Report-of-11-bit-studios-S.A.-for-2022.pdf#page=88",
+        "https://11bitstudios.com/pl/the-reveal-of-frostpunk-1886/",
+        "https://ir.11bitstudios.com/wp-content/uploads/2025/04/Investor-Conference-April-2025.pdf#page=46",
+        "https://store.steampowered.com/app/323190/"
+      ],
+      "score": 70,
+      "old_score": 12,
+      "role": "QA lead",
+      "question": "Does a production archive retain the old engine toolchain, build identifier and reference scenes for the first release?",
+      "hold": "",
+      "rank": 3,
+      "old_rank": 5,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 6,
+        "found": true,
+        "note": "The patch corrected buildings showing the wrong status icons.",
+        "url": "https://store.steampowered.com/news/posts/?appids=323190&enddate=1533576118",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 6,
+        "found": false,
+        "note": "Unobserved. The patch notes invite detailed crash reports without specifying a required diagnostic.",
+        "url": "https://store.steampowered.com/news/posts/?appids=323190&enddate=1606301937&feed=steam_community_announcements",
+        "queries": 2
+      }
+    },
+    {
+      "id": 11,
+      "studio": "Crate Entertainment",
+      "title": "Grim Dawn",
+      "domain": "crateentertainment.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "art"
+      ],
+      "note": "The company reports sales and growth to 29 people. Its editor guide describes internal production tools and access to core project data. Confirm original asset provenance.",
+      "urls": [
+        "https://www.crateentertainment.com/about/",
+        "https://forums.crateentertainment.com/t/10-years-ago-today/151865",
+        "https://www.grimdawn.com/downloads/Grim%20Dawn%20Modding%20Guide.pdf#page=2",
+        "https://www.grimdawn.com/downloads/Grim%20Dawn%20Modding%20Guide.pdf#page=3",
+        "https://store.steampowered.com/app/219990/"
+      ],
+      "score": 70,
+      "old_score": 12,
+      "role": "QA lead",
+      "question": "Could a release lead count editor-authored scenes with matching original art, version metadata and a QA disposition?",
+      "hold": "",
+      "rank": 4,
+      "old_rank": 6,
+      "missing_proxies": [
+        "workflow",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 11,
+        "found": true,
+        "note": "The update corrected terrain shaders producing black rectangles or washed-out textures at lower quality settings.",
+        "url": "https://steamcommunity.com/app/219990/discussions/0/583929293210440775/",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 11,
+        "found": true,
+        "note": "Crate's Grim Dawn public test guide asks reporters to put the build number in the issue title.",
+        "url": "https://forums.crateentertainment.com/t/reporting-bugs-in-public-testing-please-read/109774",
+        "queries": 2
+      }
+    },
+    {
+      "id": 7,
+      "studio": "Keen Software House",
+      "title": "Space Engineers",
+      "domain": "keenswh.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "code"
+      ],
+      "note": "A historical profile lists 70 people. Keen reports substantial sales, an in-house engine and historical source access. Public code access does not establish current scope.",
+      "urls": [
+        "https://www.keenswh.com/contact/",
+        "https://www.keenswh.com/wp-content/uploads/2022/11/Keen-SWH-Introduction.pdf#page=2",
+        "https://www.keenswh.com/keen-software-house-unveils-space-engineers-the-companys-new-title/",
+        "https://www.spaceengineersgame.com/space-engineers-full-source-code-access-total-modifications-and-100000-usd-fund/",
+        "https://www.keenswh.com/space-engineers-13-years-of-the-need-to-create/",
+        "https://store.steampowered.com/app/244850/"
+      ],
+      "score": 70,
+      "old_score": 12,
+      "role": "QA lead",
+      "question": "Could a release lead isolate a first-party change on one engine revision and confirm that its earlier build still runs?",
+      "hold": "",
+      "rank": 5,
+      "old_rank": 9,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 7,
+        "found": true,
+        "note": "The game now validates lighting settings to prevent visible artifacts.",
+        "url": "https://store.steampowered.com/news/posts/?appids=244850&enddate=1764931804&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 7,
+        "found": true,
+        "note": "The locked Space Engineers bug-report guide asks for reproduction steps and the affected session's log.",
+        "url": "https://steamcommunity.com/app/244850/discussions/1/523897653318639486/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 8,
+      "studio": "Shiro Games",
+      "title": "Northgard",
+      "domain": "shirogames.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "technology",
+        "art"
+      ],
+      "note": "Shiro reports a 70-person studio and Northgard sales. A map editor documents visual layout controls. Exclude community maps and verify staff continuity.",
+      "urls": [
+        "https://jobs.shirogames.com/more-about-us/",
+        "https://northgard.net/map-editor/",
+        "https://store.steampowered.com/app/466560/"
+      ],
+      "score": 70,
+      "old_score": 12,
+      "role": "QA lead",
+      "question": "How many first-party campaign maps retain both editor revisions and an internal QA record?",
+      "hold": "",
+      "rank": 6,
+      "old_rank": 13,
+      "missing_proxies": [
+        "workflow",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 8,
+        "found": true,
+        "note": "The brazier panel stopped overlapping the construction menu.",
+        "url": "https://store.steampowered.com/news/posts/?appids=466560&enddate=1752042005&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 8,
+        "found": false,
+        "note": "Unobserved. The notes describe automated version capture and a planned save attachment option, without explicitly requesting either from reporters.",
+        "url": "https://store.steampowered.com/news/posts/?appids=466560&enddate=1710439225&feed=steam_community_announcements",
+        "queries": 2
+      }
+    },
+    {
+      "id": 5,
+      "studio": "Fatshark",
+      "title": "Warhammer Vermintide 2",
+      "domain": "fatshark.se",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "code",
+        "art"
+      ],
+      "note": "Fatshark reports over 200 employees and commercial sales. Its SDK and tools for asset mods document technical capability. Underlying franchise rights need separate review.",
+      "urls": [
+        "https://www.fatshark.se/about/",
+        "https://www.fatshark.se/news/warhammer-vermintide2-mod-tools-out-now",
+        "https://www.fatshark.se/news/2019/1/14/warhammer-vermintide-2-available-on-xbox-one-today",
+        "https://store.steampowered.com/app/552500/"
+      ],
+      "score": 65,
+      "old_score": 24,
+      "role": "QA lead",
+      "question": "Can the technical producer identify studio-authored code and animation versions independent of franchise art and mods?",
+      "hold": "",
+      "rank": 7,
+      "old_rank": 1,
+      "missing_proxies": [
+        "workflow",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 5,
+        "found": true,
+        "note": "A fireball staff skin regained its missing glow in first-person view.",
+        "url": "https://store.steampowered.com/news/posts/?appids=552500&enddate=1720450817&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 5,
+        "found": false,
+        "note": "Unobserved. The known-issues page links to diagnostics guidance but does not itself request a file or steps for Vermintide 2.",
+        "url": "https://support.fatshark.se/hc/en-us/articles/4408080360337-Known-Issues",
+        "queries": 2
+      }
+    },
+    {
+      "id": 14,
+      "studio": "Lo-Fi Games",
+      "title": "Kenshi",
+      "domain": "lofigames.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "art"
+      ],
+      "note": "The studio reports sales and 33 people working on the sequel. An earlier modding pack describes skinned characters. Recheck overlap with the original team.",
+      "urls": [
+        "https://lofigames.com/about/about-us/",
+        "https://lofigames.com/zh/kenshi-free-camera-mode-unreal-kenshi-2-news-qa-plus-a-brand-new-screenshot/",
+        "https://lofigames.com/updated-modders-pack-now-available/",
+        "https://store.steampowered.com/app/233860/"
+      ],
+      "score": 60,
+      "old_score": 12,
+      "role": "QA lead",
+      "question": "Which original character revisions and QA scenes remain usable independently of the sequel and modding materials?",
+      "hold": "",
+      "rank": 8,
+      "old_rank": 10,
+      "missing_proxies": [
+        "workflow",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 14,
+        "found": true,
+        "note": "Large fonts no longer disrupt the layout of the new-game selection window.",
+        "url": "https://store.steampowered.com/news/posts/?appids=233860&enddate=1688736215&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 14,
+        "found": true,
+        "note": "The Kenshi reporting guide requests reproduction steps and a crash dump for unexpected exits.",
+        "url": "https://steamcommunity.com/app/233860/discussions/1/6126615404775054838/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 15,
+      "studio": "Ludeon Studios",
+      "title": "RimWorld",
+      "domain": "ludeon.com",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "workflow",
+        "technology",
+        "code"
+      ],
+      "note": "RimWorld sales, engine migration and comparative performance testing are documented. Verify team size and whether paired pre-migration builds remain reproducible.",
+      "urls": [
+        "https://ludeon.com/blog/2018/01/one-million-copies-sold/",
+        "https://ludeon.com/blog/2026/10/announcing-the-waylith-engine-and-update-1-7/",
+        "https://ludeon.com/blog/2026/12/update-1-7-is-out-now/",
+        "https://store.steampowered.com/app/294100/"
+      ],
+      "score": 60,
+      "old_score": 12,
+      "role": "Studio operations",
+      "question": "Can the team estimate how many internal test scenes still run on both sides of the engine migration?",
+      "hold": "",
+      "rank": 9,
+      "old_rank": 11,
+      "missing_proxies": [
+        "art",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 15,
+        "found": true,
+        "note": "The update fixed depth clipping on some world-object textures.",
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=RimWorld&appids=294100&enddate=1767254400&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 15,
+        "found": true,
+        "note": "Ludeon's indexed RimWorld reporting guide asks for steps that reproduce the problem and recommends a save when reproduction is difficult.",
+        "url": "https://ludeon.com/forums/index.php?topic=513.0",
+        "queries": 2
+      }
+    },
+    {
+      "id": 13,
+      "studio": "Re-Logic",
+      "title": "Terraria",
+      "domain": "re-logic.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "art"
+      ],
+      "note": "Re-Logic lists 11 team members. Terraria reports sales and texture pack support. Verify studio-authored textures separately from community packs.",
+      "urls": [
+        "https://re-logic.com/team",
+        "https://forums.terraria.org/index.php?threads%2Fcelebrating-15-years-of-terraria.149950%2F=",
+        "https://forums.terraria.org/index.php?threads%2Fthere-back-again-a-summary-of-journeys-end.87997%2F=",
+        "https://store.steampowered.com/app/105600/"
+      ],
+      "score": 60,
+      "old_score": 12,
+      "role": "QA lead",
+      "question": "Can the art lead distinguish a studio sprite revision and its validation scene from replacement textures?",
+      "hold": "",
+      "rank": 10,
+      "old_rank": 12,
+      "missing_proxies": [
+        "workflow",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 13,
+        "found": true,
+        "note": "Sloped Rainbow Bricks now use the proper sprite.",
+        "url": "https://steamcommunity.com/app/105600/discussions/0/694251506632870036/?ctp=9&l=english",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 13,
+        "found": false,
+        "note": "Unobserved. Indexed mobile hotfix notes request device details for a display problem.",
+        "url": "https://forums.terraria.org/index.php?threads%2Fterraria-mobile-1-3-post-launch-hotfixes-build-notes.82436%2F=",
+        "queries": 2
+      }
+    },
+    {
+      "id": 19,
+      "studio": "TaleWorlds Entertainment",
+      "title": "Mount & Blade II Bannerlord",
+      "domain": "taleworlds.com",
+      "team": "band",
+      "flags": [
+        "release",
+        "history",
+        "technology",
+        "code",
+        "art"
+      ],
+      "note": "The company describes over 90 developers. Its engine team documents graphics programming and the kit requires matching versions of game and tools. Check which original files remain.",
+      "urls": [
+        "https://www.taleworlds.com/en/Company",
+        "https://www.taleworlds.com/en/Games/Bannerlord/Blog/3",
+        "https://www.taleworlds.com/en/News/399",
+        "https://store.steampowered.com/app/261550/"
+      ],
+      "score": 60,
+      "old_score": 24,
+      "role": "Commercial lead",
+      "question": "Can an engine lead identify compatible editor builds, mesh revisions and QA records from one patch line?",
+      "hold": "",
+      "rank": 11,
+      "old_rank": 4,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 19,
+        "found": true,
+        "note": "Party graphics no longer disappear during hostile conversations on the campaign map.",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Mount+%26+Blade+II%3A+Bannerlord&appids=261550&enddate=1776705223&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 19,
+        "found": false,
+        "note": "Unobserved. The instructions point to known issues and official support channels without an explicit diagnostic request.",
+        "url": "https://steamcommunity.com/app/261550/discussions/17/2968397584539417046/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 4,
+      "studio": "System Era Softworks",
+      "title": "Astroneer",
+      "domain": "systemera.net",
+      "team": "band",
+      "flags": [
+        "release",
+        "workflow",
+        "history"
+      ],
+      "note": "An earlier studio retrospective puts the team around 60–65. A later Astroneer update discusses handling tickets after an expansion. Recheck headcount and ticket ownership.",
+      "urls": [
+        "https://blog.systemera.net/seven-years-bcf4a4c5bc89",
+        "https://blog.astroneer.space/system-era/astroneer-in-2026/",
+        "https://store.steampowered.com/app/361420/"
+      ],
+      "score": 55,
+      "old_score": 0,
+      "role": "Commercial lead",
+      "question": "How many expansion tickets point to a build and an internal verification result, excluding community submissions?",
+      "hold": "",
+      "rank": 12,
+      "old_rank": 28,
+      "missing_proxies": [
+        "sales",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 4,
+        "found": true,
+        "note": "Opening controls through the pause menu now shows the right controller button prompts.",
+        "url": "https://steamcommunity.com/app/361420/discussions/0/152392549355919736",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 4,
+        "found": false,
+        "note": "Unobserved. The troubleshooting post asks for the platform and a description of the issue.",
+        "url": "https://blog.astroneer.space/p/megatech-troubleshooting/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 28,
+      "studio": "Nerial",
+      "title": "Reigns",
+      "domain": "nerial.co.uk",
+      "team": "band",
+      "flags": [
+        "release"
+      ],
+      "note": "A Devolver filing describes a team of 20 and aggregate franchise activity. Check current headcount, original game revenue and custody after acquisition.",
+      "urls": [
+        "https://investors.devolverdigital.com/files/downloads-and-publications/Devolver-Digital-Annual-Report-2021.pdf#page=15",
+        "https://www.nerial.co.uk/",
+        "https://store.steampowered.com/app/474750/"
+      ],
+      "score": 35,
+      "old_score": 0,
+      "role": "Commercial lead",
+      "question": "Can the studio separate the first game’s records and rights from later licensed variants and parent systems?",
+      "hold": "",
+      "rank": 13,
+      "old_rank": 22,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 28,
+        "found": true,
+        "note": "An iPhone 7 Plus orientation defect that forced landscape display was corrected.",
+        "url": "https://apps.apple.com/us/app/reigns/id1114127463?platform=mac",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 28,
+        "found": false,
+        "note": "Unobserved. The studio page offered no reporting instructions specific to the original Reigns.",
+        "url": "https://www.nerial.co.uk/about-us",
+        "queries": 2
+      }
+    },
+    {
+      "id": 18,
+      "studio": "Ninja Kiwi",
+      "title": "Bloons TD 6",
+      "domain": "ninjakiwi.com",
+      "team": "band",
+      "flags": [
+        "release"
+      ],
+      "note": "The parent describes a multi-site team and a paid game. Historical staffing snapshots differ. Verify current staffing and which office owns build and support histories.",
+      "urls": [
+        "https://www.mtg.com/playamp/ninja-kiwi/",
+        "https://www.mtg.com/wp-content/uploads/2022/10/MTG-Game-Makers-Day-Presentation-PDF.pdf#page=68",
+        "https://www.mtg.com/wp-content/uploads/2025/10/02-MTG-Capital-Markets-Day-2025_Uploaded-version_Transformation.pdf#page=5",
+        "https://store.steampowered.com/app/960090/"
+      ],
+      "score": 35,
+      "old_score": 0,
+      "role": "Commercial lead",
+      "question": "Which location can account for versioned internal test records across mobile and desktop releases?",
+      "hold": "",
+      "rank": 14,
+      "old_rank": 23,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 18,
+        "found": true,
+        "note": "Contested Territory interface elements were realigned for affected screen resolutions.",
+        "url": "https://store.steampowered.com/news/posts/?appids=960090&enddate=1664920833&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 18,
+        "found": false,
+        "note": "Unobserved. The official Bloons TD 6 thread requests a clear description and screenshots where useful.",
+        "url": "https://steamcommunity.com/app/960090/discussions/0/3561682880014819522/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 30,
+      "studio": "The Behemoth",
+      "title": "Castle Crashers",
+      "domain": "thebehemoth.com",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history",
+        "art"
+      ],
+      "note": "The studio reports substantial historical sales and later development of alternate player and weapon art. Verify team scale and first-party asset boundaries.",
+      "urls": [
+        "https://blog.thebehemoth.com/2019/09/17/castle-crashers-remastered-has-arrived/",
+        "https://blog.thebehemoth.com/2025/01/10/painter-boss-paradise-dlc-development-update/",
+        "https://store.steampowered.com/app/204360/"
+      ],
+      "score": 35,
+      "old_score": 12,
+      "role": "Studio operations",
+      "question": "Can the producer count official before-and-after art revisions tied to the same gameplay case, excluding workshop uploads?",
+      "hold": "",
+      "rank": 15,
+      "old_rank": 14,
+      "missing_proxies": [
+        "workflow",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 30,
+        "found": true,
+        "note": "Patch 3.3 restored arena banners that disappeared with custom skins in Beefy mode.",
+        "url": "https://steamcommunity.com/app/204360/allnews?l=english",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 30,
+        "found": false,
+        "note": "Unobserved. The display troubleshooting article gives a workaround and a support route without a diagnostic request.",
+        "url": "https://support.thebehemoth.com/hc/en-us/articles/204779439-When-I-launch-the-game-I-only-see-a-black-screen-but-hear-game-audio",
+        "queries": 2
+      }
+    },
+    {
+      "id": 22,
+      "studio": "ConcernedApe",
+      "title": "Stardew Valley",
+      "domain": "stardewvalley.net",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "The original release was made solo. Later work involved a team and substantial sales are reported. Current team composition and record control are unclear.",
+      "urls": [
+        "https://www.stardewvalley.net/faq/",
+        "https://www.stardewvalley.net/press/",
+        "https://www.stardewvalley.net/programmer_needed/",
+        "https://store.steampowered.com/app/413150/"
+      ],
+      "score": 30,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "What period has a sustained team and linked internal issue, build and verification records?",
+      "hold": "",
+      "rank": 16,
+      "old_rank": 16,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 22,
+        "found": true,
+        "note": "The key-binding prompt replaced a blank options screen when changing controls.",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Stardew+Valley&appids=413150&enddate=1475337632",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 22,
+        "found": true,
+        "note": "The official Stardew Valley 1.6 reporting guide asks for the version and build number, along with the affected save.",
+        "url": "https://forums.stardewvalley.net/threads/please-read-this-before-reporting-1-6.31177/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 17,
+      "studio": "Hello Games",
+      "title": "No Man’s Sky",
+      "domain": "hellogames.org",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "workflow",
+        "history"
+      ],
+      "note": "The studio documents continued work on the game. A build role describes multi-platform compilation and artist tooling. This is a process clue, with archive coverage unverified.",
+      "urls": [
+        "https://hellogames.org/2021/08/11/no-mans-sky-celebrates-5-year-anniversary/",
+        "https://hellogames.org/jobs/build-engineer",
+        "https://store.steampowered.com/app/275850/"
+      ],
+      "score": 30,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Can build engineering count releases with an asset revision and a platform-specific test result?",
+      "hold": "",
+      "rank": 17,
+      "old_rank": 18,
+      "missing_proxies": [
+        "sales",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 17,
+        "found": true,
+        "note": "The Origins update corrected excessive brightness on submerged objects.",
+        "url": "https://www.nomanssky.com/origins-update/",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 17,
+        "found": true,
+        "note": "Hello Games' No Man's Sky help center asks for saves to recreate the issue and recent crash dumps.",
+        "url": "https://hellogames.zendesk.com/hc/en-us/articles/115000520485-I-have-an-issue-to-report",
+        "queries": 2
+      }
+    },
+    {
+      "id": 2,
+      "studio": "Hinterland Studio",
+      "title": "The Long Dark",
+      "domain": "hinterland.com",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "Hinterland describes collaboration tools and self-publishing. The development diary reports sales. Confirm staffing and who controls the production archive.",
+      "urls": [
+        "https://www.hinterland.com/about",
+        "https://www.hinterland.com/latest/dev-diary/dev-diary-may-2023",
+        "https://www.thelongdark.com/news/dev-diary-march-2021/",
+        "https://store.steampowered.com/app/305620/"
+      ],
+      "score": 30,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Can the producer separate the original survival project history from later publishing and adaptation work?",
+      "hold": "",
+      "rank": 18,
+      "old_rank": 19,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 2,
+        "found": true,
+        "note": "The female survivor's equipment view no longer omits the rabbit-skin hat.",
+        "url": "https://store.steampowered.com/news/posts/?appids=305620&enddate=1557337633&feed=steam_community_announcements",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 2,
+        "found": true,
+        "note": "Hinterland instructs players to send the session log before launching the game again.",
+        "url": "https://steamcommunity.com/app/305620/discussions/4/1697168437854880326",
+        "queries": 2
+      }
+    },
+    {
+      "id": 12,
+      "studio": "Team Cherry",
+      "title": "Hollow Knight",
+      "domain": "teamcherry.com.au",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "Historical posts describe a very small team and substantial sales. Present staffing, outside contributions and rights need confirmation.",
+      "urls": [
+        "https://www.teamcherry.com.au/about/",
+        "https://www.teamcherry.com.au/hollow-knight-silksong-revealed",
+        "https://www.teamcherry.com.au/blog/hk-done-quick-over-100000-sold-art-pizza-thumbs-up",
+        "https://store.steampowered.com/app/367520/"
+      ],
+      "score": 30,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Which periods of development had a stable internal team, and who owns each period’s production records?",
+      "hold": "",
+      "rank": 19,
+      "old_rank": 29,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 12,
+        "found": true,
+        "note": "A character animation was fixed at the end of a late-game cutscene.",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Hollow+Knight&appids=367520&enddate=1509040257&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 12,
+        "found": false,
+        "note": "Unobserved. The developer FAQ refers bugs to a form without naming a required diagnostic.",
+        "url": "https://steamcommunity.com/app/367520/discussions/0/154642447927846483",
+        "queries": 2
+      }
+    },
+    {
+      "id": 23,
+      "studio": "Free Lives",
+      "title": "Broforce",
+      "domain": "freelives.net",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "technology"
+      ],
+      "note": "The press kit documents a level editor, Unity and an external publisher. Check the original team’s control of shipped campaign levels.",
+      "urls": [
+        "https://freelives.net/broforce-press-kit/",
+        "https://freelives.net/about/",
+        "https://store.steampowered.com/app/274190/"
+      ],
+      "score": 20,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Can production separate developer-authored level revisions from user-created content and publisher-controlled records?",
+      "hold": "",
+      "rank": 20,
+      "old_rank": 17,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 23,
+        "found": true,
+        "note": "The January 2019 patch kept lobby entries within their list window.",
+        "url": "https://steamcommunity.com/app/274190/announcements/",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 23,
+        "found": false,
+        "note": "Unobserved. An official Broforce hotfix announcement listed repairs without a structured reporting request.",
+        "url": "https://store.steampowered.com/news/posts/?enddate=1703157893&feed=steam_community_announcements",
+        "queries": 2
+      }
+    },
+    {
+      "id": 21,
+      "studio": "Subset Games",
+      "title": "Into the Breach",
+      "domain": "subsetgames.com",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "history"
+      ],
+      "note": "The project credits multiple specialists and a later edition added content. Verify continuing employees and which assets came from partners.",
+      "urls": [
+        "https://www.subsetgames.com/contact.html",
+        "https://subsetgames.com/itb_ae.html",
+        "https://store.steampowered.com/app/590380/"
+      ],
+      "score": 15,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Can the producer separate original development records from mobile port and platform partner materials?",
+      "hold": "",
+      "rank": 21,
+      "old_rank": 26,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 21,
+        "found": true,
+        "note": "A September 2022 fix delayed the fall animation for enemies pushed into water or pits until the correct moment.",
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=Into+the+Breach&appids=590380&enddate=1785567600&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 21,
+        "found": false,
+        "note": "Subset Games' indexed support instructions request a game log and identify the log for Into the Breach.",
+        "url": "https://www.subsetgames.com/contact.html",
+        "queries": 2,
+        "excluded": "Reused input page."
+      }
+    },
+    {
+      "id": 29,
+      "studio": "Suspicious Developments",
+      "title": "Tactical Breach Wizards",
+      "domain": "pentadact.com",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "history"
+      ],
+      "note": "A developer account describes the original prototype and the evolution of a small studio. Confirm current staffing and which prototype materials survived into production.",
+      "urls": [
+        "https://www.pentadact.com/category/making-games/",
+        "https://www.pentadact.com/2018-02-02-pitch-tactical-breach-wizards/",
+        "https://store.steampowered.com/app/1043810/"
+      ],
+      "score": 15,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Which prototype-to-release changes still link a design decision to a build and test outcome?",
+      "hold": "",
+      "rank": 22,
+      "old_rank": 27,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 29,
+        "found": true,
+        "note": "The post-prologue title animation was brought back into sync.",
+        "url": "https://store.steampowered.com/news/posts/?appids=1043810&enddate=1717780221&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 29,
+        "found": false,
+        "note": "Unobserved. The patch notes ask players to use the in-game reporting menu without naming a diagnostic to supply.",
+        "url": "https://store.steampowered.com/oldnews/?appgroupname=Tactical+Breach+Wizards&appids=1043810&feed=steam_community_announcements&l=spanish",
+        "queries": 2
+      }
+    },
+    {
+      "id": 9,
+      "studio": "Abbey Games",
+      "title": "Reus 2",
+      "domain": "abbeygames.com",
+      "team": "unknown",
+      "flags": [
+        "release"
+      ],
+      "note": "The studio has prior releases and has sought external animation production. Verify the actual Reus 2 team and any contracted layers before making an asset assumption.",
+      "urls": [
+        "https://abbeygames.com/about/",
+        "https://abbeygames.com/freelance-2d-animator-spine/",
+        "https://store.steampowered.com/app/1875060/"
+      ],
+      "score": 10,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Can the producer distinguish internally authored animations from commissions on this title?",
+      "hold": "",
+      "rank": 23,
+      "old_rank": 15,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 9,
+        "found": true,
+        "note": "Update 1.11.2 cleared obsolete micro slots when a replacement bioticum provided fewer slots.",
+        "url": "https://steamcommunity.com/app/1875060/announcements/?l=brazilian",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 9,
+        "found": false,
+        "note": "Unobserved. No first-party reporting instructions surfaced within the search limit.",
+        "url": null,
+        "queries": 2
+      }
+    },
+    {
+      "id": 26,
+      "studio": "Kitfox Games",
+      "title": "Boyfriend Dungeon",
+      "domain": "kitfoxgames.com",
+      "team": "unknown",
+      "flags": [
+        "release"
+      ],
+      "note": "Kitfox develops and publishes games. Confirm the team and archive for this in-house project independently of the wider publishing portfolio.",
+      "urls": [
+        "https://www.kitfoxgames.com/en/about",
+        "https://www.kitfoxgames.com/en",
+        "https://store.steampowered.com/app/674930/"
+      ],
+      "score": 10,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Can the producer identify the systems for this specific title without including unrelated publishing clients?",
+      "hold": "",
+      "rank": 24,
+      "old_rank": 20,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 26,
+        "found": true,
+        "note": "During gifting, Rowan no longer appears in two places simultaneously.",
+        "url": "https://store.steampowered.com/news/posts/?appgroupname=Boyfriend+Dungeon&appids=674930&enddate=1664293740&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 26,
+        "found": false,
+        "note": "Unobserved. The patch notes direct players to a known-issues discussion without specifying files or reproduction steps.",
+        "url": "https://store.steampowered.com/news/posts/?appids=674930&enddate=1637860448&feed=steam_community_announcements",
+        "queries": 2
+      }
+    },
+    {
+      "id": 24,
+      "studio": "Spiderweb Software",
+      "title": "Geneforge 2 Infestation",
+      "domain": "spiderwebsoftware.com",
+      "team": "unknown",
+      "flags": [
+        "release"
+      ],
+      "note": "The long-running studio describes a small operation and a way for artists to contribute. Check staffing and isolate original material for the remake.",
+      "urls": [
+        "https://www.spiderwebsoftware.com/come_aboard.html",
+        "https://www.spiderwebsoftware.com/geneforge2/",
+        "https://store.steampowered.com/app/2480560/"
+      ],
+      "score": 10,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "Which source and visual revisions belong to the remake, and which are licensed or externally supplied?",
+      "hold": "",
+      "rank": 25,
+      "old_rank": 25,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 24,
+        "found": false,
+        "note": "Unobserved in play. Version 1.0.4 discusses smoother animation and possible Mac screenshot corruption repair without specifying a corrected in-game visual defect.",
+        "url": "https://www.spiderwebsoftware.com/geneforge2/support.html",
+        "queries": 2
+      },
+      "secondary": {
+        "id": 24,
+        "found": false,
+        "note": "Unobserved. The support site explains where saves are stored without asking for one in a defect report.",
+        "url": "https://www.spiderwebsoftware.com/geneforge2/support.html",
+        "queries": 2
+      }
+    },
+    {
+      "id": 10,
+      "studio": "Introversion Software",
+      "title": "Prison Architect",
+      "domain": "introversion.co.uk",
+      "team": "unknown",
+      "flags": [
+        "release",
+        "history",
+        "code"
+      ],
+      "note": "The original developer documents a sale of the title to Paradox in 2018. A scripting history survives, but control of the archive is unresolved.",
+      "urls": [
+        "https://introversion.co.uk/prisonarchitect/",
+        "https://www.introversion.co.uk/prisonarchitect/builds",
+        "https://store.steampowered.com/app/233450/"
+      ],
+      "score": 20,
+      "old_score": 12,
+      "role": "Rights and licensing lead",
+      "question": "Who controls the title, source, visuals and work records for the period?",
+      "hold": "Title transferred. Resolve custody first.",
+      "rank": null,
+      "old_rank": 8,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 10,
+        "found": false,
+        "note": "Quick Build stopped displaying a fallback sprite for the Utilities Room.",
+        "url": "https://www.introversion.co.uk/prisonarchitect/builds",
+        "queries": 2,
+        "excluded": "Reused input page."
+      },
+      "secondary": {
+        "id": 10,
+        "found": false,
+        "note": "Unobserved. A Steam thread mentions reproduction instructions, but the first-party status of its author could not be confirmed.",
+        "url": null,
+        "queries": 2
+      }
+    },
+    {
+      "id": 3,
+      "studio": "Motion Twin",
+      "title": "Dead Cells",
+      "domain": "motiontwin.com",
+      "team": "small",
+      "flags": [
+        "release",
+        "sales"
+      ],
+      "note": "The studio reports eight people, outside contributions and substantial historical sales. Recheck current size before considering any studio-wide scope.",
+      "urls": [
+        "https://motiontwin.com/en/?id=22",
+        "https://motiontwin.com/faq",
+        "https://motiontwin.com/presskit/81",
+        "https://store.steampowered.com/app/588650/"
+      ],
+      "score": 25,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "How large is the continuing team, excluding short-term contractors?",
+      "hold": "Published team appears below ten. Recheck staffing.",
+      "rank": null,
+      "old_rank": 21,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 3,
+        "found": true,
+        "note": "The patch restored weapon animations for the Drifter loadout with several character skins.",
+        "url": "https://store.steampowered.com/news/posts/?appids=588650&enddate=1641399052&feed=steam_community_announcements",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 3,
+        "found": false,
+        "note": "Unobserved. The Dead Cells support contact page did not expose a request for diagnostic files or reproduction steps.",
+        "url": "https://playdigious.helpshift.com/hc/en/7-dead-cells/contact-us/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 27,
+      "studio": "Positech Games",
+      "title": "Democracy 4",
+      "domain": "positech.co.uk",
+      "team": "small",
+      "flags": [
+        "release",
+        "technology",
+        "code",
+        "art"
+      ],
+      "note": "Positech describes a one-person business, a proprietary simulation engine, adjustable game data and art with external dependencies. Technical depth does not resolve staffing.",
+      "urls": [
+        "https://www.positech.co.uk/about.html",
+        "https://positech.co.uk/democracy4/faq.html",
+        "https://www.positech.co.uk/democracy4/modding.html",
+        "https://www.positech.co.uk/democracy4/mod_simulation.html",
+        "https://store.steampowered.com/app/1410710/"
+      ],
+      "score": 30,
+      "old_score": 24,
+      "role": "Studio operations",
+      "question": "How large is the continuing team, excluding short-term contractors?",
+      "hold": "Published team appears below ten. Recheck staffing.",
+      "rank": null,
+      "old_rank": 2,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 27,
+        "found": true,
+        "note": "The developer corrected an effects display that could extend beyond its intended range.",
+        "url": "https://steamcommunity.com/app/1410710/discussions/0/2972897380389818377/?ctp=2",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 27,
+        "found": false,
+        "note": "Unobserved. The developer FAQ suggests checking local debug files without asking reporters to send them.",
+        "url": "https://steamcommunity.com/app/1410710/discussions/2/2970646211831601617/",
+        "queries": 2
+      }
+    },
+    {
+      "id": 16,
+      "studio": "Rebellion",
+      "title": "Sniper Elite 5",
+      "domain": "rebellion.com",
+      "team": "scope",
+      "flags": [
+        "release"
+      ],
+      "note": "The group describes over 500 people across several lines of business. Identify a specific production entity before applying the listing’s size range.",
+      "urls": [
+        "https://www.rebellion.com/about-us/",
+        "https://www.rebellion.com/games/sniper-elite-5/",
+        "https://store.steampowered.com/app/1029690/"
+      ],
+      "score": 10,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "How large is the continuing team, excluding short-term contractors?",
+      "hold": "Confirm the employing unit and team size.",
+      "rank": null,
+      "old_rank": 24,
+      "missing_proxies": [
+        "sales",
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 16,
+        "found": true,
+        "note": "The December 2024 co-op patch corrected which teammate the camera follows while a player awaits respawn.",
+        "url": "https://steamcommunity.com/app/1029690/allnews/?l=schinese",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 16,
+        "found": true,
+        "note": "The Sniper Elite 5 reporting checklist asks Steam players for a save and requests context from immediately before the issue.",
+        "url": "https://support.rebellion.com/hc/en-gb/articles/5338784596637-I-ve-found-a-bug-How-should-I-report-it",
+        "queries": 1
+      }
+    },
+    {
+      "id": 25,
+      "studio": "Weather Factory",
+      "title": "Book of Hours",
+      "domain": "weatherfactory.biz",
+      "team": "small",
+      "flags": [
+        "release",
+        "sales",
+        "history"
+      ],
+      "note": "The two-person studio describes commercial performance and an expansion. Recheck team scale before considering this brief.",
+      "urls": [
+        "https://weatherfactory.biz/book-of-hours-streamer-press-kit/",
+        "https://weatherfactory.biz/book-of-years/",
+        "https://store.steampowered.com/app/1028310/"
+      ],
+      "score": 30,
+      "old_score": 0,
+      "role": "Studio operations",
+      "question": "How large is the continuing team, excluding short-term contractors?",
+      "hold": "Published team appears below ten. Recheck staffing.",
+      "rank": null,
+      "old_rank": 30,
+      "missing_proxies": [
+        "workflow",
+        "art",
+        "code",
+        "trace"
+      ],
+      "review": "Verify current staffing, title revenue and record control.",
+      "namespace": "public_research",
+      "rights_verified": false,
+      "sending_enabled": false,
+      "verified_supplier": false,
+      "validation": {
+        "id": 25,
+        "found": true,
+        "note": "The Hawthorn patch fixed background brightness and opacity changes triggered by double-clicking a room.",
+        "url": "https://steamcommunity.com/app/1028310/allnews/",
+        "queries": 1
+      },
+      "secondary": {
+        "id": 25,
+        "found": true,
+        "note": "Weather Factory asks for the Book of Hours version, autosave and player log.",
+        "url": "https://weatherfactory.biz/bhsupport/",
+        "queries": 1
+      }
+    }
+  ],
+  "comparison": {
+    "available": 27,
+    "removed": 1,
+    "old": 8,
+    "old_tie": 8.4,
+    "old_at_cutoff": 10,
+    "new": 9,
+    "new_tie": 9.0,
+    "new_at_cutoff": 4,
+    "overlap": 7,
+    "old_raw": 9,
+    "new_raw": 9,
+    "old_common": 9
+  },
+  "secondary": {
+    "available": 11,
+    "removed": 1,
+    "old": 5,
+    "old_tie": 4.0,
+    "old_at_cutoff": 10,
+    "new": 6,
+    "new_tie": 5.5,
+    "new_at_cutoff": 4,
+    "overlap": 7,
+    "old_raw": 5,
+    "new_raw": 6,
+    "old_common": 6
+  },
+  "simulation": {
+    "namespace": "simulation",
+    "synthetic": true,
+    "seeds": 20,
+    "first": 41,
+    "cycles": 64,
+    "delay": 2,
+    "pairs_per_agent_per_seed": 2048,
+    "support_per_phase": 32,
+    "world_profiles": 25,
+    "worlds": [
+      {
+        "name": "Aligned",
+        "description": "Workflow history and a focused question predict usable production records.",
+        "policies": {
+          "legacy": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2556,
+            "quoted": 1356,
+            "signed": 920,
+            "accepted": 471,
+            "repeat": 218,
+            "minutes": 320160,
+            "cost": 619710,
+            "hours": 5336.0,
+            "cost_per_accepted": 1315.73,
+            "accepted_per_hour": 0.0883
+          },
+          "fixed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2983,
+            "quoted": 1579,
+            "signed": 1076,
+            "accepted": 548,
+            "repeat": 252,
+            "minutes": 353700,
+            "cost": 703900,
+            "hours": 5895.0,
+            "cost_per_accepted": 1284.49,
+            "accepted_per_hour": 0.093
+          },
+          "learned": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3469,
+            "quoted": 2191,
+            "signed": 1499,
+            "accepted": 869,
+            "repeat": 392,
+            "minutes": 424710,
+            "cost": 917860,
+            "hours": 7078.5,
+            "cost_per_accepted": 1056.23,
+            "accepted_per_hour": 0.1228
+          },
+          "refreshed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3469,
+            "quoted": 2191,
+            "signed": 1499,
+            "accepted": 869,
+            "repeat": 392,
+            "minutes": 424710,
+            "cost": 917860,
+            "hours": 7078.5,
+            "cost_per_accepted": 1056.23,
+            "accepted_per_hour": 0.1228
+          }
+        },
+        "ablation": {
+          "old_order_fixed_question": 534,
+          "new_order_legacy_question": 470,
+          "without_Discovery": 869,
+          "without_Targeting": 869,
+          "without_Evidence": 869,
+          "without_Approach": 689,
+          "without_Call coach": 677
+        },
+        "wins": 20,
+        "ties": 0,
+        "losses": 0,
+        "mean_gain_per_100": 4.013
+      },
+      {
+        "name": "Neutral",
+        "description": "All cues and conversation choices are uninformative. Common draws should give identical outcomes.",
+        "policies": {
+          "legacy": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3183,
+            "quoted": 1920,
+            "signed": 1316,
+            "accepted": 718,
+            "repeat": 329,
+            "minutes": 391530,
+            "cost": 822230,
+            "hours": 6525.5,
+            "cost_per_accepted": 1145.17,
+            "accepted_per_hour": 0.11
+          },
+          "fixed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3183,
+            "quoted": 1920,
+            "signed": 1316,
+            "accepted": 718,
+            "repeat": 329,
+            "minutes": 391530,
+            "cost": 822230,
+            "hours": 6525.5,
+            "cost_per_accepted": 1145.17,
+            "accepted_per_hour": 0.11
+          },
+          "learned": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3183,
+            "quoted": 1920,
+            "signed": 1316,
+            "accepted": 718,
+            "repeat": 329,
+            "minutes": 391530,
+            "cost": 822230,
+            "hours": 6525.5,
+            "cost_per_accepted": 1145.17,
+            "accepted_per_hour": 0.11
+          },
+          "refreshed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3183,
+            "quoted": 1920,
+            "signed": 1316,
+            "accepted": 718,
+            "repeat": 329,
+            "minutes": 391530,
+            "cost": 822230,
+            "hours": 6525.5,
+            "cost_per_accepted": 1145.17,
+            "accepted_per_hour": 0.11
+          }
+        },
+        "ablation": {
+          "old_order_fixed_question": 718,
+          "new_order_legacy_question": 718,
+          "without_Discovery": 718,
+          "without_Targeting": 718,
+          "without_Evidence": 718,
+          "without_Approach": 718,
+          "without_Call coach": 718
+        },
+        "wins": 0,
+        "ties": 20,
+        "losses": 0,
+        "mean_gain_per_100": 0.0
+      },
+      {
+        "name": "Quote trap",
+        "description": "A tightly scoped question generates more offers but often uncovers unusable deliveries.",
+        "policies": {
+          "legacy": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2556,
+            "quoted": 1334,
+            "signed": 908,
+            "accepted": 591,
+            "repeat": 272,
+            "minutes": 318420,
+            "cost": 620370,
+            "hours": 5307.0,
+            "cost_per_accepted": 1049.7,
+            "accepted_per_hour": 0.1114
+          },
+          "fixed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2983,
+            "quoted": 1549,
+            "signed": 1059,
+            "accepted": 672,
+            "repeat": 302,
+            "minutes": 351270,
+            "cost": 702570,
+            "hours": 5854.5,
+            "cost_per_accepted": 1045.49,
+            "accepted_per_hour": 0.1148
+          },
+          "learned": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3469,
+            "quoted": 3239,
+            "signed": 2182,
+            "accepted": 294,
+            "repeat": 142,
+            "minutes": 517620,
+            "cost": 1186920,
+            "hours": 8627.0,
+            "cost_per_accepted": 4037.14,
+            "accepted_per_hour": 0.0341
+          },
+          "refreshed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2984,
+            "quoted": 1914,
+            "signed": 1304,
+            "accepted": 708,
+            "repeat": 329,
+            "minutes": 384300,
+            "cost": 810900,
+            "hours": 6405.0,
+            "cost_per_accepted": 1145.34,
+            "accepted_per_hour": 0.1105
+          }
+        },
+        "ablation": {
+          "old_order_fixed_question": 671,
+          "new_order_legacy_question": 579,
+          "without_Discovery": 294,
+          "without_Targeting": 294,
+          "without_Evidence": 294,
+          "without_Approach": 728,
+          "without_Call coach": 454
+        },
+        "wins": 0,
+        "ties": 0,
+        "losses": 20,
+        "mean_gain_per_100": -4.725
+      },
+      {
+        "name": "File demand",
+        "description": "The buyer values existing code and art packages. An extensive production history adds little.",
+        "policies": {
+          "legacy": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3592,
+            "quoted": 2248,
+            "signed": 1540,
+            "accepted": 810,
+            "repeat": 373,
+            "minutes": 433800,
+            "cost": 936300,
+            "hours": 7230.0,
+            "cost_per_accepted": 1155.93,
+            "accepted_per_hour": 0.112
+          },
+          "fixed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 3011,
+            "quoted": 1559,
+            "signed": 1070,
+            "accepted": 553,
+            "repeat": 251,
+            "minutes": 353400,
+            "cost": 702050,
+            "hours": 5890.0,
+            "cost_per_accepted": 1269.53,
+            "accepted_per_hour": 0.0939
+          },
+          "learned": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2441,
+            "quoted": 1126,
+            "signed": 784,
+            "accepted": 399,
+            "repeat": 180,
+            "minutes": 297570,
+            "cost": 552720,
+            "hours": 4959.5,
+            "cost_per_accepted": 1385.26,
+            "accepted_per_hour": 0.0805
+          },
+          "refreshed": {
+            "slots": 8000,
+            "blocked": 738,
+            "unknown": 959,
+            "scoped": 2979,
+            "quoted": 1541,
+            "signed": 1057,
+            "accepted": 542,
+            "repeat": 246,
+            "minutes": 350730,
+            "cost": 694930,
+            "hours": 5845.5,
+            "cost_per_accepted": 1282.16,
+            "accepted_per_hour": 0.0927
+          }
+        },
+        "ablation": {
+          "old_order_fixed_question": 582,
+          "new_order_legacy_question": 771,
+          "without_Discovery": 399,
+          "without_Targeting": 399,
+          "without_Evidence": 399,
+          "without_Approach": 490,
+          "without_Call coach": 447
+        },
+        "wins": 0,
+        "ties": 0,
+        "losses": 20,
+        "mean_gain_per_100": -1.925
+      }
+    ],
+    "agents": [
+      {
+        "name": "Discovery",
+        "baseline": "Balanced",
+        "description": "Favor studios with documented in-house tooling and maintenance.",
+        "choices": {
+          "Balanced": 20,
+          "Production tooling": 0
+        }
+      },
+      {
+        "name": "Targeting",
+        "baseline": "Balanced",
+        "description": "Give more weight to staffing and commercial track record.",
+        "choices": {
+          "Balanced": 20,
+          "Stable commercial team": 0
+        }
+      },
+      {
+        "name": "Evidence",
+        "baseline": "All cues",
+        "description": "Favor QA process and replay evidence over standalone components.",
+        "choices": {
+          "All cues": 18,
+          "Linked records": 2
+        }
+      },
+      {
+        "name": "Approach",
+        "baseline": "Inventory",
+        "description": "Test a narrow count of linked records before a wider inventory.",
+        "choices": {
+          "Inventory": 0,
+          "One resolved issue": 20
+        }
+      },
+      {
+        "name": "Call coach",
+        "baseline": "General scope",
+        "description": "Rehearse a specific response to a buyer or supplier concern.",
+        "choices": {
+          "General scope": 0,
+          "Address the blocker": 20
+        }
+      }
+    ],
+    "automatic_activation": false,
+    "sending_enabled": false
+  },
+  "sending_enabled": false,
+  "automatic_activation": false
+}

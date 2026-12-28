@@ -1,0 +1,3386 @@
+{
+  "as_of": "2026-12-26",
+  "namespace": "public_research",
+  "base": "https://vicariously.agency/the-big-game-publisher-list/",
+  "counts": {
+    "links": 629,
+    "unavailable": 181,
+    "thin": 53,
+    "unverified": 16,
+    "short": 22,
+    "omitted": 31
+  },
+  "companies": [
+    {
+      "name": "101XP",
+      "home": "https://en.101xp.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 41
+    },
+    {
+      "name": "2Awesome Studio",
+      "home": "https://www.2awesomestudio.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 47
+    },
+    {
+      "name": "2tainment",
+      "home": "https://www.2-tainment.com/",
+      "cohort": "indirect",
+      "signals": [
+        "art",
+        "tools"
+      ],
+      "follow": 0,
+      "topics": [],
+      "index": 50
+    },
+    {
+      "name": "37Games",
+      "home": "https://www.37.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 51
+    },
+    {
+      "name": "3goo K.K.",
+      "home": "https://3goo.co.jp/",
+      "cohort": "other",
+      "signals": [],
+      "index": 52
+    },
+    {
+      "name": "4:33 Creative Lab",
+      "home": "https://www.433.co.kr/",
+      "cohort": "other",
+      "signals": [],
+      "index": 54
+    },
+    {
+      "name": "505 Games",
+      "home": "https://505games.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 55
+    },
+    {
+      "name": "612 Games",
+      "home": "https://612games.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 56
+    },
+    {
+      "name": "6waves",
+      "home": "https://www.6waves.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 57
+    },
+    {
+      "name": "A Star Software",
+      "home": "https://astarsoftware.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 60
+    },
+    {
+      "name": "Abiding Bridge",
+      "home": "https://abidingbridge.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 61
+    },
+    {
+      "name": "Absolutist",
+      "home": "https://absolutist.com/",
+      "cohort": "direct",
+      "signals": [
+        "licence",
+        "art",
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [
+        "l"
+      ],
+      "index": 62
+    },
+    {
+      "name": "Abylight",
+      "home": "https://abylight.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 63
+    },
+    {
+      "name": "Abzorba Games",
+      "home": "https://abzorbagames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 64
+    },
+    {
+      "name": "AceViral",
+      "home": "https://aceviral.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [],
+      "index": 66
+    },
+    {
+      "name": "Activision",
+      "home": "https://www.activision.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "limits"
+      ],
+      "index": 67
+    },
+    {
+      "name": "Acttil",
+      "home": "https://www.acttil.com/contents/",
+      "cohort": "other",
+      "signals": [],
+      "index": 68
+    },
+    {
+      "name": "Advenworks",
+      "home": "https://advenworks.com/publishing/",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 70
+    },
+    {
+      "name": "Aksys",
+      "home": "https://www.aksysgames.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "research"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 74
+    },
+    {
+      "name": "Akupara Games",
+      "home": "https://www.akuparagames.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 75
+    },
+    {
+      "name": "Alawar Entertainment",
+      "home": "https://alawar.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 76
+    },
+    {
+      "name": "All iN! Games",
+      "home": "https://www.allingames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 78
+    },
+    {
+      "name": "Amanotes",
+      "home": "https://www.amanotes.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 81
+    },
+    {
+      "name": "AMT Games",
+      "home": "https://amt-games.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "research"
+      ],
+      "index": 83
+    },
+    {
+      "name": "Apogee Entertainment",
+      "home": "https://www.apogeeent.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 88
+    },
+    {
+      "name": "AppChocolate",
+      "home": "https://www.appchocolate.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 89
+    },
+    {
+      "name": "AppyNation",
+      "home": "https://www.appynation.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 94
+    },
+    {
+      "name": "Aspyr Media",
+      "home": "https://www.aspyr.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 100
+    },
+    {
+      "name": "Atari",
+      "home": "https://atari.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "research"
+      ],
+      "follow": 6,
+      "topics": [
+        "l",
+        "s"
+      ],
+      "index": 103
+    },
+    {
+      "name": "ATLUS",
+      "home": "https://atlus.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 104
+    },
+    {
+      "name": "Autumn Games",
+      "home": "https://www.autumngames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 105
+    },
+    {
+      "name": "Ayopa Games",
+      "home": "https://ayopagames.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 109
+    },
+    {
+      "name": "Azur Games",
+      "home": "https://azurgames.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "l",
+        "s"
+      ],
+      "index": 110
+    },
+    {
+      "name": "Bandai Namco",
+      "home": "https://www.bandainamcoent.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 112
+    },
+    {
+      "name": "BBG Entertainment",
+      "home": "https://bbg-entertainment.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 113
+    },
+    {
+      "name": "Behaviour Interactive",
+      "home": "https://www.bhvr.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 114
+    },
+    {
+      "name": "Big Sugar Games",
+      "home": "https://www.bigsugar.games/",
+      "cohort": "other",
+      "signals": [],
+      "index": 119
+    },
+    {
+      "name": "Bigpoint",
+      "home": "https://www.bigpoint.net/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 121
+    },
+    {
+      "name": "Billionsoft",
+      "home": "https://www.billionsoftware.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 122
+    },
+    {
+      "name": "Black Tower",
+      "home": "https://blacktower.vc/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 125
+    },
+    {
+      "name": "BlitWorks",
+      "home": "https://www.blitworks.com/home/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 126
+    },
+    {
+      "name": "Bonus Stage Publishing",
+      "home": "https://www.bonusstage.co/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 129
+    },
+    {
+      "name": "BoomBit",
+      "home": "https://boombit.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 130
+    },
+    {
+      "name": "Boyaa Interactive",
+      "home": "https://www.boyaa.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 133
+    },
+    {
+      "name": "Brainium Studios",
+      "home": "https://brainium.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 134
+    },
+    {
+      "name": "Budge Studios",
+      "home": "https://budgestudios.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 135
+    },
+    {
+      "name": "Capcom",
+      "home": "https://www.capcom.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 141
+    },
+    {
+      "name": "Carry1st",
+      "home": "https://www.carry1st.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 142
+    },
+    {
+      "name": "Century Game",
+      "home": "https://www.centurygames.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 144
+    },
+    {
+      "name": "ChangYou",
+      "home": "https://www.17173.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 145
+    },
+    {
+      "name": "Chorus Worldwide",
+      "home": "https://chorusworldwide.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai",
+        "limits"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 149
+    },
+    {
+      "name": "CI Games",
+      "home": "https://cigames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 151
+    },
+    {
+      "name": "Coatsink Software",
+      "home": "https://coatsink.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 153
+    },
+    {
+      "name": "Coffee Stain Publishing",
+      "home": "https://coffeestain.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 157
+    },
+    {
+      "name": "Com2us USA",
+      "home": "https://www.com2us.com/en",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 158
+    },
+    {
+      "name": "CrazyLabs",
+      "home": "https://www.crazylabs.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 161
+    },
+    {
+      "name": "Creative Mobile",
+      "home": "https://cm.games/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 3,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 163,
+      "review": "Player terms address deriving source.",
+      "reference": "https://cm.games/terms-of-use/"
+    },
+    {
+      "name": "Crescent Moon Games",
+      "home": "https://www.crescentmoongames.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "research"
+      ],
+      "index": 164
+    },
+    {
+      "name": "CRITICAL REFLEX",
+      "home": "https://www.criticalreflex.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 165
+    },
+    {
+      "name": "Cronos Interactive",
+      "home": "https://cronos-interactive.be/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 0,
+      "topics": [],
+      "index": 166
+    },
+    {
+      "name": "Crooto Software",
+      "home": "https://crootosoftware.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 167
+    },
+    {
+      "name": "Curve Digital",
+      "home": "https://curvegames.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 170
+    },
+    {
+      "name": "Cyan",
+      "home": "https://cyan.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 171
+    },
+    {
+      "name": "Cyberstep",
+      "home": "https://www.cyberstep.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 172
+    },
+    {
+      "name": "Cygames",
+      "home": "https://www.cygames.co.jp/en/",
+      "cohort": "direct",
+      "signals": [
+        "licence",
+        "research",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 173
+    },
+    {
+      "name": "D3 Go!",
+      "home": "https://d3go.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 174
+    },
+    {
+      "name": "Daedalic Entertainment",
+      "home": "https://daedalic.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 175
+    },
+    {
+      "name": "DanGen Entertainment",
+      "home": "https://dangenentertainment.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 176
+    },
+    {
+      "name": "Danger Field Publishing",
+      "home": "https://dangerfield.games/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 1,
+      "topics": [],
+      "index": 177
+    },
+    {
+      "name": "Dear Villagers",
+      "home": "https://dearvillagers.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 178
+    },
+    {
+      "name": "DECA Games",
+      "home": "https://decagames.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 179
+    },
+    {
+      "name": "DEGICA",
+      "home": "https://degicagames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 181
+    },
+    {
+      "name": "Destiny Development",
+      "home": "https://www.ddestiny.ru/",
+      "cohort": "other",
+      "signals": [],
+      "index": 182
+    },
+    {
+      "name": "Destructive Creations",
+      "home": "https://destructivecreations.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 183
+    },
+    {
+      "name": "Digital Bards",
+      "home": "https://digitalbards.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 186
+    },
+    {
+      "name": "Digital Dragon Games",
+      "home": "https://www.digitaldragongames.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 187
+    },
+    {
+      "name": "Digital Matters Publishing",
+      "home": "https://www.digitalmatterspublishing.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 188
+    },
+    {
+      "name": "DotEmu",
+      "home": "https://www.dotemu.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 193
+    },
+    {
+      "name": "Double Eleven",
+      "home": "https://double11.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 194
+    },
+    {
+      "name": "DragonPlus",
+      "home": "https://www.dragonplus.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 197
+    },
+    {
+      "name": "Ducky",
+      "home": "https://playducky.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 198,
+      "review": "Developer guidance about giving code to a publisher. Wrong direction of sale.",
+      "reference": "https://playducky.com/recentpress/how-to-start-hyper-casual-games-production-from-scratch"
+    },
+    {
+      "name": "E-Line Media",
+      "home": "https://www.elinemedia.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 201
+    },
+    {
+      "name": "East2West Games",
+      "home": "https://www.east2west.cn/east2west/east2west_en/index.html",
+      "cohort": "indirect",
+      "signals": [
+        "tools"
+      ],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 202
+    },
+    {
+      "name": "eastasiasoft",
+      "home": "https://www.eastasiasoft.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 203
+    },
+    {
+      "name": "EG7",
+      "home": "https://www.enadglobal7.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 204
+    },
+    {
+      "name": "Electronic Arts",
+      "home": "https://www.ea.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "follow": 5,
+      "topics": [
+        "s"
+      ],
+      "index": 205
+    },
+    {
+      "name": "Enlight",
+      "home": "https://www.enlight.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "research"
+      ],
+      "index": 206
+    },
+    {
+      "name": "Epic Games",
+      "home": "https://store.epicgames.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 208
+    },
+    {
+      "name": "Esprit Games",
+      "home": "https://espritgames.ru/",
+      "cohort": "other",
+      "signals": [],
+      "index": 209
+    },
+    {
+      "name": "Excalibur",
+      "home": "https://www.excalibur-publishing.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 211
+    },
+    {
+      "name": "Exient Publishing",
+      "home": "https://exient.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 212
+    },
+    {
+      "name": "Fabraz",
+      "home": "https://www.fabraz.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 5,
+      "topics": [
+        "b"
+      ],
+      "index": 213
+    },
+    {
+      "name": "Feardemic",
+      "home": "https://www.feardemic-games.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 216
+    },
+    {
+      "name": "Feral Interactive",
+      "home": "https://www.feralinteractive.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 217
+    },
+    {
+      "name": "Fibrum",
+      "home": "https://www.fibrum.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 218
+    },
+    {
+      "name": "Fingersoft",
+      "home": "https://fingersoft.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 219
+    },
+    {
+      "name": "Firesquid",
+      "home": "https://firesquid.games/",
+      "cohort": "indirect",
+      "signals": [
+        "tools"
+      ],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 221
+    },
+    {
+      "name": "FlowMotion Entertainment",
+      "home": "https://www.flowmotionentertainment.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 223
+    },
+    {
+      "name": "Focus Home Interactive",
+      "home": "https://www.focus-entmt.com/en",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 225
+    },
+    {
+      "name": "Forever Entertainment",
+      "home": "https://forever-entertainment.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 226
+    },
+    {
+      "name": "Freeze Tag",
+      "home": "https://freezetag.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "b",
+        "l"
+      ],
+      "index": 229
+    },
+    {
+      "name": "FriendTimes",
+      "home": "https://www.friendtimes.net/en/company.html",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 230
+    },
+    {
+      "name": "From The Bench Games",
+      "home": "https://www.fromthebenchgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 231
+    },
+    {
+      "name": "FTX Games",
+      "home": "https://ftxgames.com/",
+      "cohort": "direct",
+      "signals": [
+        "source"
+      ],
+      "follow": 4,
+      "topics": [
+        "s"
+      ],
+      "index": 233
+    },
+    {
+      "name": "Funbox Media",
+      "home": "https://funboxmedia.co.uk/",
+      "cohort": "other",
+      "signals": [],
+      "index": 234
+    },
+    {
+      "name": "Funtap",
+      "home": "https://corp.funtap.vn/vi",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 238
+    },
+    {
+      "name": "G5 Entertainment",
+      "home": "https://www.g5.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 239
+    },
+    {
+      "name": "Gaea Mobile",
+      "home": "https://www.gaea.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 240
+    },
+    {
+      "name": "Gamania Digital Entertainment",
+      "home": "https://www.gamania.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 242
+    },
+    {
+      "name": "Game Circus",
+      "home": "https://www.gamecircus.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 244
+    },
+    {
+      "name": "Game Hollywood",
+      "home": "https://www.gamehollywood.com/en/",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 245,
+      "review": "A filing describes access to partner source. Onward licensing is unverified.",
+      "reference": "https://www.gamehollywood.com/company/en/pdf/LTN20171205051.pdf#page=168"
+    },
+    {
+      "name": "Game Source Entertainment",
+      "home": "https://asia.gamesource-ent.com/zh-Hant-HK",
+      "cohort": "direct",
+      "signals": [
+        "source"
+      ],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 246
+    },
+    {
+      "name": "Game Troopers",
+      "home": "https://www.gametroopers.net/",
+      "cohort": "other",
+      "signals": [],
+      "index": 247
+    },
+    {
+      "name": "Gameloft",
+      "home": "https://www.gameloft.com/",
+      "cohort": "direct",
+      "signals": [
+        "licence"
+      ],
+      "follow": 6,
+      "topics": [
+        "a",
+        "b",
+        "l",
+        "s"
+      ],
+      "index": 251,
+      "review": "Licensing-out explicitly covers assets. The code reference came from a separate contract, not an offer of matching code.",
+      "reference": "https://forbrands.assets.gameloft.com/assets/documents/2018-09-26_ENG.pdf#page=2"
+    },
+    {
+      "name": "GamePower7",
+      "home": "https://gamepower7.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 255
+    },
+    {
+      "name": "Gamera Interactive",
+      "home": "https://www.gamerainteractive.it/",
+      "cohort": "direct",
+      "signals": [
+        "licence",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 256
+    },
+    {
+      "name": "Gamers Digital",
+      "home": "https://www.gamersdigital.com/",
+      "cohort": "direct",
+      "signals": [
+        "licence",
+        "research"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "l"
+      ],
+      "index": 258
+    },
+    {
+      "name": "Games Operators",
+      "home": "https://www.gameops.pl/",
+      "cohort": "other",
+      "signals": [],
+      "index": 259
+    },
+    {
+      "name": "GAMESinFLAMES",
+      "home": "https://gamesinflames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 260
+    },
+    {
+      "name": "gamigo",
+      "home": "https://en.gamigo.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 4,
+      "topics": [
+        "s"
+      ],
+      "index": 263
+    },
+    {
+      "name": "Garena",
+      "home": "https://www.garena.sg/",
+      "cohort": "other",
+      "signals": [],
+      "index": 264
+    },
+    {
+      "name": "Gawooni",
+      "home": "https://gawooni.company/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "route"
+      ],
+      "index": 265
+    },
+    {
+      "name": "Goblinz Studio",
+      "home": "https://goblinzstudio.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 274
+    },
+    {
+      "name": "goGame",
+      "home": "https://gogame.net/",
+      "cohort": "other",
+      "signals": [],
+      "index": 275
+    },
+    {
+      "name": "Good Shepherd Games",
+      "home": "https://www.goodshepherd.games/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 278
+    },
+    {
+      "name": "Graffiti Games",
+      "home": "https://www.graffitigames.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 279
+    },
+    {
+      "name": "Gravity Interactive",
+      "home": "https://www.gravity.co.kr/",
+      "cohort": "other",
+      "signals": [],
+      "index": 280
+    },
+    {
+      "name": "Green Grey Studio",
+      "home": "https://greengreyholding.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 281
+    },
+    {
+      "name": "green man gaming",
+      "home": "https://www.greenmangaming.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 282
+    },
+    {
+      "name": "Green Panda Games",
+      "home": "https://greenpandagames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 283
+    },
+    {
+      "name": "Grindstone",
+      "home": "https://www.grindstone.sk/",
+      "cohort": "other",
+      "signals": [],
+      "index": 285
+    },
+    {
+      "name": "GS2 Games",
+      "home": "https://gs2games.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [],
+      "index": 286
+    },
+    {
+      "name": "Gungho Online Entertainment",
+      "home": "https://gunghoonline.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 4,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 291,
+      "review": "Consumer license excludes code.",
+      "reference": "https://gunghoonline.com/terms-of-service/united-states/"
+    },
+    {
+      "name": "HappyTuk",
+      "home": "https://www.mangot5.com/Index",
+      "cohort": "other",
+      "signals": [],
+      "index": 295
+    },
+    {
+      "name": "Headup Games",
+      "home": "https://www.headupgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 297
+    },
+    {
+      "name": "Heatherglade Publishing",
+      "home": "https://publishgame.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 298
+    },
+    {
+      "name": "Hidden Trap",
+      "home": "https://hiddentrap.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 301
+    },
+    {
+      "name": "Higgs Games",
+      "home": "https://www.higgs-games.com/en",
+      "cohort": "other",
+      "signals": [],
+      "index": 302
+    },
+    {
+      "name": "Homa Games",
+      "home": "https://www.homagames.com/",
+      "cohort": "indirect",
+      "signals": [
+        "tools"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 304,
+      "review": "Terms limit attempts to derive code.",
+      "reference": "https://www.homagames.com/terms"
+    },
+    {
+      "name": "Hooded Horse",
+      "home": "https://www.hoodedhorse.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 305
+    },
+    {
+      "name": "Hothead Games",
+      "home": "https://www.hotheadgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 307
+    },
+    {
+      "name": "Hound Picked",
+      "home": "https://www.houndpicked.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 308
+    },
+    {
+      "name": "Huuuge Games",
+      "home": "https://huuugegames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 312
+    },
+    {
+      "name": "Hybrid Squad",
+      "home": "https://www.hybridsquad.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 313
+    },
+    {
+      "name": "HyperBeard",
+      "home": "https://hyperbeard.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 315
+    },
+    {
+      "name": "HypeTrain Digital",
+      "home": "https://hypetraindigital.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [],
+      "index": 316
+    },
+    {
+      "name": "Iceberg Interactive",
+      "home": "https://www.iceberg-games.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 318
+    },
+    {
+      "name": "Idea Factory International",
+      "home": "https://ifi.games/",
+      "cohort": "other",
+      "signals": [],
+      "index": 319
+    },
+    {
+      "name": "idealCat Games",
+      "home": "https://idealcat.eu/",
+      "cohort": "other",
+      "signals": [],
+      "index": 320
+    },
+    {
+      "name": "IGG I Got Games",
+      "home": "https://www.igg.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 322
+    },
+    {
+      "name": "IM30",
+      "home": "https://www.im30.net/en/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 324
+    },
+    {
+      "name": "IMGN.PRO",
+      "home": "https://imgn.pro/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 325
+    },
+    {
+      "name": "Immanitas Entertainment",
+      "home": "https://www.immanitas.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 326
+    },
+    {
+      "name": "Imperia Online JSC",
+      "home": "https://imperiaonline.bg/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 327
+    },
+    {
+      "name": "Indie Ark",
+      "home": "https://www.indieark.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 329
+    },
+    {
+      "name": "IQ Publishing",
+      "home": "https://iq-publishing.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 334
+    },
+    {
+      "name": "isTom Games",
+      "home": "https://www.istomgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 335
+    },
+    {
+      "name": "Jagex",
+      "home": "https://www.jagex.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 336,
+      "review": "Player software license limits access.",
+      "reference": "https://legal.jagex.com/docs/terms/eula"
+    },
+    {
+      "name": "Jam City",
+      "home": "https://www.jamcity.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 338
+    },
+    {
+      "name": "JanduSoft",
+      "home": "https://www.jandusoft.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 339
+    },
+    {
+      "name": "JoyVoo",
+      "home": "https://joyvoo.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 341
+    },
+    {
+      "name": "Kasedo Games",
+      "home": "https://www.kasedogames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 347
+    },
+    {
+      "name": "Katnappe",
+      "home": "https://katnappe.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 348
+    },
+    {
+      "name": "Kayac",
+      "home": "https://www.kayac.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 349
+    },
+    {
+      "name": "Kemco",
+      "home": "https://www.kemco.jp/index_main.html",
+      "cohort": "other",
+      "signals": [],
+      "index": 350
+    },
+    {
+      "name": "Ketchapp",
+      "home": "https://www.ketchappgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 351
+    },
+    {
+      "name": "King",
+      "home": "https://www.king.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 352
+    },
+    {
+      "name": "Kiss",
+      "home": "https://www.kiss-ltd.co.uk/",
+      "cohort": "other",
+      "signals": [],
+      "index": 353
+    },
+    {
+      "name": "Konami Digital Entertainment",
+      "home": "https://www.konami.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 358
+    },
+    {
+      "name": "Kongregate",
+      "home": "https://www.kongregate.com/en",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "follow": 6,
+      "topics": [
+        "a",
+        "b",
+        "s"
+      ],
+      "index": 359,
+      "review": "Developer guidance on third-party and open-source content.",
+      "reference": "https://blog.kongregate.com/hc/en-us/articles/44268435730061-ASSETS-How-can-I-safely-use-third-party-assets-art-music-code-in-my-game"
+    },
+    {
+      "name": "Koolbit",
+      "home": "https://www.koolbit.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 360
+    },
+    {
+      "name": "Lab Cave Games",
+      "home": "https://labcavegames.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 361
+    },
+    {
+      "name": "Larian Studios",
+      "home": "https://larian.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 362
+    },
+    {
+      "name": "Leiting Games",
+      "home": "https://www.ltgamesglobal.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 365
+    },
+    {
+      "name": "Leoful",
+      "home": "https://leoful.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 367
+    },
+    {
+      "name": "Leonardo Interactive",
+      "home": "https://vlgpublishing.com/",
+      "cohort": "other",
+      "signals": [
+        "limits"
+      ],
+      "index": 368
+    },
+    {
+      "name": "Lion Castle",
+      "home": "https://www.lion-castle.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 375
+    },
+    {
+      "name": "Lion Studios",
+      "home": "https://lionstudios.cc/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 376
+    },
+    {
+      "name": "Little Orbit",
+      "home": "https://www.littleorbit.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 378
+    },
+    {
+      "name": "Live Motion Games",
+      "home": "https://livemotiongames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 379
+    },
+    {
+      "name": "LookAtMyGame",
+      "home": "https://www.lookatmygame.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 382
+    },
+    {
+      "name": "Ludare Games Group",
+      "home": "https://ludare.com",
+      "cohort": "other",
+      "signals": [],
+      "follow": 3,
+      "topics": [],
+      "index": 386
+    },
+    {
+      "name": "Ludum",
+      "home": "https://ludum.io/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 388
+    },
+    {
+      "name": "LYTOGAME",
+      "home": "https://lytogame.com/default.asp",
+      "cohort": "other",
+      "signals": [],
+      "index": 389
+    },
+    {
+      "name": "MadBox",
+      "home": "https://madbox.io/",
+      "cohort": "other",
+      "signals": [],
+      "index": 390
+    },
+    {
+      "name": "Magnussoft",
+      "home": "https://magnussoft.biz/",
+      "cohort": "other",
+      "signals": [],
+      "index": 392
+    },
+    {
+      "name": "Marvelous",
+      "home": "https://marvelousgames.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 397
+    },
+    {
+      "name": "Mastiff",
+      "home": "https://mastiff-games.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 398
+    },
+    {
+      "name": "Matchingham Games",
+      "home": "https://matchingham.gs/",
+      "cohort": "other",
+      "signals": [],
+      "index": 399
+    },
+    {
+      "name": "Megaxus",
+      "home": "https://www.megaxus.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 404
+    },
+    {
+      "name": "Megu Games",
+      "home": "https://www.megugames.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "ai"
+      ],
+      "follow": 1,
+      "topics": [
+        "b"
+      ],
+      "index": 405
+    },
+    {
+      "name": "META Publishing",
+      "home": "https://metapublishing.io/",
+      "cohort": "other",
+      "signals": [],
+      "index": 408
+    },
+    {
+      "name": "Microids",
+      "home": "https://www.microids.com/us/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 409
+    },
+    {
+      "name": "MicroProse",
+      "home": "https://www.microprose.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 410
+    },
+    {
+      "name": "Mindscape",
+      "home": "https://www.mindscape.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "l"
+      ],
+      "index": 413
+    },
+    {
+      "name": "Miniclip",
+      "home": "https://www.miniclip.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 414
+    },
+    {
+      "name": "Modern Wolf",
+      "home": "https://modernwolf.net/",
+      "cohort": "other",
+      "signals": [],
+      "index": 419
+    },
+    {
+      "name": "Monster Couch",
+      "home": "https://www.monstercouch.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 422
+    },
+    {
+      "name": "Moonton Games",
+      "home": "https://en.moonton.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 423
+    },
+    {
+      "name": "Movie Games",
+      "home": "https://moviegames.pl/",
+      "cohort": "other",
+      "signals": [],
+      "index": 424
+    },
+    {
+      "name": "nDreams",
+      "home": "https://ndreams.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 438,
+      "review": "Consumer license language on deriving code.",
+      "reference": "https://ndreams.com/wreckin-raccoon-end-user-licensing-agreement/"
+    },
+    {
+      "name": "Nejcraft",
+      "home": "https://nejcraft.cz/",
+      "cohort": "other",
+      "signals": [],
+      "index": 439
+    },
+    {
+      "name": "Nekki Games",
+      "home": "https://nekki.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 440
+    },
+    {
+      "name": "Neon Doctrine",
+      "home": "https://www.neondoctrine.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 441
+    },
+    {
+      "name": "NetherFire Entertainment",
+      "home": "https://www.netherfire.com/en",
+      "cohort": "other",
+      "signals": [],
+      "index": 443
+    },
+    {
+      "name": "Nicalis",
+      "home": "https://www.nicalis.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 448
+    },
+    {
+      "name": "Nickelodeon",
+      "home": "https://www.nick.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 449
+    },
+    {
+      "name": "Nighthawk Interactive",
+      "home": "https://www.nighthawkinteractive.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 452
+    },
+    {
+      "name": "Nintendo",
+      "home": "https://www.nintendo.com/us/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 454
+    },
+    {
+      "name": "No Gravity Games",
+      "home": "https://nogravitygames.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai",
+        "research"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 457
+    },
+    {
+      "name": "No More Robots",
+      "home": "https://nomorerobots.io/",
+      "cohort": "other",
+      "signals": [
+        "route",
+        "limits"
+      ],
+      "index": 458
+    },
+    {
+      "name": "Noodlecake Studios",
+      "home": "https://noodlecake.com/games/",
+      "cohort": "other",
+      "signals": [],
+      "index": 459
+    },
+    {
+      "name": "Nordcurrent",
+      "home": "https://nordcurrent.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 460
+    },
+    {
+      "name": "Nova Games",
+      "home": "https://www.novagames.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 461
+    },
+    {
+      "name": "Ocean Media",
+      "home": "https://oceanmedia.hr/",
+      "cohort": "other",
+      "signals": [],
+      "index": 466
+    },
+    {
+      "name": "Orbital Knight",
+      "home": "https://www.orbitalknight.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 468
+    },
+    {
+      "name": "Outplay Entertainment",
+      "home": "https://outplay.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 469
+    },
+    {
+      "name": "Outright Games",
+      "home": "https://outrightgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 470
+    },
+    {
+      "name": "Overmobile",
+      "home": "https://overmobile.ru/",
+      "cohort": "other",
+      "signals": [],
+      "index": 472
+    },
+    {
+      "name": "P2 Games",
+      "home": "https://www.p2games.co.uk/",
+      "cohort": "other",
+      "signals": [],
+      "index": 473
+    },
+    {
+      "name": "Peaksel",
+      "home": "https://peaksel.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 476
+    },
+    {
+      "name": "Perp Games",
+      "home": "https://perpgames.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 478
+    },
+    {
+      "name": "Pikii",
+      "home": "https://www.pikii.jp/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 481
+    },
+    {
+      "name": "PikPok",
+      "home": "https://pikpok.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 482
+    },
+    {
+      "name": "Pineapple Works",
+      "home": "https://pineapple.works/",
+      "cohort": "other",
+      "signals": [],
+      "index": 483
+    },
+    {
+      "name": "Pixel Toys",
+      "home": "https://www.pixeltoys.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 484
+    },
+    {
+      "name": "Pixelberry Studios",
+      "home": "https://www.pixelberrystudios.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 485
+    },
+    {
+      "name": "Pixmain",
+      "home": "https://www.pixmain.com/",
+      "cohort": "indirect",
+      "signals": [
+        "tools",
+        "research"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 486
+    },
+    {
+      "name": "Pixonic",
+      "home": "https://pixonic.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 487
+    },
+    {
+      "name": "Plarium",
+      "home": "https://plarium.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 488
+    },
+    {
+      "name": "Playcore",
+      "home": "https://play-core.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 491
+    },
+    {
+      "name": "Playdigious",
+      "home": "https://playdigious.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 493
+    },
+    {
+      "name": "PlayQ Games",
+      "home": "https://www.playq.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 496
+    },
+    {
+      "name": "PlayStack",
+      "home": "https://www.playstack.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 498
+    },
+    {
+      "name": "Playstige Interactive",
+      "home": "https://www.playstige.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "research"
+      ],
+      "follow": 0,
+      "topics": [],
+      "index": 499
+    },
+    {
+      "name": "Playtika",
+      "home": "https://www.playtika.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 500,
+      "review": "Corporate disclosure about open-source obligations.",
+      "reference": "https://investors.playtika.com/static-files/0aae7abb-7143-4439-b055-3aec1bc87237#page=57"
+    },
+    {
+      "name": "PlayWay",
+      "home": "https://www.playway.com/",
+      "cohort": "other",
+      "signals": [],
+      "follow": 6,
+      "topics": [],
+      "index": 501
+    },
+    {
+      "name": "PM Studios",
+      "home": "https://www.pm-studios.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 503
+    },
+    {
+      "name": "Pocket Gems",
+      "home": "https://www.pocketgems.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 504
+    },
+    {
+      "name": "Potato Play",
+      "home": "https://www.potatoplay.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 506
+    },
+    {
+      "name": "Pqube",
+      "home": "https://pqube.co.uk/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 507
+    },
+    {
+      "name": "PUBG",
+      "home": "https://www.pubg.com/en/main",
+      "cohort": "other",
+      "signals": [],
+      "index": 510
+    },
+    {
+      "name": "Pujia8 Studio",
+      "home": "https://m.pujia8.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 511
+    },
+    {
+      "name": "Qi Xun",
+      "home": "https://qxplay.cn/",
+      "cohort": "other",
+      "signals": [],
+      "index": 512
+    },
+    {
+      "name": "Quantic Dream",
+      "home": "https://www.quanticdream.com/en",
+      "cohort": "other",
+      "signals": [],
+      "index": 513
+    },
+    {
+      "name": "QubicGames",
+      "home": "https://qubicgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 514
+    },
+    {
+      "name": "Qublix",
+      "home": "https://qublix.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 515
+    },
+    {
+      "name": "Rainy Frog",
+      "home": "https://www.rainyfrog.com/en",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 517
+    },
+    {
+      "name": "Ravenage",
+      "home": "https://ravenage.games/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 519
+    },
+    {
+      "name": "Raw Fury Games",
+      "home": "https://rawfury.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 522
+    },
+    {
+      "name": "RED ART GAMES",
+      "home": "https://www.redartgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 523
+    },
+    {
+      "name": "RedFox Games",
+      "home": "https://www.playredfox.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 525
+    },
+    {
+      "name": "Reef Entertainment",
+      "home": "https://www.reef-entertainment.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 527
+    },
+    {
+      "name": "Reliance Games",
+      "home": "https://www.reliancegames.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 529
+    },
+    {
+      "name": "Riot Games",
+      "home": "https://www.riotgames.com/en",
+      "cohort": "other",
+      "signals": [],
+      "index": 531
+    },
+    {
+      "name": "Ripstone",
+      "home": "https://ripstone.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 533
+    },
+    {
+      "name": "Rogue Games",
+      "home": "https://www.rogue-games.net/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 537
+    },
+    {
+      "name": "RosMedia",
+      "home": "https://123kidsfun.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 539
+    },
+    {
+      "name": "Royal Storm Studio",
+      "home": "https://royalstormstudio.com/",
+      "cohort": "other",
+      "signals": [
+        "research",
+        "route"
+      ],
+      "index": 541
+    },
+    {
+      "name": "SayGames",
+      "home": "https://say.games/",
+      "cohort": "other",
+      "signals": [],
+      "index": 543
+    },
+    {
+      "name": "Scopely",
+      "home": "https://www.scopely.com/en",
+      "cohort": "indirect",
+      "signals": [
+        "tools"
+      ],
+      "follow": 4,
+      "topics": [
+        "s"
+      ],
+      "index": 544
+    },
+    {
+      "name": "Skystone Games",
+      "home": "https://www.skystone.games/",
+      "cohort": "other",
+      "signals": [
+        "limits"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 552,
+      "review": "Consumer restrictions on obtaining source.",
+      "reference": "https://us.skystone.games/mlbb-tos"
+    },
+    {
+      "name": "Slitherine",
+      "home": "https://www.slitherine.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [
+        "l",
+        "s"
+      ],
+      "index": 553
+    },
+    {
+      "name": "SNK Playmore",
+      "home": "https://www.snk-corp.co.jp/us/",
+      "cohort": "direct",
+      "signals": [
+        "licence"
+      ],
+      "follow": 6,
+      "topics": [
+        "l",
+        "s"
+      ],
+      "index": 556
+    },
+    {
+      "name": "SOEDESCO",
+      "home": "https://www.soedesco.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "research"
+      ],
+      "index": 560
+    },
+    {
+      "name": "SOFTGAMES",
+      "home": "https://www.softgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 561
+    },
+    {
+      "name": "Sold Out",
+      "home": "https://fireshinegames.co.uk/",
+      "cohort": "other",
+      "signals": [],
+      "index": 562
+    },
+    {
+      "name": "Sony",
+      "home": "https://www.sonypictures.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 564
+    },
+    {
+      "name": "Spike Chunsoft",
+      "home": "https://www.spike-chunsoft.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 567
+    },
+    {
+      "name": "Square Enix",
+      "home": "https://www.square-enix-games.com/en_US/home",
+      "cohort": "other",
+      "signals": [],
+      "index": 570
+    },
+    {
+      "name": "Star Island Games",
+      "home": "https://starislandgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 571
+    },
+    {
+      "name": "Stick Sports",
+      "home": "https://www.sticksports.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 572,
+      "review": "Terms restrict extraction.",
+      "reference": "https://www.sticksports.com/terms/"
+    },
+    {
+      "name": "Stillfront Group",
+      "home": "https://www.stillfront.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 574
+    },
+    {
+      "name": "Strategy First Inc",
+      "home": "https://www.strategyfirst.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 576
+    },
+    {
+      "name": "Strictly Limited Games",
+      "home": "https://www.strictlylimitedgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 577
+    },
+    {
+      "name": "Sweet Nitro",
+      "home": "https://www.sweetnitro.com/en/",
+      "cohort": "other",
+      "signals": [],
+      "index": 580
+    },
+    {
+      "name": "System 3",
+      "home": "https://system3.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "research"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 581,
+      "review": "Historical porting anecdote on a merchandise listing.",
+      "reference": "https://shop.system3.com/products/international-karate-box-art-mug-s3"
+    },
+    {
+      "name": "T-Bull",
+      "home": "https://t-bull.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 582
+    },
+    {
+      "name": "Tamatem",
+      "home": "https://tamatem.co/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "follow": 5,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 587,
+      "review": "Terms restrict deriving code.",
+      "reference": "https://terms.tamatem.co/"
+    },
+    {
+      "name": "TapNation",
+      "home": "https://www.tap-nation.io/",
+      "cohort": "indirect",
+      "signals": [
+        "archive",
+        "ai",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 588
+    },
+    {
+      "name": "TapNice",
+      "home": "https://tapnice.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 589
+    },
+    {
+      "name": "Tastypill",
+      "home": "https://tastypill.com/",
+      "cohort": "indirect",
+      "signals": [
+        "edition",
+        "tools",
+        "route"
+      ],
+      "follow": 5,
+      "topics": [],
+      "index": 591
+    },
+    {
+      "name": "Team17",
+      "home": "https://www.team17.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 593
+    },
+    {
+      "name": "Telltale",
+      "home": "https://www.telltale.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 594
+    },
+    {
+      "name": "The Fox Software",
+      "home": "https://www.thefoxsoftware.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 598
+    },
+    {
+      "name": "The Hidden Levels",
+      "home": "https://thehiddenlevels.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 599
+    },
+    {
+      "name": "The Quantum Astrophysics Guild",
+      "home": "https://www.qag.io/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 603
+    },
+    {
+      "name": "Those Awesome Guys",
+      "home": "https://thoseawesomeguys.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 605
+    },
+    {
+      "name": "Throwback Entertainment",
+      "home": "https://throwbackentertainment.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 607
+    },
+    {
+      "name": "Thunderful Publishing",
+      "home": "https://thunderfulgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 608
+    },
+    {
+      "name": "tinyBuild Games",
+      "home": "https://www.tinybuild.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 610
+    },
+    {
+      "name": "Toge Productions",
+      "home": "https://www.togeproductions.com/",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [
+        "b"
+      ],
+      "index": 612
+    },
+    {
+      "name": "Tommo",
+      "home": "https://tommo.com/",
+      "cohort": "direct",
+      "signals": [
+        "licence",
+        "route"
+      ],
+      "follow": 5,
+      "topics": [
+        "l"
+      ],
+      "index": 613
+    },
+    {
+      "name": "Top Hat Studios",
+      "home": "https://tophat.studio/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 615
+    },
+    {
+      "name": "TopWare Interactive",
+      "home": "https://www.topware.com/us/index.html",
+      "cohort": "indirect",
+      "signals": [
+        "archive"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 616
+    },
+    {
+      "name": "Tribute Games",
+      "home": "https://tributegames.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 620
+    },
+    {
+      "name": "Tritone",
+      "home": "https://www.tritonegames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 623
+    },
+    {
+      "name": "TT Games",
+      "home": "https://www.ttgames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 627
+    },
+    {
+      "name": "Turbo Chilli",
+      "home": "https://turbochilli.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 628
+    },
+    {
+      "name": "TutoTOONS",
+      "home": "https://tutotoons.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 629
+    },
+    {
+      "name": "Ubisoft",
+      "home": "https://www.ubisoft.com/en-gb",
+      "cohort": "other",
+      "signals": [],
+      "index": 631
+    },
+    {
+      "name": "UFO Interactive Games",
+      "home": "https://www.ufointeractivegames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 633
+    },
+    {
+      "name": "Ukiyo Publishing",
+      "home": "https://www.ukiyo-publishing.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 635
+    },
+    {
+      "name": "Ukuza",
+      "home": "https://www.ukuza.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 636
+    },
+    {
+      "name": "Ultimate Games",
+      "home": "https://ultimate-games.com/",
+      "cohort": "other",
+      "signals": [
+        "art"
+      ],
+      "index": 637
+    },
+    {
+      "name": "Umbrella Games",
+      "home": "https://www.umbrella.wtf/",
+      "cohort": "other",
+      "signals": [],
+      "index": 638
+    },
+    {
+      "name": "Untold Tales",
+      "home": "https://untoldtales.games/",
+      "cohort": "other",
+      "signals": [],
+      "index": 641
+    },
+    {
+      "name": "VGW",
+      "home": "https://www.vgw.co/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "b",
+        "s"
+      ],
+      "index": 647,
+      "review": "Definition of code in terms, with no matching package offer.",
+      "reference": "https://www.vgw.co/wp-content/uploads/2023/03/Terms_Final-2.pdf#page=1"
+    },
+    {
+      "name": "V Publishing",
+      "home": "https://publishvicarious.com/",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "index": 648
+    },
+    {
+      "name": "Voodoo",
+      "home": "https://voodoo.io/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 650
+    },
+    {
+      "name": "VTC Game",
+      "home": "https://vtcgame.vn/vi",
+      "cohort": "other",
+      "signals": [],
+      "index": 651
+    },
+    {
+      "name": "Wales Interactive",
+      "home": "https://www.walesinteractive.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 652
+    },
+    {
+      "name": "Whaleapp",
+      "home": "https://www.whaleapp.com/",
+      "cohort": "other",
+      "signals": [
+        "route"
+      ],
+      "index": 657
+    },
+    {
+      "name": "Whitethorn",
+      "home": "https://whitethorngames.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 661
+    },
+    {
+      "name": "Wild River Games",
+      "home": "https://wildriver.games/en/home/",
+      "cohort": "other",
+      "signals": [],
+      "index": 662
+    },
+    {
+      "name": "Wired Productions",
+      "home": "https://wiredproductions.com/",
+      "cohort": "indirect",
+      "signals": [
+        "tools"
+      ],
+      "follow": 6,
+      "topics": [
+        "l",
+        "s"
+      ],
+      "index": 665
+    },
+    {
+      "name": "Wizards of the Coast",
+      "home": "https://company.wizards.com/en",
+      "cohort": "other",
+      "signals": [],
+      "index": 666
+    },
+    {
+      "name": "wizQ Interactive",
+      "home": "https://www.wizq.com/",
+      "cohort": "other",
+      "signals": [
+        "art",
+        "route"
+      ],
+      "index": 667
+    },
+    {
+      "name": "Xyrality",
+      "home": "https://xyrality.com/",
+      "cohort": "direct",
+      "signals": [
+        "licence"
+      ],
+      "follow": 6,
+      "topics": [
+        "l"
+      ],
+      "index": 669
+    },
+    {
+      "name": "Yodo1",
+      "home": "https://www.yodo1.com/en",
+      "cohort": "direct",
+      "signals": [
+        "licence",
+        "tools",
+        "ai",
+        "route"
+      ],
+      "follow": 6,
+      "topics": [
+        "l"
+      ],
+      "index": 671
+    },
+    {
+      "name": "Yogscast Games",
+      "home": "https://www.yogscast.games/",
+      "cohort": "other",
+      "signals": [],
+      "index": 672
+    },
+    {
+      "name": "Yoozoo Games",
+      "home": "https://www.yoozoo.com/",
+      "cohort": "indirect",
+      "signals": [
+        "ai"
+      ],
+      "follow": 6,
+      "topics": [],
+      "index": 674
+    },
+    {
+      "name": "Ysbryd",
+      "home": "https://www.ysbryd.net/",
+      "cohort": "other",
+      "signals": [],
+      "index": 677
+    },
+    {
+      "name": "ZeniMax Media",
+      "home": "https://www.zenimax.com/en/about",
+      "cohort": "other",
+      "signals": [
+        "research"
+      ],
+      "follow": 6,
+      "topics": [
+        "s"
+      ],
+      "index": 678
+    },
+    {
+      "name": "ZephyrMobile",
+      "home": "https://zephyrmobile.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 679
+    },
+    {
+      "name": "Zynga",
+      "home": "https://www.zynga.com/",
+      "cohort": "other",
+      "signals": [],
+      "index": 686
+    }
+  ],
+  "candidates": [
+    {
+      "org": "The Overbounds S.A.",
+      "alias": "VARSAV Game Studios",
+      "title": "BARKOUR · QUADRIMA",
+      "profile": "AI licensing",
+      "points": [
+        10,
+        0,
+        3,
+        2,
+        0
+      ],
+      "owner": "Łukasz Rosiński",
+      "role": "Management board president, named in the December filing",
+      "via": "Use Protege’s buyer channel for the VARSAV portfolio. Ask for its spatial data team and publisher sign-off from Rosiński.",
+      "link": "prot",
+      "evidence": "The June 2026 framework with Protege covers games and digital assets for AI. The filing singles out canine motion, gameplay, animations and 3D environments. Steam credits VARSAV as publisher. The December filing confirms the new name and board president.",
+      "gap": "The framework required separate deals. At filing time it reported no executed dataset license. No grant of controller source was identified. Confirm which party handles requests after the name change.",
+      "idea": "Price one dog jump in two parts",
+      "ask": "Could you quote a landing animation and the game-side logic that selects it for a private AI evaluation? We could pay for a synchronized, scripted jump and return a test for foot sliding.",
+      "check": "First ask Protege whether a separate source rider can be routed to the publisher. A motion-only quote stays outside the paired acquisition count.",
+      "refs": [
+        [
+          "AI framework · 15 Jun",
+          "https://www.pb.pl/gielda/varsav-game-studios-s-a-zawarcie-umowy-dotyczacej-komercjalizacji-danych-wykorzystywanych-w-rozwoju-sztucznej-inteligencji-9151151"
+        ],
+        [
+          "Company change · 14 Dec",
+          "https://www.pb.pl/gielda/varsav-game-studios-s-a-otrzymanie-zawiadomienia-o-zmianie-udziau-w-ogolnej-liczbie-gosow-w-spoce-9241550"
+        ],
+        [
+          "Publisher credit",
+          "https://store.steampowered.com/app/1920290/Barkour/"
+        ],
+        [
+          "Partner announcement",
+          "https://www.linkedin.com/posts/withprotege_ai-spatialintelligence-physicalai-activity-7480651951026929664-VZ1h"
+        ]
+      ],
+      "viaUrl": "https://withprotege.ai/contact",
+      "priority": 1
+    },
+    {
+      "org": "BeamNG GmbH",
+      "alias": "BeamNG.drive / BeamNG.tech",
+      "title": "Adaptive brake lights",
+      "profile": "AI research product",
+      "points": [
+        6,
+        1,
+        1,
+        1,
+        0
+      ],
+      "owner": "BeamNG.tech Commercial Licensing",
+      "role": "Industry licensing team with a simulation engineer",
+      "via": "Use the BeamNG.tech commercial licensing section. Ask the team to bring in the engineer responsible for vehicle controllers.",
+      "link": "bmg",
+      "evidence": "BeamNG publishes the driving game and sells a research simulator. Its technical materials describe vehicle models, maps and camera ground truth. The architecture separates accessible Lua logic from a closed C++ core. The adaptive brake-light controller is documented.",
+      "gap": "Commercial simulator access does not establish a separate license to copy source or vehicle art. No right to retain model-training inputs was verified.",
+      "idea": "Sponsor a brake-light regression case",
+      "ask": "Could you price a Lua brake-light routine, its matching lamp material and two fixed-camera braking tests for internal AI evaluation? We would return the comparison harness and leave core physics out.",
+      "check": "Verify rights to the specific vehicle mesh and material. Treat simulator-only access as a separate offer, even if useful.",
+      "refs": [
+        [
+          "Simulator",
+          "https://beamng.tech/"
+        ],
+        [
+          "Research use",
+          "https://www.beamng.tech/research/"
+        ],
+        [
+          "Lua boundary",
+          "https://documentation.beamng.com/beamng_tech/architecture/"
+        ],
+        [
+          "Controller",
+          "https://www.documentation.beamng.com/modding/vehicle/vehicle_system/controller/audiovisualsystems/adaptive_brake_lights/"
+        ],
+        [
+          "Game credit",
+          "https://store.steampowered.com/app/284160/__BeamNGdrive/"
+        ]
+      ],
+      "viaUrl": "https://www.beamng.gmbh/contact/",
+      "priority": 2
+    },
+    {
+      "org": "Vojoy Games",
+      "alias": "Vojoy Games Private Limited",
+      "title": "Hanuman · Indian Fighting Game",
+      "profile": "Custom source license",
+      "points": [
+        0,
+        3,
+        3,
+        2,
+        0
+      ],
+      "owner": "Game licensing and studio projects team",
+      "role": "Request the person pricing title-specific source rights",
+      "via": "Use the licensing page’s title inquiry or the studio’s project form. Ask for the Hanuman producer and licensing owner together.",
+      "link": "vct",
+      "evidence": "The studio identifies itself as a mobile publisher. Its licensing page lists Hanuman, offers a source-and-assets license, and specifies that art and rights are confirmed title by title. Business licensing uses separate written terms.",
+      "gap": "Neither availability for this particular title nor AI use is confirmed. Client games and external services may be outside the studio’s authority.",
+      "idea": "Buy the unbranded hit reaction",
+      "ask": "Could you quote one hit-reaction routine and its matching animation on a neutral rig for a private AI test? We could fund the stripped build and leave the characters, branding and commercial SDKs out.",
+      "check": "Request an inventory of studio-authored files and a named rights owner before any build. Keep client-owned content and platform SDKs out.",
+      "refs": [
+        [
+          "License menu",
+          "https://www.vojoygames.com/licensing"
+        ],
+        [
+          "Title",
+          "https://www.vojoygames.com/games/hanuman-fighters.html"
+        ],
+        [
+          "Publisher profile",
+          "https://www.vojoygames.com/press"
+        ],
+        [
+          "Business terms",
+          "https://www.vojoygames.com/terms"
+        ]
+      ],
+      "viaUrl": "https://www.vojoygames.com/contact",
+      "priority": 3
+    },
+    {
+      "org": "Polar Games",
+      "alias": "Browser games and template marketplace",
+      "title": "2048 Pirate Cove",
+      "profile": "Paid project edition",
+      "points": [
+        0,
+        3,
+        3,
+        1,
+        1
+      ],
+      "owner": "Studio licensing and co-development team",
+      "role": "Request the commercial owner of the browser edition",
+      "via": "Select the license-a-game option on the studio page. Reference the exact edition and ask for a custom project quote.",
+      "link": "pol0",
+      "evidence": "The product page lists separate readable source and art, audio and font folders, with a playable demo. Polar describes its code and art customization terms and offers direct co-development.",
+      "gap": "Standard terms restrict sharing standalone source and assets. A data license requires separate, written scope. Confirm ownership of every visual layer and exclude fonts and audio.",
+      "idea": "Turn a reskin into a controlled visual test",
+      "ask": "Could you price one tile-merge script and two original tile skins for internal AI evaluation? We would fund a second skin and return a test showing whether the same board behaves identically across both looks.",
+      "check": "Ask for two named image files, the merge routine and a fixed board seed from one version. Treat the ordinary store price as unrelated to AI rights.",
+      "refs": [
+        [
+          "File inventory",
+          "https://polargames.com.br/marketplace/2048-pirate-cove/"
+        ],
+        [
+          "License limits",
+          "https://polargames.com.br/marketplace/terms/"
+        ],
+        [
+          "Studio offering",
+          "https://polargames.com.br/studio/"
+        ]
+      ],
+      "viaUrl": "https://polargames.com.br/studio/",
+      "priority": 4
+    },
+    {
+      "org": "AceKnight97",
+      "alias": "Self-publisher",
+      "title": "Tutien Path",
+      "profile": "Paid project edition",
+      "points": [
+        0,
+        3,
+        3,
+        1,
+        1
+      ],
+      "owner": "Truong Thanh Triet",
+      "role": "Steam-credited developer, with AceKnight97 listed as publisher",
+      "via": "Use the business inquiry published on the Steam game page. Ask Triet to confirm the contracting entity and whether a new publisher has acquired any rights.",
+      "link": "tsteam",
+      "evidence": "The seller links a paid Unreal project directly to the Early Access game. It names Blueprints, game logic, models and animations and describes updates that follow the game. Steam lists the developer and publisher separately.",
+      "gap": "The listed terms concern building a product and restrict standalone resale. Steam discloses AI-assisted item descriptions. Exclude text, engine internals and any third-party art until provenance is established.",
+      "idea": "Fund a before-and-after patch sample",
+      "ask": "Could you quote the same dodge Blueprint and animation before and after one patch for a private AI evaluation? We could fund the export and return a timing check you can rerun at the next update.",
+      "check": "Verify the seller identity, title ownership, two revision IDs, paired files within each revision and a separate AI evaluation scope.",
+      "refs": [
+        [
+          "Paid project contents",
+          "https://aceknight97.itch.io/tutien-path-full-source-code-and-assets"
+        ],
+        [
+          "Publisher and contact",
+          "https://store.steampowered.com/app/3239330/Tutien_Path/"
+        ]
+      ],
+      "viaUrl": "https://store.steampowered.com/app/3239330/Tutien_Path/",
+      "priority": 5
+    },
+    {
+      "org": "Blender Studio",
+      "alias": "Self-published open project",
+      "title": "DOGWALK · Supporter Pack",
+      "profile": "Paid project edition",
+      "points": [
+        0,
+        3,
+        3,
+        1,
+        1
+      ],
+      "owner": "Fiona Cohen",
+      "role": "DOGWALK producer in the official credits",
+      "via": "Use Blender Studio’s contact page. Ask the production team to route the proposal to Cohen or the current project producer and the licensing lead.",
+      "link": "bstudio",
+      "evidence": "Steam identifies Blender Studio as the publisher. The supporter product includes the editable Godot project and production art. The listing also describes a public Creative Commons release.",
+      "gap": "The paid opportunity may be curation and provenance services. No special AI authorization, exclusivity or willingness to sell rights was verified. Check exceptions for individual contributions.",
+      "idea": "Sponsor a reproducible scene breakdown",
+      "ask": "Would you scope a paid, documented scene from DOGWALK for an internal AI evaluation? We would fund a script-to-art inventory and a reproducible render check, with any public release left to a separate decision.",
+      "check": "Confirm the intended use and component licenses with the studio. Count a service-only engagement separately from a new license.",
+      "refs": [
+        [
+          "Supporter contents",
+          "https://store.steampowered.com/app/3833380/DOGWALK_Supporter_Pack/"
+        ],
+        [
+          "Game publisher",
+          "https://store.steampowered.com/app/3775050-0?l=english"
+        ],
+        [
+          "Production credits",
+          "https://studio.blender.org/projects/dogwalk/pages/credits/"
+        ]
+      ],
+      "viaUrl": "https://studio.blender.org/contact/",
+      "priority": 6
+    },
+    {
+      "org": "DoonDookStudio",
+      "alias": "Browser game developer and licensor",
+      "title": "Free Birds",
+      "profile": "Custom source license",
+      "points": [
+        0,
+        3,
+        1,
+        2,
+        0
+      ],
+      "owner": "Milad Emad",
+      "role": "Co-founder and sales contact on the studio website",
+      "via": "Use the official sales page. Ask Emad for a rights review with the catalog producer before discussing file transfer.",
+      "link": "ddc",
+      "evidence": "The white-label FAQ says editable source and in-house artwork changes can be included by agreement. The studio separately reports acquiring rights to sell and modify code for 41 games. Free Birds is offered through its own store.",
+      "gap": "The acquisition does not establish rights to Free Birds or any third-party art. Standard distribution terms restrict source redistribution. Verify the game and its original artwork individually.",
+      "idea": "Pay for a controlled reskin with one changed variable",
+      "ask": "Could you price two versions of the rope-cutting scene for an internal AI evaluation, with the same shot logic and one changed cage sprite? We would pay for the reskin and return a hit-test comparison.",
+      "check": "Ask for an original title if Free Birds contains material the studio cannot license. No engine license, external plug-ins or redistribution assumed.",
+      "refs": [
+        [
+          "Negotiable source",
+          "https://doondook.studio/white-label-games/"
+        ],
+        [
+          "Rights acquisition",
+          "https://doondook.studio/doondookstudio-acquires-41-html5-games-from-str8face/"
+        ],
+        [
+          "Game mechanics",
+          "https://doondook.studio/game/free-birds-html5-puzzle-game/"
+        ],
+        [
+          "Sales contact",
+          "https://doondook.studio/contact-us"
+        ]
+      ],
+      "viaUrl": "https://doondook.studio/contact-us",
+      "priority": 7
+    },
+    {
+      "org": "Famobi",
+      "alias": "Publisher and HTML5 distributor",
+      "title": "Garden Bloom",
+      "profile": "Custom source license",
+      "points": [
+        0,
+        3,
+        1,
+        2,
+        0
+      ],
+      "owner": "Ilker Aydin",
+      "role": "CEO explicitly listed for licensing inquiries",
+      "via": "Start with the licensing contact on Famobi’s homepage or the shop sales team. Ask for the person who can clear the original developer’s artwork.",
+      "link": "fam2",
+      "evidence": "The licensing FAQ says games are supplied with source files. Multiple versions and full reskins are discussed under extended terms. Garden Bloom is a named match-three title in the shop.",
+      "gap": "A distributor may need the originating studio’s approval. The FAQ does not confirm editable visual layers or AI rights for this specific game.",
+      "idea": "Commission a solvable board and its visual twin",
+      "ask": "Could you quote a fixed Garden Bloom board, its matching code and two cleared tile sets for a private AI evaluation? We would fund a second theme and return tests for moves that should trigger the same cascade.",
+      "check": "Ask the sales team to identify the original developer, the actual framework and which art files can be separated. Decline distribution-only packages.",
+      "refs": [
+        [
+          "Source and reskins",
+          "https://html5games-shop.portals.famobi.com/faq"
+        ],
+        [
+          "Shop listing",
+          "https://html5games-shop.portals.famobi.com/garden-bloom"
+        ],
+        [
+          "CEO licensing route",
+          "https://famobi.com/"
+        ]
+      ],
+      "viaUrl": "https://famobi.com/",
+      "priority": 8
+    },
+    {
+      "org": "Fenris Creations",
+      "alias": "Formerly CCP Games",
+      "title": "EVE Online",
+      "profile": "AI collaboration",
+      "points": [
+        4,
+        0,
+        0,
+        1,
+        0
+      ],
+      "owner": "Partner Relations",
+      "role": "The official licensing and partnerships team",
+      "via": "Use Partner Relations on Fenris’s contact page and request the offline research lead. Avoid player support and creator programs.",
+      "link": "f1",
+      "evidence": "Fenris explains that its Google DeepMind research begins with an offline version of EVE on a local server. The company maintains a separate team for partnerships and IP licensing.",
+      "gap": "This is strong evidence of controlled AI collaboration. There is no public paired-file offer. A relationship with another lab might limit availability. Keep player logs, production accounts and live systems out.",
+      "idea": "Bring the evaluation to the publisher",
+      "ask": "Could you price an in-studio AI evaluation using a small docking routine, a matching ship asset and scripted inputs? Our first request would be supervised access with a results-only report.",
+      "check": "Ask separately whether a clean-room source-and-art license is available. A hosted test alone does not count as acquiring a paired package.",
+      "refs": [
+        [
+          "Research setup",
+          "https://www.eveonline.com/news/view/eve-online-and-ai-research"
+        ],
+        [
+          "Company transition",
+          "https://www.eveonline.com/news/view/a-new-era"
+        ],
+        [
+          "Partner Relations",
+          "https://fenris.com/contact-us"
+        ]
+      ],
+      "viaUrl": "https://fenris.com/contact-us",
+      "priority": 9
+    },
+    {
+      "org": "Catafractum",
+      "alias": "Direct browser publisher",
+      "title": "TileRemix",
+      "profile": "Catalog license",
+      "points": [
+        0,
+        3,
+        1,
+        1,
+        0
+      ],
+      "owner": "Game licensing and custom solutions contact",
+      "role": "Commercial owner of the board-game catalog",
+      "via": "Use the business contact in the licensing page’s custom-solutions section. Ask for the TileRemix engine owner as a technical reviewer.",
+      "link": "cata1",
+      "evidence": "The published standard offer includes source and assets, with customization available. The same site operates TileRemix, a tile game with table rearrangement and run construction.",
+      "gap": "The offer is catalog-wide. The page does not identify original visual files for this title, or permission to use them for AI evaluation. Confirm the legal seller before procurement.",
+      "idea": "Order a library of hard-to-render legal moves",
+      "ask": "Could you quote five legal table rearrangements with the validation code and tile atlas for a private AI evaluation? We would return a visual test showing when the screen and board state disagree.",
+      "check": "Ask first whether TileRemix is included, whether the tile designs and fonts are separable and whether custom rights can cover the evaluation.",
+      "refs": [
+        [
+          "Code and assets",
+          "https://www.catafractum.com/pricing/"
+        ],
+        [
+          "Game rules",
+          "https://www.catafractum.com/games/tileremix/"
+        ],
+        [
+          "Direct catalog",
+          "https://www.catafractum.com/"
+        ]
+      ],
+      "viaUrl": "https://www.catafractum.com/pricing/",
+      "priority": 10
+    }
+  ],
+  "compare": [
+    {
+      "name": "Gameloft",
+      "group": "Directory",
+      "title": "Dragon Mania Legends",
+      "why": "Its licensing team prices IP and asset access. No matching code offer was found. Ask Licensing Out about a studio-prepared animation test if the data scope can be discussed.",
+      "url": "https://www.gameloft.com/licensing-out",
+      "points": [
+        0,
+        0,
+        1,
+        2,
+        0
+      ]
+    },
+    {
+      "name": "Gamers Digital",
+      "group": "Directory",
+      "title": "Jessica’s Cupcake Cafe",
+      "why": "Founder Scott Zerby’s studio invites catalog licensing. A title-specific code and visual file list is missing.",
+      "url": "https://www.gamersdigital.com/",
+      "points": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Absolutist",
+      "group": "Directory",
+      "title": "Web games",
+      "why": "The publisher prices time-limited distribution and customization. A separate AI business link does not show a source or AI data offer.",
+      "url": "https://absolutist.com/game-licensing/",
+      "points": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Ravalmatic",
+      "group": "Targeted",
+      "title": "Candy Fiesta",
+      "why": "Priced source add-on. Separate original visual files and an extended-use license are unclear.",
+      "url": "https://www.ravalmatic.com/buy-html5-games/",
+      "points": [
+        0,
+        3,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "name": "Kiyummi Games",
+      "group": "Targeted",
+      "title": "The Knight of the Golden Rose",
+      "why": "Paid art and Ren’Py source. The public invitation concerns support for source buyers. Verify the publisher entity and a business licensing channel before ranking.",
+      "url": "https://kiyummi.itch.io/the-knight-of-the-golden-rose",
+      "points": null
+    },
+    {
+      "name": "Baziliq Games",
+      "group": "Targeted",
+      "title": "Salt Sun",
+      "why": "Demo and commercial project with art. Private-file terms and AI-assisted inputs. No verified publisher licensing route identified.",
+      "url": "https://baziliqgames.itch.io/salt-sun",
+      "points": null
+    },
+    {
+      "name": "Daniel Rhein Digital Art and Programming",
+      "group": "Targeted",
+      "title": "Primitive Catcher",
+      "why": "Project files offered with a noncommercial notice. Hold.",
+      "url": "https://danielrheingamedev.itch.io/primitiven-faenger",
+      "points": null
+    },
+    {
+      "name": "The End of the Sun Forge",
+      "group": "Targeted",
+      "title": "The End of the Sun",
+      "why": "Express AI use objections. Exclude from the proposed workflow.",
+      "url": "https://www.endofsun.com/ai-and-our-content/",
+      "points": null
+    }
+  ]
+}

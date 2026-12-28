@@ -1,0 +1,1027 @@
+[
+  {
+    "studio": "Catafractum",
+    "game": "Honey Sweeper",
+    "route": "Direct catalog",
+    "person": "Game licensing",
+    "role": "Commercial license inquiries",
+    "contact": "https://www.catafractum.com/pricing/",
+    "kind": "Public contact page",
+    "why": "Catafractum offers code and assets together. A single click in a hex puzzle would let a buyer test whether the code predicts the next visible board.",
+    "ask": "the cell reveal logic, hex tile artwork and ten board states paired with the resulting frames after one click",
+    "risk": "Obtain express permission for private automated tests. Catafractum’s standard play terms prohibit bots.",
+    "sources": [
+      {
+        "label": "Licensing offer and contact",
+        "url": "https://www.catafractum.com/pricing/"
+      },
+      {
+        "label": "Honey Sweeper",
+        "url": "https://catafractum.com/games/honey-sweeper/"
+      },
+      {
+        "label": "Player terms",
+        "url": "https://catafractum.com/terms-of-service/"
+      }
+    ],
+    "tier": 1,
+    "signal": "Code + art offer",
+    "short": "Reveal code, hex art and board states",
+    "barrier": "Allow automated evaluation",
+    "hook": "I saw that your standard package includes source code and assets.",
+    "decision": "Could a private evaluation build support automated tests without interacting with the public game?",
+    "alias": "Honey Sweeper",
+    "source_contact": "https://www.catafractum.com/pricing/",
+    "greeting": "Catafractum team",
+    "bucket": "review",
+    "n": 1,
+    "features": {
+      "catalog": 1.0,
+      "code": 1.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 1.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 97.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by commercial catalog, licensing language, code mentioned.",
+    "matched_titles": [
+      "Honey Sweeper"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Game licensing",
+      "role": "Commercial license inquiries",
+      "contact": "https://www.catafractum.com/pricing/",
+      "source_url": "https://www.catafractum.com/pricing/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Catalog",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Polar Games",
+    "game": "Bobbin Bay",
+    "route": "Direct catalog",
+    "person": "Willian Zarpellon",
+    "role": "Studio developer and licensing contact",
+    "contact": "https://polargames.com.br/marketplace/buy-html5-games/",
+    "kind": "Public contact page",
+    "why": "Polar lists readable source and artwork for a 50-level puzzle. Its file inventory makes it possible to request a single level without buying the entire catalog.",
+    "ask": "one puzzle’s placement code, board layout, patch artwork and paired screenshots for a valid and an invalid move",
+    "risk": "Name the team allowed to view the files and exclude third-party fonts and audio. Standard terms require keeping source private.",
+    "sources": [
+      {
+        "label": "Bobbin Bay file inventory",
+        "url": "https://polargames.com.br/marketplace/bobbin-bay/"
+      },
+      {
+        "label": "License and email",
+        "url": "https://polargames.com.br/marketplace/buy-html5-games/"
+      },
+      {
+        "label": "Studio profile",
+        "url": "https://polargames.com.br/studio/"
+      }
+    ],
+    "tier": 1,
+    "signal": "File inventory",
+    "short": "Placement code, patches and layout",
+    "barrier": "Define private source access",
+    "hook": "Your Bobbin Bay file list shows both readable code and visual assets.",
+    "decision": "Would you consider a private evaluation license for those files, excluding fonts and audio?",
+    "alias": "Bobbin Bay",
+    "source_contact": "https://polargames.com.br/marketplace/buy-html5-games/",
+    "greeting": "Willian",
+    "bucket": "review",
+    "n": 2,
+    "features": {
+      "catalog": 1.0,
+      "code": 1.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 1.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 97.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by commercial catalog, licensing language, code mentioned.",
+    "matched_titles": [
+      "Bobbin Bay"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Willian Zarpellon",
+      "role": "Studio developer and licensing contact",
+      "contact": "https://polargames.com.br/marketplace/buy-html5-games/",
+      "source_url": "https://polargames.com.br/marketplace/buy-html5-games/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Catalog",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Ravalmatic",
+    "game": "Billiard Hustlers",
+    "route": "Direct catalog",
+    "person": "HTML5 game licensing",
+    "role": "Licensing inquiries",
+    "contact": "https://www.ravalmatic.com/contact/",
+    "kind": "Contact form",
+    "why": "Ravalmatic lists a $460 game license and a $360 source option. That $820 reference is useful for opening a discussion about a separate evaluation license.",
+    "ask": "the shot simulation code, table and ball artwork, and ten shot inputs paired with the resulting ball positions and frames",
+    "risk": "Get a written quote covering artwork and AI evaluation. Catalog prices alone leave those permissions open.",
+    "sources": [
+      {
+        "label": "Catalog and source pricing",
+        "url": "https://www.ravalmatic.com/buy-html5-games/"
+      },
+      {
+        "label": "Licensing form",
+        "url": "https://www.ravalmatic.com/contact/"
+      }
+    ],
+    "tier": 1,
+    "signal": "Source add-on",
+    "short": "Shot code, table art and positions",
+    "barrier": "Quote artwork and AI use",
+    "hook": "I saw that Billiard Hustlers has a separate source code option.",
+    "decision": "Could you quote that scope separately from the standard publishing license?",
+    "alias": "Billiard Hustlers",
+    "source_contact": "https://www.ravalmatic.com/contact/",
+    "greeting": "Ravalmatic team",
+    "bucket": "review",
+    "n": 3,
+    "features": {
+      "catalog": 1.0,
+      "code": 1.0,
+      "art": 0.0,
+      "contact": 1.0,
+      "licensing": 1.0,
+      "independent": 0.5,
+      "evidence": 0.6666666666666666
+    },
+    "priority_score": 81.17,
+    "shared_publisher": false,
+    "rationale": "Ranked by commercial catalog, licensing language, code mentioned.",
+    "matched_titles": [
+      "Billiard Hustlers"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "HTML5 game licensing",
+      "role": "Licensing inquiries",
+      "contact": "https://www.ravalmatic.com/contact/",
+      "source_url": "https://www.ravalmatic.com/contact/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Catalog",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Distractionware",
+    "game": "VVVVVV",
+    "route": "Steam",
+    "person": "Terry Cavanagh",
+    "role": "Developer and Steam publisher",
+    "contact": "https://distractionware.com/email/",
+    "kind": "Developer email page",
+    "why": "Cavanagh publishes the code and levels, reserves the graphics and explicitly invites requests for separate licenses. A gravity flip gives a simple, observable test.",
+    "ask": "gravity reversal code for one room, its tile map, matching sprite sheet and two annotated input sequences",
+    "risk": "Confirm the contracting party and negotiate commercial evaluation rights for both code and sprites. Exclude music.",
+    "sources": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/70300/VVVVVV/"
+      },
+      {
+        "label": "Public email page",
+        "url": "https://distractionware.com/email/"
+      },
+      {
+        "label": "Developer contact",
+        "url": "https://distractionware.com/blog/about-me/"
+      },
+      {
+        "label": "Licensing invitation",
+        "url": "https://github.com/TerryCavanagh/VVVVVV/blob/master/LICENSE.md"
+      },
+      {
+        "label": "Studio listing",
+        "url": "https://apps.apple.com/us/app/vvvvvv/id880645949"
+      }
+    ],
+    "tier": 2,
+    "signal": "Custom licenses",
+    "short": "Gravity flip, tile map and sprites",
+    "barrier": "Separate graphics rights",
+    "hook": "I saw your invitation to discuss separate licenses for VVVVVV.",
+    "decision": "Can one agreement cover the room logic and the original sprites?",
+    "alias": "VVVVVV",
+    "source_contact": "https://distractionware.com/email/",
+    "greeting": "Terry",
+    "bucket": "review",
+    "n": 4,
+    "features": {
+      "catalog": 0.0,
+      "code": 1.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 1.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 72.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by licensing language, code mentioned, cited contact route.",
+    "matched_titles": [
+      "VVVVVV"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Terry Cavanagh",
+      "role": "Developer and Steam publisher",
+      "contact": "https://distractionware.com/email/",
+      "source_url": "https://distractionware.com/email/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Steam",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Croteam",
+    "game": "Serious Sam Classic: The First Encounter",
+    "route": "Source release",
+    "person": "Corporate / Licensing",
+    "role": "Corporate licensing inquiries",
+    "contact": "https://www.croteam.com/contact/",
+    "kind": "Public contact page",
+    "why": "Croteam’s public engine includes sample resources. Its documentation identifies the additional game files needed to open the original levels, narrowing the licensing request.",
+    "ask": "one studio-built room with trigger source code, geometry, textures and frames captured before and after the trigger fires",
+    "risk": "Verify rights to the original level and exclude third-party software libraries bundled with the engine.",
+    "sources": [
+      {
+        "label": "Serious Engine repository",
+        "url": "https://github.com/Croteam-official/Serious-Engine"
+      },
+      {
+        "label": "Licensing contact",
+        "url": "https://www.croteam.com/contact/"
+      }
+    ],
+    "tier": 2,
+    "signal": "Licensing desk",
+    "short": "Room trigger, texture and geometry",
+    "barrier": "Separate original level files",
+    "hook": "Your engine documentation distinguishes sample resources from original levels.",
+    "decision": "Who can approve the original room art alongside the trigger logic?",
+    "alias": "Serious Sam Classic",
+    "source_contact": "https://www.croteam.com/contact/",
+    "greeting": "Croteam team",
+    "bucket": "review",
+    "n": 6,
+    "features": {
+      "catalog": 0.0,
+      "code": 1.0,
+      "art": 0.0,
+      "contact": 1.0,
+      "licensing": 1.0,
+      "independent": 0.5,
+      "evidence": 0.6666666666666666
+    },
+    "priority_score": 56.17,
+    "shared_publisher": false,
+    "rationale": "Ranked by licensing language, code mentioned, cited contact route.",
+    "matched_titles": [
+      "Serious Sam Classic: The First Encounter"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Corporate / Licensing",
+      "role": "Corporate licensing inquiries",
+      "contact": "https://www.croteam.com/contact/",
+      "source_url": "https://www.croteam.com/contact/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Other",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Blendo Games",
+    "game": "Quadrilateral Cowboy",
+    "route": "Steam",
+    "person": "Brendon Chung",
+    "role": "Founder, artist and programmer",
+    "contact": "https://www.blendogames.com/qc/faq.htm",
+    "kind": "Public contact page",
+    "why": "The interactive art book pairs prop models with developer commentary and sketches. Chung’s public code release explicitly excludes the game’s artwork.",
+    "ask": "interaction code for one prop, its concept sketch, finished mesh, texture and a developer annotation explaining the design",
+    "risk": "Steam also lists Klei Publishing. Check whether the publishing agreement covers the game and art book separately.",
+    "sources": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/240440/Quadrilateral_Cowboy/"
+      },
+      {
+        "label": "Contact and art book",
+        "url": "https://www.blendogames.com/qc/faq.htm"
+      },
+      {
+        "label": "Founder profile",
+        "url": "https://www.blendogames.com/about.htm"
+      },
+      {
+        "label": "Code and art terms",
+        "url": "https://github.com/blendogames/quadrilateralcowboy"
+      }
+    ],
+    "tier": 3,
+    "signal": "Art book",
+    "short": "Prop code, sketch and final mesh",
+    "barrier": "Check publisher and art book",
+    "hook": "Your interactive art book connects early sketches to finished props.",
+    "decision": "Would the art book or game publisher need to join that agreement?",
+    "alias": "Quadrilateral Cowboy",
+    "source_contact": "https://www.blendogames.com/qc/faq.htm",
+    "greeting": "Brendon",
+    "bucket": "review",
+    "n": 11,
+    "features": {
+      "catalog": 0.0,
+      "code": 1.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 54.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by code mentioned, cited contact route, visual files mentioned.",
+    "matched_titles": [
+      "Quadrilateral Cowboy"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Brendon Chung",
+      "role": "Founder, artist and programmer",
+      "contact": "https://www.blendogames.com/qc/faq.htm",
+      "source_url": "https://www.blendogames.com/qc/faq.htm",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Steam",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Frictional Games",
+    "game": "Amnesia: The Dark Descent",
+    "route": "Steam",
+    "person": "Thomas Grip",
+    "role": "Co-founder",
+    "contact": "https://frictionalgames.com/contact-form/",
+    "kind": "Contact form",
+    "why": "Frictional documented changing a puzzle prop’s texture, size and lighting after testers missed it. That creates a concrete way to test visual reasoning.",
+    "ask": "the hatch puzzle script, blocking prop mesh, texture revisions and paired renders before and after the visibility change",
+    "risk": "Check that earlier prop versions survive and negotiate art permissions separately from the GPL source release.",
+    "sources": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/57300/Amnesia_The_Dark_Descent/"
+      },
+      {
+        "label": "Studio contact",
+        "url": "https://frictionalgames.com/contact-form/"
+      },
+      {
+        "label": "Co-founder",
+        "url": "https://frictionalgames.com/2013-11-thomas-grip-co-founder-creative-director/"
+      },
+      {
+        "label": "Source and ownership",
+        "url": "https://frictionalgames.com/2020-09-amnesia-is-now-open-source/"
+      },
+      {
+        "label": "Puzzle revisions",
+        "url": "https://frictionalgames.com/2010-09-puzzle-tweaking-tale-of-a-wooden-stick/"
+      },
+      {
+        "label": "Build requirements",
+        "url": "https://github.com/FrictionalGames/AmnesiaTheDarkDescent"
+      }
+    ],
+    "tier": 2,
+    "signal": "Design history",
+    "short": "Hatch script, prop and two renders",
+    "barrier": "Locate original prop revisions",
+    "hook": "Your post on how players missed the wooden obstruction in Amnesia gave me an idea for a visual reasoning test.",
+    "decision": "Are the original and revised versions of that prop still available?",
+    "alias": "Amnesia: TDD",
+    "source_contact": "https://frictionalgames.com/contact-form/",
+    "greeting": "Thomas",
+    "bucket": "review",
+    "n": 7,
+    "features": {
+      "catalog": 0.0,
+      "code": 1.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 54.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by code mentioned, cited contact route, visual files mentioned.",
+    "matched_titles": [
+      "Amnesia: The Dark Descent"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Thomas Grip",
+      "role": "Co-founder",
+      "contact": "https://frictionalgames.com/contact-form/",
+      "source_url": "https://frictionalgames.com/contact-form/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Steam",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Wolfire Games",
+    "game": "Overgrowth",
+    "route": "Steam",
+    "person": "David Rosen",
+    "role": "Overgrowth developer",
+    "contact": "https://www.wolfire.com/contact/",
+    "kind": "Public contact page",
+    "why": "Rosen documented how movement controls drive procedural animation. Wolfire publishes the code and explicitly requires written permission to distribute original assets.",
+    "ask": "one movement controller, matching character rig and mesh, and frame sequences for three scripted jumps",
+    "risk": "Obtain written permission for sharing rig and mesh files with the named evaluator. Exclude community mods.",
+    "sources": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/25000/Overgrowth/"
+      },
+      {
+        "label": "Studio contact",
+        "url": "https://www.wolfire.com/contact/"
+      },
+      {
+        "label": "Asset permissions",
+        "url": "https://github.com/WolfireGames/overgrowth"
+      },
+      {
+        "label": "Rosen on animation",
+        "url": "https://www.wolfire.com/blog/2008/11/procedural-animation-redux/"
+      }
+    ],
+    "tier": 2,
+    "signal": "Source release",
+    "short": "Jump controller, rig and frames",
+    "barrier": "Written asset permission",
+    "hook": "I read your write-up on procedural movement in Overgrowth.",
+    "decision": "Can the rig and mesh be licensed with the movement code for this specific use?",
+    "alias": "Overgrowth",
+    "source_contact": "https://www.wolfire.com/contact/",
+    "greeting": "David",
+    "bucket": "review",
+    "n": 8,
+    "features": {
+      "catalog": 0.0,
+      "code": 1.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 54.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by code mentioned, cited contact route, visual files mentioned.",
+    "matched_titles": [
+      "Overgrowth"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "David Rosen",
+      "role": "Overgrowth developer",
+      "contact": "https://www.wolfire.com/contact/",
+      "source_url": "https://www.wolfire.com/contact/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Steam",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Bohemia Interactive",
+    "game": "Arma 2",
+    "route": "Licensed samples",
+    "person": "Business & Licensing",
+    "role": "Commercial licensing inquiries",
+    "contact": "https://www.bohemia.net/en/contacts",
+    "kind": "Public contact page",
+    "why": "Bohemia lists separate animation and data packages with license labels. That gives its licensing team a starting inventory for an Arma 2 pilot.",
+    "ask": "one animated gate with its model, materials, configuration, opening script and paired open and closed frames",
+    "risk": "Confirm which package covers each file and request explicit commercial AI evaluation rights for the whole set.",
+    "sources": [
+      {
+        "label": "Licensed data packages",
+        "url": "https://www.bohemia.net/en/licenses/licensed-data-packages"
+      },
+      {
+        "label": "Licensing contact",
+        "url": "https://www.bohemia.net/en/contacts"
+      }
+    ],
+    "tier": 2,
+    "signal": "Asset inventory",
+    "short": "Gate script, 3D model and frames",
+    "barrier": "Check terms per package",
+    "hook": "Your Arma 2 sample catalog already separates files by license.",
+    "decision": "Can your team isolate a matching script and model under one custom agreement?",
+    "alias": "Arma 2",
+    "source_contact": "https://www.bohemia.net/en/contacts",
+    "greeting": "Bohemia Interactive team",
+    "bucket": "review",
+    "n": 5,
+    "features": {
+      "catalog": 0.0,
+      "code": 0.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 1.0,
+      "independent": 0.5,
+      "evidence": 0.6666666666666666
+    },
+    "priority_score": 54.17,
+    "shared_publisher": false,
+    "rationale": "Ranked by licensing language, cited contact route, visual files mentioned.",
+    "matched_titles": [
+      "Arma 2"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Business & Licensing",
+      "role": "Commercial licensing inquiries",
+      "contact": "https://www.bohemia.net/en/contacts",
+      "source_url": "https://www.bohemia.net/en/contacts",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Other",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Supergiant Games",
+    "game": "Hades",
+    "route": "Epic",
+    "person": "Amir Rao",
+    "role": "Co-founder, design and studio operations",
+    "contact": "https://www.supergiantgames.com/contact/",
+    "kind": "Contact form",
+    "why": "Hades features weapons and powers that vary across runs. One attack can test whether a model predicts hit timing from animation frames.",
+    "ask": "source code for one weapon attack, its animation frames and a timing trace showing when each hit registers",
+    "risk": "Verify that the studio can separate animation and hit detection from engine tools, voice recordings and music.",
+    "sources": [
+      {
+        "label": "Epic Games Store",
+        "url": "https://store.epicgames.com/en-US/p/hades"
+      },
+      {
+        "label": "Contact form",
+        "url": "https://www.supergiantgames.com/contact/"
+      },
+      {
+        "label": "Team roles",
+        "url": "https://www.supergiantgames.com/team/"
+      }
+    ],
+    "tier": 3,
+    "signal": "Animation timing",
+    "short": "Attack code, animation and hit trace",
+    "barrier": "Separate engine and audio",
+    "hook": "I’m curious whether an evaluator could infer hit timing from a single Hades attack.",
+    "decision": "Could a producer separate the timing logic and animation from the rest of the build?",
+    "alias": "Hades",
+    "source_contact": "https://www.supergiantgames.com/contact/",
+    "greeting": "Amir",
+    "bucket": "review",
+    "n": 12,
+    "features": {
+      "catalog": 0.0,
+      "code": 0.0,
+      "art": 1.0,
+      "contact": 1.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 38.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by cited contact route, visual files mentioned, source coverage.",
+    "matched_titles": [
+      "Hades"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Amir Rao",
+      "role": "Co-founder, design and studio operations",
+      "contact": "https://www.supergiantgames.com/contact/",
+      "source_url": "https://www.supergiantgames.com/contact/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Epic",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Innersloth",
+    "game": "Among Us",
+    "route": "Epic",
+    "person": "Forest Willard",
+    "role": "Co-founder, business and programming",
+    "contact": "https://www.innersloth.com/contact/",
+    "kind": "Public contact page",
+    "why": "Crewmates complete discrete tasks. A single task lets evaluators compare the visible interface with the exact rule for success.",
+    "ask": "source code and interface sprites for one crewmate task, plus synthetic examples of successful and failed attempts",
+    "risk": "Confirm the task runs without live servers, player identifiers, chat or crossover cosmetics.",
+    "sources": [
+      {
+        "label": "Epic Games Store",
+        "url": "https://store.epicgames.com/en-US/p/among-us"
+      },
+      {
+        "label": "Business inquiries",
+        "url": "https://www.innersloth.com/contact/"
+      },
+      {
+        "label": "Team roles",
+        "url": "https://www.innersloth.com/inside-innersloth/"
+      },
+      {
+        "label": "Founders",
+        "url": "https://www.innersloth.com/press-kit/"
+      }
+    ],
+    "tier": 2,
+    "signal": "Business desk",
+    "short": "Single task, interface and events",
+    "barrier": "Isolate offline interaction",
+    "hook": "I’m interested in how a single crewmate task communicates success or failure.",
+    "decision": "Can the task be isolated without player data or online services?",
+    "alias": "Among Us",
+    "source_contact": "https://www.innersloth.com/contact/",
+    "greeting": "Forest",
+    "bucket": "review",
+    "n": 9,
+    "features": {
+      "catalog": 0.0,
+      "code": 0.0,
+      "art": 0.0,
+      "contact": 1.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 24.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by cited contact route, source coverage, publisher check.",
+    "matched_titles": [
+      "Among Us"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Forest Willard",
+      "role": "Co-founder, business and programming",
+      "contact": "https://www.innersloth.com/contact/",
+      "source_url": "https://www.innersloth.com/contact/",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Epic",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Wube Software",
+    "game": "Factorio",
+    "route": "Steam",
+    "person": "Wube team",
+    "role": "General inquiries, request business development",
+    "kind": "Public contact page",
+    "contact": "https://www.factorio.com/support/contact",
+    "why": "Wube documents where a robotic arm picks up and deposits objects. A small scene could test whether predicted positions match a recorded transfer.",
+    "ask": "one inserter’s item-transfer function, matching arm sprites and a step-by-step trace of one pickup and drop",
+    "risk": "Check whether Wube can isolate the function from its engine. Exclude third-party mods.",
+    "sources": [
+      {
+        "label": "Steam",
+        "url": "https://store.steampowered.com/app/427520/Factorio/"
+      },
+      {
+        "label": "Studio contact",
+        "url": "https://www.factorio.com/support/contact"
+      },
+      {
+        "label": "Inserter specification",
+        "url": "https://lua-api.factorio.com/latest/prototypes/InserterPrototype.html"
+      },
+      {
+        "label": "Standard terms",
+        "url": "https://factorio.com/terms-of-service"
+      }
+    ],
+    "tier": 3,
+    "signal": "Modding API",
+    "short": "Transfer logic, arm sprites and trace",
+    "barrier": "Can the engine be isolated?",
+    "hook": "Your inserter documentation describes precise pickup and drop positions.",
+    "decision": "Is there a self-contained transfer example you could license?",
+    "alias": "Factorio",
+    "source_contact": "https://www.factorio.com/support/contact",
+    "greeting": "Wube Software team",
+    "bucket": "review",
+    "n": 13,
+    "features": {
+      "catalog": 0.0,
+      "code": 0.0,
+      "art": 0.0,
+      "contact": 1.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 24.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by cited contact route, source coverage, publisher check.",
+    "matched_titles": [
+      "Factorio"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Wube team",
+      "role": "General inquiries, request business development",
+      "contact": "https://www.factorio.com/support/contact",
+      "source_url": "https://www.factorio.com/support/contact",
+      "status": "unverified",
+      "reason": "Cited contact page. Check the form and ask for a licensing decision-maker."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Steam",
+    "missing": [
+      "legal_entity",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact",
+      "sources_permitted"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  },
+  {
+    "studio": "Klei Entertainment",
+    "game": "Griftlands",
+    "route": "Epic",
+    "person": "Jamie Cheng",
+    "role": "Founder",
+    "contact": "",
+    "kind": "Unresolved business route",
+    "why": "Separate negotiation and combat decks let evaluators test whether a model can match card art to effects across two rule systems.",
+    "ask": "effect source code and original art for three negotiation cards and three combat cards, with example turns and expected outcomes",
+    "risk": "Check artist agreements for each card and exclude licensed fonts and localization files.",
+    "sources": [
+      {
+        "label": "Epic Games Store",
+        "url": "https://store.epicgames.com/en-US/p/griftlands"
+      },
+      {
+        "label": "Business inquiries",
+        "url": "https://www.klei.com/contact"
+      },
+      {
+        "label": "Founder",
+        "url": "https://www.klei.com/about"
+      }
+    ],
+    "tier": 2,
+    "signal": "Two rule sets",
+    "short": "Card logic, art and sample turns",
+    "barrier": "Clear individual artists",
+    "hook": "I’m interested in how Griftlands distinguishes negotiation from combat through card art and rules.",
+    "decision": "Could a few cards be cleared with the original illustrators?",
+    "alias": "Griftlands",
+    "source_contact": "https://www.klei.com/contact",
+    "greeting": "Jamie",
+    "bucket": "hold",
+    "n": 10,
+    "features": {
+      "catalog": 0.0,
+      "code": 0.0,
+      "art": 1.0,
+      "contact": 0.0,
+      "licensing": 0.0,
+      "independent": 0.5,
+      "evidence": 1.0
+    },
+    "priority_score": 23.5,
+    "shared_publisher": false,
+    "rationale": "Ranked by visual files mentioned, source coverage, publisher check. Contact needs manual review.",
+    "matched_titles": [
+      "Griftlands"
+    ],
+    "merged_rows": 0,
+    "offer": "one-move-eval-v1",
+    "routing": {
+      "person": "Jamie Cheng",
+      "role": "Founder",
+      "contact": "",
+      "source_url": "https://www.klei.com/contact",
+      "status": "hold",
+      "reason": "Find a contact on a cited, official HTTPS page."
+    },
+    "rights_verified": false,
+    "approved_for_contact": false,
+    "sending_enabled": false,
+    "purchase_enabled": false,
+    "automatic_activation": false,
+    "human_review_only": true,
+    "source_bucket": "Epic",
+    "missing": [
+      "legal_entity",
+      "source_contact",
+      "contact_reviewed",
+      "identity_verified",
+      "do_not_contact"
+    ],
+    "next_action": "Confirm the contracting entity for this title."
+  }
+]

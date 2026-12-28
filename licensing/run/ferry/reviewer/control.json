@@ -1,0 +1,7 @@
+{
+  "frames_sha256": "49f98c6e07bc9c0ef2ad73b77b10d4def5db43a899247820654c0b54f12ec708",
+  "trace": {
+    "event": "RETURN_TO_WEST",
+    "ticks": 60
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "recordings": [
+    {
+      "id": "demo-2",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "How do we know this evaluation adds any value over our current benchmark?"
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "Which bug do your existing benchmark runs miss?"
+        }
+      ]
+    },
+    {
+      "id": "demo-4",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "Without proof of better error detection we cannot justify a pilot."
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "Here is a sample of our game list."
+        }
+      ]
+    },
+    {
+      "id": "demo-6",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "Your input format is incompatible with our evaluation harness."
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "Let me send something over."
+        }
+      ]
+    },
+    {
+      "id": "demo-8",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "We cannot isolate one routine from the rest of our engine."
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "How much do you normally charge?"
+        }
+      ]
+    },
+    {
+      "id": "demo-10",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "We cannot separate the sprite and replay from all those dependencies."
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "Here is how we scoped a single move for the ferry example."
+        }
+      ]
+    },
+    {
+      "id": "demo-12",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "We will not permit AI training on our game assets."
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "The proposal excludes training and onward sharing."
+        }
+      ]
+    },
+    {
+      "id": "demo-14",
+      "utterances": [
+        {
+          "speaker_id": "1",
+          "start_time": 0,
+          "utterance": "Is price a concern for you?"
+        },
+        {
+          "speaker_id": "2",
+          "start_time": 5,
+          "utterance": "A third-party artist owns the sprites and we lack permission to license them."
+        },
+        {
+          "speaker_id": "1",
+          "start_time": 10,
+          "utterance": "When would you like to meet again?"
+        }
+      ]
+    }
+  ]
+}

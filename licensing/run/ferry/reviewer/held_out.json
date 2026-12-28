@@ -1,0 +1,35 @@
+{
+  "alternate": {
+    "left": 3,
+    "rows": [
+      ".......CCCC..................................................",
+      ".......CCCC..................................................",
+      ".....CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC...........",
+      "...HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH.......",
+      "....HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH........",
+      ".....HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH........."
+    ]
+  },
+  "narrow": {
+    "left": 4,
+    "rows": [
+      "........CCCC.......................................................",
+      "........CCCC.......................................................",
+      "......CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC......................",
+      "....HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH..................",
+      ".....HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH...................",
+      "......HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH...................."
+    ]
+  },
+  "wide": {
+    "left": 4,
+    "rows": [
+      "........CCCC.......................................................",
+      "........CCCC.......................................................",
+      "......CCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC...........",
+      "....HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH.......",
+      ".....HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH........",
+      "......HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH........."
+    ]
+  }
+}

@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Evidence lab · Studio Scout</title>
+<style>
+:root{--green:#113e35;--lime:#c7f497;--paper:#f6f7ef;--line:#d2ddcf;--white:#fffefa;--dim:#526c61;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--red:#9e411c}
+*{box-sizing:border-box}body{margin:0;color:var(--green);background:var(--paper);font:15px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main,footer{max-width:1100px;width:93%;margin:auto}
+header,.row,.brand,.mark,nav,.actions,footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid var(--line)}.brand{font-size:20px;font-weight:700;letter-spacing:-.7px}
+.mark{gap:3px;background:var(--green);padding:0 9px;border-radius:9px;height:36px}.mark b{width:3px;height:9px;background:var(--lime)}
+.mark b:nth-child(2){height:16px}.mark b:nth-child(3){height:21px}.mark b:nth-child(4){height:13px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(38px,5vw,56px);line-height:1.1;letter-spacing:-2px;margin:26px 0 9px}
+h2{font-size:22px;letter-spacing:-.65px;line-height:1.25}h3{font-size:17px}
+p{color:var(--dim)}small,.tag,footer,th{font:600 11px/1.5 var(--mono);letter-spacing:.85px;text-transform:uppercase;color:var(--dim)}
+.tag{display:inline-block;padding:6px 10px;color:#7b460e;background:#ffe9ca;border-radius:6px}
+nav{justify-content:start;margin:22px 0 19px;gap:5px;border-bottom:1px solid var(--line);padding-bottom:14px}
+button,select,input{color:inherit;font:inherit;font-weight:600;font-size:14px;border:1px solid var(--line);border-radius:9px;background:var(--white);padding:9px 14px}
+button,select{cursor:pointer}button:hover{border-color:var(--green)}button[aria-pressed=true],.primary{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #dc7516;outline-offset:3px}button:disabled{cursor:default;opacity:.6}
+.grid{display:grid;grid-template-columns:1fr 1.45fr;gap:14px;margin:15px 0}.even{grid-template-columns:1fr 1fr}
+article,details{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:23px;min-width:0}
+.hero{background:var(--green);color:white;border-color:var(--green);display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.hero small,.hero strong{color:var(--lime)}.hero p{color:#d1e1d9}.hero strong{font-size:clamp(45px,6vw,70px);line-height:1;letter-spacing:-2.4px;display:block;margin-bottom:8px}
+.hero h3{font-weight:500}.plot{display:grid;gap:10px;margin:20px 0 12px}.bar{display:grid;grid-template-columns:134px 1fr 50px;gap:9px;align-items:center}
+.bar span{font-size:14px;font-weight:550}.bar b{text-align:right;font:600 13px var(--mono)}.track{height:13px;border-radius:4px;background:#ecf1e8;overflow:hidden}.track i{height:100%;display:block;background:#94b4a4}
+.bar:last-child .track i{background:#117253}.small{font-size:13px;margin-top:10px}.lead{font-size:16px}
+.pills{display:flex;gap:4px;flex-wrap:wrap}.pills button{font-size:13px;padding:7px 10px}
+#sweep .bar{grid-template-columns:60px 1fr 48px}#sweep .track i{background:#508970}
+#sweep .bar.top .track i{background:#14654c}#sweep .bar.top span{font-weight:750}
+table{width:100%;text-align:right;font-variant-numeric:tabular-nums;border-collapse:collapse;margin:11px 0}
+th,td{padding:8px 4px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}td{font-size:14px}
+details{padding:16px 22px}summary{cursor:pointer;font-weight:600}details p{margin-top:10px}
+footer{padding:22px 0 35px;letter-spacing:.2px}.actions{justify-content:start;margin:18px 0}
+.cardlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.cardlist article{padding:18px 20px}.cardlist h3{text-transform:capitalize}.cardlist p{margin-top:9px}
+.cardlist b{font:600 12px var(--mono);color:var(--dim)}.cardlist span{display:inline-block;margin:3px 5px 0 0;padding:4px 8px;background:#eef3e8;border-radius:6px;font-size:13px}
+input{flex:1;font-weight:400;min-width:150px}
+#steps{margin-top:19px;display:grid;gap:13px}#steps div{padding:14px 15px;background:#eef3e8;border-radius:9px;display:flex;justify-content:space-between;gap:9px}
+#steps div.open{color:white;background:var(--green)}#steps span{font-size:13px}
+#prompt{white-space:pre-line;margin:16px 0;padding:18px;background:#f1f5eb;border-radius:10px;color:var(--green)}
+.red{color:var(--red)}[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.cardlist{grid-template-columns:1fr}nav{gap:5px}nav button{padding:8px 9px}article{padding:19px}}
+@media(max-width:480px){header{padding:12px 0}.tag{font-size:10px}nav button{font-size:13px;padding:8px 7px}
+.bar{grid-template-columns:114px 1fr 44px}.bar span{font-size:13px}.row select{max-width:100%}#steps div{font-size:13px}th{font-size:10px}td{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></span>Studio Scout</div><span class="tag">Offline · No sending</span></header>
+<main>
+<h1>Evidence lab</h1>
+<p class="lead">Test the signal, inspect the outcome and keep the final decision with a person.</p>
+<nav aria-label="Lab sections">
+<button data-panel="results">RL experiment</button>
+<button data-panel="library">Evidence map</button>
+<button data-panel="human">Review desk</button>
+</nav>
+<section id="results">
+<div class="row"><h2>Accepted licenses</h2><select id="world" aria-label="Synthetic market">
+<option value="mixed">Mixed market</option><option value="unrelated">Unrelated signals</option><option value="reversed">Market reversal</option><option value="sparse">Sparse replies</option>
+</select></div>
+<div class="grid" aria-live="polite">
+<article class="hero"><small>Synthetic · Learned vs standard</small><div><strong id="delta"></strong><h3 id="rates"></h3></div><p id="story"></p><p class="small" id="replications"></p></article>
+<article><div class="row"><h2>Held-out opportunities</h2><small id="slots"></small></div>
+<div class="plot" id="comparison"></div><p class="small" id="width"></p><p class="small" id="stages"></p></article>
+</div>
+<div class="grid even">
+<article><div class="row"><h2>Signal weight</h2><div class="pills"><button id="evidence">Evidence</button><button id="targeting">Targeting</button></div></div>
+<div class="plot" id="sweep"></div><p class="small">Accepted packages with the other weight fixed at 45%, a specific question and question-first coaching. The tallest bar is descriptive. Test outcomes never select a policy.</p></article>
+<article><h2>What did each agent add?</h2><table><thead><tr><th>Agent</th><th>Without</th><th>Difference</th></tr></thead><tbody id="effects"></tbody></table>
+<p class="small">Replace one learned choice with its baseline and keep the other three. Interactions mean these differences need not add up.</p></article>
+</div>
+<details><summary>Training, controls and a second test after reversal</summary>
+<p id="training"></p><p id="shift"></p><p>Each topic has a different assumed link between signals and readiness. The mixed environment also assumes different preferences about questions and examples. Stress tests weaken or reverse those links. These are fictional outcomes, with no estimated real conversion rate.</p></details>
+</section>
+<section id="library" hidden>
+<div class="row"><h2>Evidence map</h2><span class="tag" id="count"></span></div>
+<p id="audit" style="margin-top:10px"></p>
+<p class="small">Only existing local source labels were scanned. A mention is a research clue. The new ranking component uses reviewed pages at most 90 days old. Two descriptions on one page count once.</p>
+<div class="actions"><input type="search" id="search" aria-label="Search signal names" placeholder="Find a phrase, such as input log"><select id="filter" aria-label="Objection topic"><option value="">All topics</option></select></div>
+<small id="matched"></small><div class="cardlist" id="signals"></div>
+</section>
+<section id="human" hidden>
+<div class="row"><h2>Manual review rehearsal</h2><button id="reset">Restart</button></div>
+<p class="small">Fictional example only. These buttons change this tab in memory. They cannot approve operator records, contact anyone or move money.</p>
+<div class="grid">
+<article><small>Human decisions</small><div id="steps"></div><p class="small">A revision or rejection stops the rehearsal. Start again to try another path.</p></article>
+<article aria-live="polite"><small id="stage"></small><h2 id="reviewTitle"></h2><p id="prompt"></p><p id="check"></p>
+<div class="actions" id="decisions"><button class="primary" id="approve">Approve example</button><button id="revise">Request changes</button><button id="reject" class="red">Reject</button></div></article></div>
+<details><summary>How the operator workflow differs</summary><p>Use the local checkpoint command on an operator case. Examine the review packet and source documents. Each decision requires the exact current fingerprint and a reviewer reference. An approval documents a human decision only. Email delivery, agreement execution, legal clearance, technical verification and payment remain external human actions.</p></details>
+</section>
+</main><footer><span>Local research · No purchases or exports</span><span>Simulation data never enters operator learning</span></footer>
+<script id="report" type="application/json">__RL_DATA__</script>
+<script>
+const $=id=>document.getElementById(id), put=(id,x)=>$(id).textContent=x;
+const d=JSON.parse($('report').textContent),num=n=>n.toLocaleString('en-US'),signed=n=>(n>0?'+':'')+num(n);
+const add=(parent,tag,t='',cls='')=>{const e=document.createElement(tag);e.textContent=t;e.className=cls;parent.append(e);return e};
+const tabs=[...document.querySelectorAll('nav button')];
+function tab(key){for(const t of tabs){const on=t.dataset.panel===key;t.setAttribute('aria-pressed',on);$(t.dataset.panel).hidden=!on}}
+for(const t of tabs)t.onclick=()=>tab(t.dataset.panel);
+const stories={mixed:'The reliability of evidence varies by objection. The policy can learn different choices for each topic.',unrelated:'When the signals stop predicting readiness, extra weight can displace stronger baseline candidates.',reversed:'The old signals now point in the wrong direction. A previously useful policy can hurt acquisition.',sparse:'40% of replies are missing in expectation. Missing observations earn no learning credit.'};
+function bars(id,values,limit,best=false){
+ const parent=$(id);parent.replaceChildren();const top=Math.max(...values.map(x=>x[1]));
+ for(const [name,n] of values){const row=add(parent,'div','','bar'+(best&&n===top?' top':''));add(row,'span',name);
+ const outer=add(row,'div','','track');add(outer,'i').style.width=(100*n/Math.max(1,limit))+'%';add(row,'b',num(n))}
+}
+let weight='evidence';
+function render(){
+ const name=$('world').value,r=d.worlds[name],t=r.totals,n=t.standard.slots,l=t.learned,change=l.accepted-t.standard.accepted;
+ const pct=x=>(100*x/n).toFixed(2)+'%';
+ put('delta',signed(change));$('delta').style.color=change<0?'#ffbe9f':'var(--lime)';
+ put('rates',pct(t.standard.accepted)+' → '+pct(l.accepted)+' accepted');
+ put('story',stories[name]);put('replications',r.wins+' wins · '+r.ties+' ties · '+r.losses+' losses across '+d.seeds+' seeds');
+ put('slots',num(n)+' per policy');
+ const series=[['Standard',t.standard.accepted],['Narrow · 45%',t.matched_narrow.accepted],['Expanded · 45%',t.wide.accepted],['Learned policy',l.accepted]];
+ bars('comparison',series,Math.max(...series.map(x=>x[1]))*1.05);
+ put('width','Widening the vocabulary at the same evidence weight changed acceptances by '+signed(t.wide.accepted-t.matched_narrow.accepted)+'.');
+ put('stages','Learned policy  ·  '+num(l.quoted)+' qualified quotes  /  '+num(l.signed)+' signed  /  '+num(l.accepted)+' accepted.');
+ const sweep=['base','light','medium','strong'].map((w,i)=>[['0%','20%','45%','70%'][i],t[weight+'_'+w].accepted]);
+ bars('sweep',sweep,Math.max(...sweep.map(x=>x[1]))*1.05,true);
+ for(const key of ['targeting','evidence'])$(key).setAttribute('aria-pressed',weight===key);
+ $('effects').replaceChildren();
+ for(const [agent,title] of Object.entries({targeting:'Targeting',evidence:'Evidence',approach:'Opening question',coach:'Call coach'})){
+   const value=t['without_'+agent].accepted,tr=add($('effects'),'tr');add(tr,'td',title);add(tr,'td',num(value));add(tr,'td',signed(l.accepted-value),value>l.accepted?'red':'')
+ }
+}
+for(const key of ['targeting','evidence'])$(key).onclick=()=>{weight=key;render()};
+$('world').onchange=render;
+put('training',num(d.cycles*d.batch*d.seeds)+' fictional opportunities across '+d.seeds+' seeds. '+num(d.observed)+' produced mature training labels. Each agent estimates the return for its own choice using a shared terminal reward delayed by two logical cycles. Missing responses, withheld approvals and pending reviews are skipped.');
+const later=d.followup.totals;
+put('shift','On a fresh cohort after reversal, stale guidance reached '+num(later.learned.accepted)+' acceptances, the standard policy reached '+num(later.standard.accepted)+' and retraining on separate recent examples reached '+num(later.refreshed.accepted)+'.');
+const a=d.signals,groups=a.families;
+put('count',groups.length+' families · '+new Set(groups.flatMap(f=>f.aliases)).size+' phrases');
+put('audit',num(a.records)+' existing records · '+num(a.pages)+' eligible pages · '+groups.filter(f=>f.records>0).length+' families matched · '+groups.filter(f=>f.fresh>0).length+' with current evidence.');
+for(const topic of new Set(groups.map(f=>f.topic)))add($('filter'),'option',topic).value=topic;
+function library(){
+ const filtered=groups.filter(g=>(!$('filter').value||g.topic===$('filter').value)&&[g.family,g.topic,...g.aliases].join(' ').includes($('search').value.trim().toLowerCase()));
+ put('matched',filtered.length+' families shown');$('signals').replaceChildren();
+ for(const g of filtered){const el=add($('signals'),'article'),top=add(el,'div','','row');add(top,'small',g.topic);
+ add(top,'b',g.records+' matched · '+g.fresh+' current');add(el,'h3',g.family);const p=add(el,'p');for(const a of g.aliases)add(p,'span',a)}
+}
+$('filter').onchange=library;$('search').oninput=library;
+const tasks=[
+ ['Outreach','Review the exact draft','Fictional recipient · Partner 01\nSubject · A paid docking pilot\n\nCould a bug ticket identify the input and expected frame without files? The proposed pilot would cover one docking routine and its matching sprite for 90 days of internal evaluation only. No training or onward sharing.','Check the recipient, permission, evidence, message and scope. Approval cannot send email.'],
+ ['Terms','Review the qualified quote','Assume a human handled delivery. A fictional partner quoted separate preparation and license fees for the same build. The inventory lists a routine, sprite, layout and replay.','Verify the entity, exclusions, commercial terms and requested use before a person considers a signature.'],
+ ['Final outcome','Review the delivered package','Assume a human verified the executed agreement, file schedule and matching build. A separate technical review confirmed that the replay reproduced the expected frame.','Check the independent legal and technical records. Only a reviewed acceptance can count as success.']
+];
+let step=0,stop='';
+function desk(){
+ $('steps').replaceChildren();
+ tasks.forEach(([name],i)=>{const el=add($('steps'),'div','',i===step?'open':'');add(el,'b',name);add(el,'span',i<step?'Reviewed':i===step?(stop||'Pending'):'Locked')});
+ const finished=step===tasks.length;
+ put('stage',finished?'Rehearsal complete':'Step '+(step+1)+' of 3');
+ put('reviewTitle',finished?'Example recorded':stop||tasks[step][1]);
+ put('prompt',finished?'One simulated acceptance. No email, signature, transfer or payment occurred.':tasks[step][2]);
+ put('check',finished?'No operator state was changed.':stop?'No further steps are available for this example.':tasks[step][3]);
+ $('decisions').hidden=finished||!!stop
+}
+$('approve').onclick=()=>{step++;desk()};$('reject').onclick=()=>{stop='Rejected';desk()};$('revise').onclick=()=>{stop='Revision requested';desk()};$('reset').onclick=()=>{step=0;stop='';desk()};
+tab('results');render();library();desk()
+</script>
+</body></html>

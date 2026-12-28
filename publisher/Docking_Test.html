@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Night Ferry · Visual regression test</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f7ef;--ink:#143c34;--line:#cdd9cc;--muted:#4e685e;--dark:#103b35;--leaf:#dbf69c;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,main,footer{margin:auto;width:min(94%,1000px)}
+header,footer,.bar,.controls,.legend{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+header{height:68px;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:9px;align-items:center;font-size:20px;font-weight:700;letter-spacing:-.8px}
+small,.flag{font:600 11px/1.5 var(--mono);letter-spacing:1px;text-transform:uppercase;color:#126049}
+.flag{padding:5px 10px;background:#e4efda;border-radius:5px}
+.intro{margin:30px 0 22px}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(32px,4vw,52px);letter-spacing:-.038em;line-height:1.08;margin:8px 0 12px}
+h2{font-size:21px;letter-spacing:-.7px}
+p{color:var(--muted);max-width:790px}
+.scenes,.inspect{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+figure{border-radius:14px;background:#13323a;overflow:hidden;color:white}
+figcaption{padding:12px 17px}
+figcaption b{letter-spacing:-.25px}
+figcaption output{font:600 13px var(--mono);color:#ffb596}
+figcaption output.pass{color:var(--leaf)}
+canvas{display:block;width:100%;image-rendering:pixelated;aspect-ratio:2.55}
+button,summary{cursor:pointer;font:inherit;color:inherit}
+button{background:none;border:0;font-size:14px;font-weight:600;border-radius:8px;padding:9px 15px}
+button:focus-visible,summary:focus-visible{outline:3px solid #df7917;outline-offset:3px}
+button:hover{background:#e3eede}
+button[aria-pressed=true]{background:var(--ink);color:white}
+.controls{padding:16px 0 23px}
+.switch{display:flex;padding:3px;gap:3px;border:1px solid var(--line);background:#fffef8;border-radius:11px}
+#play{background:var(--leaf);border:1px solid #b5d684;min-width:136px}
+#play:hover{background:#e8ffc5}
+#play:before{content:"▶";margin-right:8px;font-size:11px}
+.legend{border-top:1px solid var(--line);padding:22px 0 12px}
+#score{font:600 13px var(--mono)}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 13px;border-bottom:1px solid var(--line)}
+th:first-child{text-align:left}
+thead th{font-size:12px;color:var(--muted);font-weight:600}
+tbody th{padding:0}
+tbody tr.chosen{background:#e6eddb}
+tbody button{text-align:left;width:100%;padding:11px 13px}
+tbody button:before{content:"○";margin-right:10px}
+tbody button[aria-current=true]:before{content:"●"}
+td{color:#9b3b25}
+td.pass{color:#16604c;font-weight:600}
+#lesson{margin:15px 0 20px;font-size:15px}
+details{border:1px solid var(--line);border-radius:10px;background:#fffef9;overflow:hidden}
+summary{font-weight:600;padding:14px 18px}
+.inspect{padding:0 18px 14px}
+pre{margin:8px 0 0;color:#16453b;font:13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere}
+details p{max-width:none;margin:0 18px 18px;font-size:14px}
+footer{font-size:13px;color:var(--muted);padding:20px 0 32px}
+@media(max-width:680px){
+  header,main,footer{width:92%}header{height:60px}.brand{font-size:17px}.flag{letter-spacing:.25px;font-size:10px}
+  .intro{margin:22px 0 17px}.intro p{font-size:15px}
+  .scenes,.inspect{grid-template-columns:minmax(0,1fr);gap:10px}
+  figcaption{padding:9px 13px;font-size:14px}figcaption output{font-size:12px}
+  .legend{gap:4px}.controls{gap:10px;padding:12px 0 18px}
+  .switch{flex:1}.switch button,#play{flex:1;min-width:0;padding:9px 8px;white-space:nowrap;font-size:13px}
+  th,td,tbody button{padding:10px 5px;font-size:12px}tbody button:before{margin-right:4px}
+  thead th{font-size:11px}footer{gap:6px}
+}
+</style>
+</head>
+<body>
+<header>
+  <span class="brand"><svg aria-hidden="true" width="26" height="28" viewBox="0 0 32 34"><path fill="#94bb49" d="m16 1 16 8-16 8L0 9z"/><path fill="#388460" d="m0 13 16 8 16-8v5l-16 8-16-8z"/><path fill="#103e35" d="m0 22 16 8 16-8v4l-16 8-16-8z"/></svg>Studio Scout</span>
+  <span class="flag">Synthetic example</span>
+</header>
+<main>
+  <div class="intro">
+    <small>Night Ferry &nbsp; / &nbsp; Visual regression test &nbsp; 01</small>
+    <h1>Why does the ferry stop short?</h1>
+    <p>A new art export adds four transparent pixels to the bow. The game reports a successful landing, but a gap remains. Fix the docking code without changing the art, the pier or the arrival time.</p>
+  </div>
+  <div class="scenes">
+    <figure>
+      <figcaption class="bar"><b>Original code</b><output id="before"></output></figcaption>
+      <canvas id="sceneA" width="153" height="60" role="img" aria-label="Original docking position"></canvas>
+    </figure>
+    <figure>
+      <figcaption class="bar"><b id="patchName">Use the visible bow</b><output id="after"></output></figcaption>
+      <canvas id="sceneB" width="153" height="60" role="img" aria-label="Patched docking position"></canvas>
+    </figure>
+  </div>
+  <div class="controls">
+    <div class="switch" role="group" aria-label="Choose a repair">
+      <button id="quick" aria-pressed="false">Shift +4 px</button>
+      <button id="fix" aria-pressed="true">Use bow</button>
+    </div>
+    <button id="play">Replay</button>
+  </div>
+  <div class="legend"><h2>Test all three exports</h2><span role="status" id="score"></span></div>
+  <table aria-label="Synthetic docking checks by sprite export">
+    <thead><tr><th>Choose an export</th><th>Original</th><th>Shift +4 px</th><th>Use bow</th></tr></thead>
+    <tbody id="cases"></tbody>
+  </table>
+  <p id="lesson">The four-pixel patch passes the reported case and breaks the original one. The last fix measures the visible bow for each export. Select any row to inspect it.</p>
+  <details>
+    <summary>Inspect the code, art and replay for this case</summary>
+    <div class="inspect">
+      <div><small>Placement code</small><pre id="source"></pre></div>
+      <div><small>One build · Docking v1</small><pre id="trace"></pre></div>
+    </div>
+    <p>Each run starts at x = 4. At tick 60 the last opaque bow pixel must meet the pier. The test uses the artist’s original 51-pixel hull width to check the repair independently. The repair itself reads the pixel transparency in each exported frame. A scored evaluation would keep the reference answer and additional cases private.</p>
+  </details>
+</main>
+<footer><span>Original fictional task · Local playback only</span><span>These checks compare three rules. No model was scored.</span></footer>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const layout = {pier:113, start:4, ticks:60, water:46};
+function box(g,x,y,w,h,color){g.fillStyle=color;g.fillRect(x,y,w,h)}
+
+// The compact Night Ferry sprite is redrawn from local primitives, without scenery.
+function frame(left,right) {
+  const pic=document.createElement("canvas");
+  pic.width=left+51+right;
+  pic.height=25;
+  const g=pic.getContext("2d",{willReadFrequently:true});
+  const dark="#162237",red="#f2683c",gold="#ffecac";
+  function tile(x,y,w,h,ink){box(g,left+x,y,w,h,ink)}
+  tile(0,17,51,3,dark);tile(2,20,47,4,dark);tile(5,24,40,1,dark);
+  tile(2,18,46,1,gold);tile(3,20,43,3,red);tile(4,23,41,1,"#9f3631");
+  tile(8,9,34,8,dark);tile(9,10,32,7,gold);tile(6,8,38,2,red);
+  for(let x=11;x<39;x+=6){
+    tile(x,11,4,5,dark);tile(x,11,3,4,"#ffae3c");tile(x,11,3,2,"#ffef90");
+  }
+  tile(12,3,6,5,red);tile(12,3,6,2,dark);
+  tile(28,3,11,5,gold);tile(29,4,5,3,"#3a5a66");tile(35,4,3,3,"#3a5a66");
+  tile(27,2,13,1,dark);tile(23,0,1,8,dark);tile(18,0,5,3,red);
+  tile(45,15,2,2,"#fffba2");tile(11,19,4,4,dark);tile(34,19,4,4,dark);
+  const pixels=g.getImageData(0,0,pic.width,pic.height).data;
+  return {pic,width:pic.width,bow:bowEdge(pixels,pic.width),left,right};
+}
+function bowEdge(rgba, width) {
+  let edge = 0;
+  for (let i=3; i<rgba.length; i+=4) {
+    if (rgba[i] === 0) continue;
+    const x = Math.floor(i/4) % width;
+    edge = Math.max(edge, x+1);
+  }
+  return edge;
+}
+function original(pier, art) {
+  return pier - art.width;
+}
+function shortcut(pier, art) {
+  return pier - art.width + 4;
+}
+function corrected(pier, art) {
+  return pier - art.bow;
+}
+const art=[frame(0,0),frame(0,4),frame(3,7)];
+const names=["Original · 0 px","Reported · 4 px","Alternate · 7 px"];
+const rules=[original,shortcut,corrected];
+function replay(a,rule){
+  const end=rule(layout.pier,a);
+  const path=Array.from({length:layout.ticks+1},(_,tick)=>{
+    const t=tick/layout.ticks;
+    return Math.floor(layout.start+(end-layout.start)*t*t*(3-2*t));
+  });
+  // The artist's original hull width is separate from the measured alpha bound.
+  const gap=layout.pier-(path[layout.ticks]+a.left+51);
+  return {gap,path};
+}
+const runs=art.map(a=>rules.map(rule=>replay(a,rule)));
+function label(gap){return gap===0?"Flush":Math.abs(gap)+(gap>0?" px short":" px over")}
+
+function landscape(g){
+  const sky=g.createLinearGradient(0,0,0,36);
+  ["#26365a","#916381","#ffc080"].forEach((color,i)=>sky.addColorStop(i/2,color));
+  box(g,0,0,153,38,sky);
+  for(let i=0;i<29;i++)box(g,(i*47)%153,(i*7)%17,1,1,"#ffecc2");
+  for(let y=-6;y<=6;y++){
+    const w=Math.floor(Math.sqrt(36-y*y));
+    box(g,35-w,14+y,w*2+1,1,"#ffe7ab");
+  }
+  for(const x of [12,59,95]){
+    box(g,x,18,19,1,"#e99e89");box(g,x+4,17,10,1,"#d38a86");
+  }
+  for(let i=0;i<153;i++){
+    const h=Math.round(Math.sin(i/13)*4+Math.cos(i/6)*2);
+    box(g,i,25+h,1,15,"#585078");
+    box(g,i,33+Math.round(Math.sin(i/9)*3)-(i%4===0?2:0),1,8,"#183b50");
+  }
+  const pool=g.createLinearGradient(0,36,0,60);
+  pool.addColorStop(0,"#639395");pool.addColorStop(1,"#123e55");
+  box(g,0,36,153,24,pool);
+  for(let i=0;i<110;i++)box(g,(i*43)%153,36+(i*17)%24,2+i%6,1,i%3?"#b3ebe836":"#10264545");
+  for(let i=0;i<12;i++)box(g,31+(i*7)%11,36+i*2,i%5+2,1,"#ffcf8ac7");
+  for(let i=0;i<3;i++){
+    const x=layout.pier+1+15*i;
+    box(g,x,34,4,19,"#1a2637");box(g,x,34,4,2,"#d38556");
+  }
+  box(g,layout.pier,38,40,5,"#111e31");box(g,layout.pier,38,40,2,"#d58b56");
+  box(g,138,23,2,15,"#192036");box(g,136,20,6,6,"#ad5d3e");box(g,137,20,4,5,"#ffed93");
+  box(g,135,19,8,1,"#242541");
+}
+let selected=1, mode=2, timer=0;
+const canvases=["sceneA","sceneB"].map(id=>el(id).getContext("2d",{willReadFrequently:true}));
+function draw(tick){
+  canvases.forEach((g,i)=>{
+    const run=runs[selected][i?mode:0];
+    landscape(g);
+    g.drawImage(art[selected].pic,run.path[tick],layout.water-25);
+    if(tick===layout.ticks){
+      const edge=layout.pier-run.gap;
+      const color=run.gap?"#ff9b73":"#ddff98";
+      box(g,Math.min(layout.pier,edge),48,Math.max(1,Math.abs(run.gap)),1,color);
+      for(const x of [edge,layout.pier])box(g,x,46,1,5,color);
+      g.canvas.setAttribute("aria-label",(i?"Repair":"Original")+" on "+names[selected]+". "+label(run.gap));
+    }
+  });
+}
+function render(){
+  cancelAnimationFrame(timer);
+  el("play").textContent="Replay";
+  ["before","after"].forEach((id,i)=>{
+    const gap=runs[selected][i?mode:0].gap;
+    el(id).textContent=label(gap);
+    el(id).classList.toggle("pass",gap===0);
+  });
+  el("patchName").textContent=mode===1?"Shift four pixels":"Use the visible bow";
+  el("quick").setAttribute("aria-pressed",String(mode===1));
+  el("fix").setAttribute("aria-pressed",String(mode===2));
+  document.querySelectorAll("tbody button").forEach((b,i)=>{
+    b.setAttribute("aria-current",String(i===selected));
+    b.closest("tr").classList.toggle("chosen",i===selected);
+  });
+  const passed=runs.filter(r=>r[mode].gap===0).length;
+  el("score").textContent="Checks passed · "+passed+" of 3";
+  el("source").textContent=original.toString()+"\n\n"+rules[mode].toString()+
+    (mode===2?"\n\n"+bowEdge.toString():"");
+  const a=art[selected], ticks=[0,15,30,45,60];
+  el("trace").textContent=[
+    "Frame width   "+a.width+" px",
+    "Bow edge      "+a.bow+" px",
+    "Pier x        "+layout.pier+" px",
+    "Input         DOCK\n",
+    "Tick        "+ticks.map(t=>String(t).padStart(4)).join(" "),
+    ...[0,mode].map(k=>(k?"Repair x    ":"Original x  ")+ticks.map(t=>String(runs[selected][k].path[t]).padStart(4)).join(" "))
+  ].join("\n");
+  draw(layout.ticks);
+}
+runs.forEach((row,i)=>{
+  const tr=el("cases").insertRow();
+  const th=document.createElement("th");
+  th.scope="row";
+  const button=document.createElement("button");
+  button.textContent=names[i];
+  button.onclick=()=>{selected=i;render()};
+  th.append(button);tr.append(th);
+  row.forEach(({gap})=>{
+    const cell=tr.insertCell();
+    cell.textContent=label(gap);
+    if(!gap)cell.className="pass";
+  });
+});
+el("quick").onclick=()=>{mode=1;render()};
+el("fix").onclick=()=>{mode=2;render()};
+el("play").onclick=()=>{
+  cancelAnimationFrame(timer);
+  const start=performance.now(), reduced=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  el("play").textContent="Replaying";
+  function step(now){
+    const t=reduced?layout.ticks:Math.max(0,Math.min(layout.ticks,Math.floor((now-start)/20)));
+    draw(t);
+    if(t<layout.ticks)timer=requestAnimationFrame(step);
+    else el("play").textContent="Replay";
+  }
+  timer=requestAnimationFrame(step);
+};
+render();
+</script>
+</body>
+</html>

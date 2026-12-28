@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Studio Scout · Conversations and licenses</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f32;--muted:#485f60;--line:#d9e3df;--green:#006752;--mint:#e2f2ec;--amber:#8e430c;--cream:#fff2df}
+body{margin:0;background:#f4f6f3;color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1180px,93%);margin:auto}.row,.brand,nav,.options{display:flex;align-items:center;gap:13px;flex-wrap:wrap}.row{justify-content:space-between}
+header{background:var(--ink);color:white;padding:15px 0}.brand{font-size:19px;font-weight:700;letter-spacing:-.04em;gap:8px}
+nav{gap:22px}a{color:var(--green);text-underline-offset:4px}nav a{color:white;text-decoration:none;font-size:14px;font-weight:550}a:hover{text-decoration:underline}
+h1,h2,h3,p,dl,dd{margin:0}h1,h2,h3{line-height:1.18;letter-spacing:-.034em;text-wrap:balance}
+h1{font-size:clamp(30px,3.35vw,43px);font-weight:690;margin:6px 0 9px}h2{font-size:24px}h3{font-size:18px}
+.intro{padding:27px 0 18px}.intro p,.note,footer{color:var(--muted)}.note,footer{font-size:13px}
+.tag,dt{font-size:11.5px;font-weight:710;text-transform:uppercase;letter-spacing:.09em;color:var(--green)}header .tag,.hero .tag{color:#aef3cd}
+section{margin-bottom:24px;scroll-margin-top:15px}.box,.hero{padding:20px 23px;background:white;border-radius:14px;border:1px solid var(--line);min-width:0;overflow-wrap:anywhere}
+.hero{background:var(--ink);color:white;border:0;display:grid;grid-template-columns:1.22fr 1fr 1fr;gap:20px;margin:14px 0}
+.hero>div+div{border-left:1px solid #466366;padding-left:20px}.hero p{color:#daebe5;font-size:14px}.hero p strong{color:#fff}
+.big{font-size:clamp(29px,3vw,44px);letter-spacing:-.05em;line-height:1.1;font-weight:680;margin:6px 0}
+.box+.box{margin-top:13px}.box p{margin-top:8px}.row h2{margin:3px 0}.head{margin-bottom:11px}
+.grid{display:grid;gap:24px;grid-template-columns:minmax(0,1.95fr) minmax(240px,1fr)}.grid>div{min-width:0}
+.controls{display:flex;gap:7px;align-items:center}.controls select{flex:1;min-width:0}
+label,summary{font-size:14px;font-weight:630}summary{color:var(--green);cursor:pointer}
+select,button{font:inherit;font-size:14px;max-width:100%;min-height:41px;background:#fff;border-radius:8px;cursor:pointer;border:1px solid #aabeb8;color:var(--ink);padding:8px 10px;text-overflow:ellipsis}
+select{max-width:min(100%,385px)}button:hover,select:hover{background:#ecf7f1;border-color:var(--green)}
+.options{font-size:14px;gap:10px;max-width:100%}.filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:14px 0}.filters select{width:100%;display:block;margin-top:3px}
+:focus-visible{outline:3px solid #da750d;outline-offset:3px}
+.scroll{overflow:auto;margin-top:11px}.limited{max-height:390px}
+table{border-collapse:collapse;text-align:right;width:100%;white-space:nowrap;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid #e4ece7}th:first-child{text-align:left;line-height:1.33;white-space:normal}
+thead th{background:#f1f6f3;color:var(--muted);font-size:12px;font-weight:670}tbody th{font-weight:600}tbody tr:last-child>*{border-bottom:none}
+.limited thead th{position:sticky;top:0;z-index:1}.limited tbody tr:hover{background:#eff6f2}
+td.good{color:var(--green);font-weight:700}td.low{color:var(--amber)}.active{background:var(--mint)}.ref{background:#f6f7f6}
+#results td:nth-child(2),#results td:nth-child(3){font-weight:670}
+#pairs th,#pairs td,.left td,.left th{text-align:left;white-space:normal;vertical-align:top}
+.detail{border-radius:9px;background:var(--mint);color:var(--green);padding:11px 13px;margin-top:12px;font-size:14px}
+.warning{background:var(--cream);color:var(--amber)}
+.span{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+#stats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 16px}
+#stats dt{font-size:13px;letter-spacing:0;text-transform:none;color:var(--muted);font-weight:540}#stats dd{font-size:21px;font-weight:690;line-height:1.24}
+.legend{font-size:13px;font-weight:580;margin-top:10px}.swatch{height:11px;width:11px;border-radius:2px;display:inline-block;margin-right:6px}
+.chosen{background:var(--green)}.prior{background:#a76627}
+#curve{font-size:12px;min-width:600px;table-layout:fixed;text-align:center}#curve th,#curve td{padding:5px 1px}
+#curve th:first-child{width:75px}#curve td{vertical-align:bottom}.bars{height:105px;display:flex;align-items:flex-end;gap:3px;justify-content:center}
+.bars span{width:29%;border-radius:3px 3px 0 0}.bars td{border:none}
+details{margin-top:14px}.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.terms dt,.case dt{margin-top:12px}.terms dd,.case dd{font-size:14px;margin-top:3px}.case{grid-template-columns:repeat(2,minmax(0,1fr))}
+#studio{max-width:100%}.case h3{margin-top:13px}
+footer{border-top:1px solid var(--line);padding:18px 0 27px}
+@media(max-width:940px){.grid{grid-template-columns:1fr}.filters{grid-template-columns:1fr 1fr}.box,.hero{padding:17px}.hero{gap:13px}.hero>div+div{padding-left:14px}#stats{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:700px){.wrap{width:94%}nav{order:3;width:100%;justify-content:space-between;gap:5px}
+nav a{font-size:13px}.hero,.terms{grid-template-columns:1fr}.hero>div+div{padding-left:0;padding-top:10px;border-left:0;border-top:1px solid #466366}
+.box,.hero{padding:15px}.intro{padding:20px 0 16px}h2{font-size:21px}#stats{grid-template-columns:1fr 1fr}
+.row .options{width:100%}.row .options select{max-width:100%;width:100%}td,th{padding:8px 7px;font-size:13px}#pairs{min-width:480px}}
+@media print{body{background:white}.wrap{width:100%}header,nav,button,footer,.filters{display:none}.limited{max-height:none}.scroll{overflow:visible}
+td,th{font-size:10px;padding:5px}.hero,.hero p,.hero p strong,.hero .tag{background:#fff;color:var(--ink)}.grid{display:block}.box{break-inside:avoid}}
+</style>
+</head>
+<body id="top">
+<header>
+ <div class="wrap row">
+  <div class="brand"><svg width="29" height="29" viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="16" cy="16" r="14.4" stroke="#91d8bd" stroke-width="1.7"/><path d="M23.8 7.4 18.4 18 8.2 24.5 13.5 14z" fill="#a3f4cf"/><circle cx="16" cy="16" r="2.1" fill="#102f33"/></svg>Studio Scout</div>
+  <nav aria-label="Report sections"><a href="#results">Results</a><a href="#months">Monthly</a><a href="#compare">Combinations</a><a href="#studios">Studios</a></nav>
+  <span class="tag">Offline · Synthetic</span>
+ </div>
+</header>
+<main class="wrap">
+ <noscript>Enable JavaScript to read the simulation embedded in this local file.</noscript>
+ <div class="intro">
+  <div class="tag">Game licensing study · Independent simulation</div>
+  <h1>Which timing and offer lead to more licenses?</h1>
+  <p id="sample"></p>
+ </div>
+ <section id="results">
+  <div class="row">
+   <h2>Conversations and accepted licenses</h2>
+   <div class="options"><label for="world">Scenario</label><select id="world"></select></div>
+  </div>
+  <p id="world-note" class="note"></p>
+  <div class="hero" id="headline" aria-live="polite" aria-atomic="true"></div>
+  <p class="detail warning" style="margin:0 0 13px">Scenarios with more events or greater partner access test what would have to change. All rates depend on invented conditions. No real introductions, conversations or conversion gains have been observed.</p>
+  <div class="box">
+   <h3>How the strategies compare</h3>
+   <p id="reach-note" class="note"></p>
+   <div class="scroll" tabindex="0" role="region" aria-label="Scenario results">
+    <table aria-describedby="reach-note">
+     <thead><tr><th scope="col">Strategy</th><th scope="col">Reach</th><th scope="col">Accepted / mo</th><th scope="col">Calls</th><th scope="col">Quotes</th><th scope="col">Signed</th><th scope="col">By day 180</th><th scope="col">By day 365</th><th scope="col">Zero in year</th></tr></thead>
+     <tbody id="strategies"></tbody>
+    </table>
+   </div>
+   <p class="note">Counts are means per batch. The two day columns count accepted licenses. Zero in year is the share of batches with no acceptance by day 365. A dash means unavailable.</p>
+   <p class="note">A qualified quote and a signature are intermediate steps. Acceptance also requires delivery, technical reproduction and final human review.</p>
+   <details open>
+    <summary id="scenario-label">Which scenarios clear the conversation target?</summary>
+    <div class="scroll" tabindex="0" role="region" aria-label="Target sensitivity across scenarios">
+     <table aria-labelledby="scenario-label">
+      <thead><tr><th scope="col">Scenario</th><th scope="col">Highest reach</th><th scope="col">Best monthly result above target</th><th scope="col">Its reach</th><th scope="col">Accepted / mo</th></tr></thead>
+      <tbody id="sensitivity"></tbody>
+     </table>
+    </div>
+    <p class="note">Only new strategies are eligible here. Each row compares simulated averages across all batches. An individual batch may still fall short.</p>
+   </details>
+   <details open>
+    <summary>Does a longer watch still work on fresh batches?</summary>
+    <p class="note">The extended watch was added after the initial 90-day test. This separate check uses new simulated batches. It assumes an independent second 90-day opportunity for anyone without an event. The final two rows stress that assumption and continued permission.</p>
+    <div class="scroll" tabindex="0" role="region" aria-label="Independent check of extended watches">
+     <table><thead><tr><th scope="col">Fresh sample · fixed assumptions</th><th scope="col">Reach</th><th scope="col">Batches above target</th><th scope="col">By day 180</th><th scope="col">By day 365</th><th scope="col">Accepted / mo</th></tr></thead><tbody id="replication"></tbody></table>
+    </div>
+   </details>
+  </div>
+ </section>
+ <section id="months" class="box">
+  <div class="row">
+   <h2>When licenses arrive</h2>
+   <div class="options"><label for="method">Inspect strategy</label><select id="method"></select></div>
+  </div>
+  <p id="strategy-note" class="note"></p>
+  <div class="grid span">
+   <div>
+    <h3>New acceptances each month</h3>
+    <div class="options legend" id="legend"></div>
+    <div class="scroll" tabindex="0" role="region" aria-label="Monthly acceptances">
+     <table id="curve" aria-label="Mean new accepted licenses for each month"></table>
+    </div>
+    <p class="note">Each simulated batch starts once. Monthly averages divide the first year’s total by 12, including months with no activity.</p>
+   </div>
+   <div>
+    <dl id="stats" aria-live="polite"></dl>
+    <p id="denominators" class="note"></p>
+   </div>
+  </div>
+  <div id="attribution">
+   <h3>Which signals contributed the most?</h3>
+   <div class="scroll" tabindex="0" role="region" aria-label="Contribution by first event">
+    <table><thead><tr><th scope="col">First signal used</th><th scope="col">Proposed offer</th><th scope="col">Cases</th><th scope="col">Reach in group</th><th scope="col">Accepted in year</th><th scope="col">Accepted / mo</th></tr></thead><tbody id="events"></tbody></table>
+   </div>
+   <p class="note">These monthly contributions add to the selected strategy’s average. A frequent event can contribute more even if another signal has a higher conversion rate. No timing dates were verified for real studios.</p>
+  </div>
+ </section>
+ <section id="compare">
+  <div class="row head"><div>
+   <div class="tag">Main scenario · Fixed assumptions</div>
+   <h2>Timing, introductions and offers</h2>
+   <p class="note" id="matrix-context"></p>
+  </div></div>
+  <div class="box">
+   <div class="row"><h3 id="policy-label">Choices learned for each timing signal</h3><div class="options" id="learner-choice"><label for="learner">Strategy</label><select id="learner"></select></div></div>
+   <p class="note" id="learner-note"></p>
+   <p class="note">For a learned strategy, the no-event row is a fallback when the watch period ends. In the fixed combinations, it means an immediate approach. With two channels, the preferred introduction is checked first. Permission for the other route can substitute before any approach.</p>
+   <div class="scroll" tabindex="0" role="region" aria-label="Learned pairings">
+    <table id="pairs">
+     <thead><tr><th scope="col">Timing signal</th><th scope="col">Preferred introduction</th><th scope="col">Offer</th></tr></thead>
+     <tbody id="pairings"></tbody>
+    </table>
+   </div>
+   <details>
+    <summary>What each option means</summary>
+    <div class="terms" id="definitions"></div>
+   </details>
+  </div>
+  <div class="box">
+   <h3>Does matching the offer matter?</h3>
+   <p class="note">Keep the 180-day watch and both channel checks identical. Use one offer throughout or choose by signal. The final column removes the model’s built-in preference for specific pairings. Other offer effects remain.</p>
+   <div class="scroll" tabindex="0" role="region" aria-label="Comparison of offer effects">
+    <table><thead><tr><th scope="col">Offer strategy</th><th scope="col">Reach</th><th scope="col">Accepted / mo</th><th scope="col">No pairing advantage / mo</th></tr></thead><tbody id="swap"></tbody></table>
+   </div>
+  </div>
+  <div class="box">
+   <h3 id="matrix-title"></h3>
+   <p class="note">Each fixed combination waits up to 90 days for one specified event. If it never arrives, the same route and offer are tested at the deadline. Ranking these outcomes is descriptive. Strategy selection used separate training runs.</p>
+   <div class="filters">
+    <label>Timing signal<select id="signal"></select></label>
+    <label>Introduction<select id="route"></select></label>
+    <label>Offer<select id="offer"></select></label>
+    <label>Sort highest first<select id="sort">
+      <option value="monthly">Accepted per month</option><option value="reach">Conversation rate</option>
+      <option value="over">Batches above target</option><option value="accepted180">Accepted by day 180</option>
+    </select></label>
+   </div>
+   <div class="row">
+    <label><input type="checkbox" id="above"> <span id="above-label"></span></label>
+    <button type="button" id="reset">Clear filters</button>
+   </div>
+   <div id="match" aria-live="polite" class="detail"></div>
+   <div class="scroll limited" id="matrix-scroll" tabindex="0" role="region" aria-label="Filtered combinations">
+    <table aria-labelledby="matrix-title">
+     <thead><tr><th scope="col">Timing signal</th><th scope="col">Introduction</th><th scope="col">Offer</th><th scope="col">Reach</th><th scope="col">Batches above</th><th scope="col">By day 180</th><th scope="col">By day 365</th><th scope="col">Accepted / mo</th></tr></thead>
+     <tbody id="combinations"></tbody>
+    </table>
+   </div>
+  </div>
+ </section>
+ <section id="studios" class="box">
+  <div class="tag">Desk research · Unverified timing</div>
+  <h2>What to check at each studio</h2>
+  <p class="note">These are possible opportunities to investigate. The simulations use anonymous profiles. No outcome, willingness or current event is attributed to any studio.</p>
+  <div class="case grid span">
+   <div>
+    <label for="studio">Studio and title</label>
+    <div class="controls"><select id="studio"></select><button type="button" id="previous" aria-label="Previous studio">←</button><button type="button" id="next" aria-label="Next studio">→</button></div>
+    <div id="case" aria-live="polite"></div>
+   </div>
+   <div id="research"></div>
+  </div>
+  <div class="detail warning">Rehearsal only. One named recipient, 90 days of internal AI evaluation, no training or onward sharing. A human must verify consent, suppression, identity and authority before any approach. Commercial terms, rights and final acceptance require separate review. No studio was contacted and no funds were committed.</div>
+ </section>
+</main>
+<footer class="wrap row"><span id="run"></span><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="study">__REACH_DATA__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("study").textContent);
+const {runs,seed,target,total,eligible,cleared,signals,routes,offers,worlds,matrix,policy,policy_extra,cards}=data;
+const entries = {signal:signals,route:routes,offer:offers};
+const strategiesBySignal=data.pairings || {yield:policy,reach:policy_extra};
+const finite = Number.isFinite;
+const fmt = (n,d=0)=> finite(n)?n.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
+const count = n=>fmt(n,3);
+const pct = n=>finite(n)?fmt(100*n,Math.abs(n-target)<.0005&&n!==target?3:1)+"%":"—";
+const threshold = pct(target);
+const text=(id,s)=>{$(id).textContent=s};
+const empty=id=>text(id,"");
+function add(parent,tag,s="",cls=""){
+ const el=document.createElement(tag);
+ el.textContent=s ?? "";
+ if(cls)el.className=cls;
+ parent.appendChild(el);
+ return el;
+}
+function option(id,value,label){
+ add($(id),"option",label).value=String(value);
+}
+function field(list,k,v){
+ const el=add(list,"div");
+ add(el,"dt",k);add(el,"dd",v||"—");
+}
+function tr(body,label,values,cls=""){
+ const item=add(body,"tr","",cls);
+ add(item,"th",label).scope="row";
+ return values.map(v=>add(item,"td",v));
+}
+const exceeds=r=>finite(r.reach)&&r.reach>target;
+const tone=r=>finite(r.reach)?(exceeds(r)?"good":"low"):"";
+const label=(key,val)=>entries[key][val]?.label || val || "—";
+const best=(rows,key)=>rows.filter(r=>finite(r[key])).sort((a,b)=>b[key]-a[key])[0];
+const proposed=rows=>rows.filter(r=>!["bid","prior","untimed"].includes(r.id));
+const selectedWorld=()=>worlds[Number($("world").value)];
+const prior=rows=>rows.find(r=>r.id==="prior");
+const selectedMethod=rows=>rows.find(r=>r.id===$("method").value)||rows[0];
+function tile(title,value,caption){
+ const tile=add($("headline"),"div");
+ add(tile,"div",title,"tag");add(tile,"div",value,"big");
+ add(tile,"p",caption);
+}
+function scenario(){
+ const w=selectedWorld(), rows=w.rows;
+ const current=$("method").value;
+ const strategies=proposed(rows);
+ const top=best(strategies,"monthly"), widest=best(strategies,"reach");
+ const win=best(strategies.filter(exceeds),"monthly");
+ const old=prior(rows);
+ text("world-note",w.detail);
+ empty("headline");
+ const delta=finite(old?.monthly)&&finite(top?.monthly)?top.monthly-old.monthly:null;
+ const comparison=finite(delta)?(Math.abs(delta)<.00005?"Level with the prior approach.":fmt(Math.abs(delta),4)+(delta>0?" more":" fewer")+" than the prior approach."):"";
+ tile("Top new strategy · monthly",fmt(top?.monthly,4),(top?.label||"No result")+". "+comparison);
+ tile("Highest conversation rate",pct(widest?.reach),(widest?.label||"No result")+". "+(finite(widest?.over)?pct(widest.over)+" of batches exceeded "+threshold+".":""));
+ tile("Best monthly rate above "+threshold,win?fmt(win.monthly,4):"None",win?win.label+" reached "+pct(win.reach)+" of cleared profiles.":"No new strategy cleared the conversation target in this scenario.");
+ empty("sensitivity");
+ for(const world of worlds){
+  const choices=proposed(world.rows), candidate=best(choices.filter(exceeds),"monthly");
+  const cells=tr($("sensitivity"),world.label,[pct(best(choices,"reach")?.reach),candidate?.label||"None",pct(candidate?.reach),fmt(candidate?.monthly,4)],world===w?"active":"");
+  cells[1].className=candidate?"good":"low";
+ }
+ empty("method");
+ for(const r of rows) option("method",r.id,r.label);
+ $("method").value=rows.some(r=>r.id===current)?current:(top?.id||rows[0].id);
+ method();
+}
+function method(){
+ const rows=selectedWorld().rows,r=selectedMethod(rows),old=prior(rows);
+ empty("strategies");
+ for(const s of rows){
+  const cells=tr($("strategies"),s.label,[pct(s.reach),fmt(s.monthly,4),count(s.calls),count(s.quotes),count(s.signed),count(s.accepted180),count(s.accepted),pct(s.zero)],s===r?"active":(["prior","bid","untimed"].includes(s.id)?"ref":""));
+  cells[0].className=tone(s);
+ }
+ text("strategy-note",r.label+" · "+r.detail);
+ empty("legend");empty("curve");
+ const lines=[[r,"Selected","chosen"]];
+ if(old&&old!==r)lines.push([old,"Prior","prior"]);
+ for(const [row,_,cls] of lines){
+  const key=add($("legend"),"span");
+  add(key,"i","","swatch "+cls);add(key,"span",row.label);
+ }
+ const months=Array.from({length:12},(_,i)=>i);
+ const head=add(add($("curve"),"thead"),"tr");
+ for(const s of ["Month",...months.map(i=>i+1)])add(head,"th",s).scope="col";
+ const body=add($("curve"),"tbody");
+ const bars=add(body,"tr");bars.setAttribute("aria-hidden","true");add(bars,"td");
+ const peak=Math.max(.00001,...lines.flatMap(([s])=>s.curve.filter(finite)));
+ for(const i of months){
+  const pair=add(add(bars,"td"),"div","","bars");
+  for(const [s,_,cls] of lines){
+   const v=s.curve[i], col=add(pair,"span","",cls);
+   col.style.height=(finite(v)?100*v/peak:0)+"%";
+   col.title=s.label+" · month "+(i+1)+" · "+count(v);
+  }
+ }
+ for(const [s,k] of lines) tr(body,k,s.curve.map(count));
+ empty("stats");
+ const stats=[["Reach after clearance",pct(r.reach)],["Batches above target",pct(r.over)],["All "+eligible+" eligible",pct(r.eligible_rate)],["Full "+total+" studios",pct(r.all_rate)],["Verified timing",pct(r.windows)],["Warm introductions",pct(r.warm)],["Median acceptance day",fmt(r.median_day,1)],["Zero in year",pct(r.zero)]];
+ for(const [k,v] of stats)field($("stats"),k,v);
+ const band=r.reach_mc_interval;
+ text("denominators","Timing and introduction rates use all cleared profiles. The median day includes each license accepted by day 365."+(band?" Approximate 95% simulation interval for reach is "+pct(band[0])+" to "+pct(band[1])+". It covers simulation noise only.":""));
+ empty("events");
+ $("attribution").hidden=!r.triggers||!Object.keys(r.triggers).length;
+ const groups=Object.entries(r.triggers||{}).sort((a,b)=>b[1].monthly-a[1].monthly);
+ for(const [signal,stats] of groups){
+  const action=strategiesBySignal[r.id]?.find(p=>p.signal===signal)||data.training?.selection?.fixed?.actions?.[0];
+  tr($("events"),label("signal",signal),[label("offer",action?.offer),count(stats.cleared),pct(stats.reach),count(stats.accepted),fmt(stats.monthly,4)]);
+ }
+}
+function pairings(){
+ const key=$("learner").value;
+ const pairs=strategiesBySignal[key];
+ text("learner-note",worlds[0].rows.find(r=>r.id===key)?.detail||"");
+ empty("pairings");
+ for(const r of pairs)tr($("pairings"),label("signal",r.signal),[label("route",r.route),label("offer",r.offer)]);
+}
+function filter(){
+ const key=$("sort").value;
+ const matches=matrix.filter(r=>Object.keys(entries).every(k=>!$(k).value||$(k).value===r[k])&&(!$("above").checked||exceeds(r)));
+ const value=r=>finite(r[key])?r[key]:-Infinity;
+ matches.sort((a,b)=>value(b)-value(a));
+ empty("combinations");
+ for(const r of matches){
+  const cells=tr($("combinations"),label("signal",r.signal),[label("route",r.route),label("offer",r.offer),pct(r.reach),pct(r.over),count(r.accepted180),count(r.accepted),fmt(r.monthly,4)]);
+  cells[2].className=tone(r);
+ }
+ const bestMatch=best(matches,"monthly");
+ const tally=fmt(matches.length)+" of "+fmt(matrix.length)+" combinations. ";
+ const detail=bestMatch?"Highest monthly rate in this view · "+Object.keys(entries).map(k=>label(k,bestMatch[k])).join(" / ")+" · "+fmt(bestMatch.monthly,4)+" accepted per month.":"No match. Clear the filters to inspect other outcomes.";
+ text("match",tally+detail);
+ $("match").className=bestMatch?"detail":"detail warning";
+ $("matrix-scroll").scrollTop=0;
+}
+function reset(){
+ for(const key of Object.keys(entries))$(key).value="";
+ $("above").checked=false;$("sort").value="monthly";filter();
+}
+function inspect(offset=0){
+ const index=(Number($("studio").value)+offset+cards.length)%cards.length;
+ $("studio").value=String(index);
+ const c=cards[index];
+ empty("case");empty("research");
+ add($("case"),"p",(index+1)+" of "+cards.length+" · "+(c.hold?"On hold":label("signal",c.signal)),"tag");
+ add($("case"),"h3",c.title);
+ const next=add($("case"),"dl");
+ if(c.hold){
+  add($("case"),"div",c.hold,"detail warning");
+  add($("case"),"p","This profile was excluded from the simulation.","note");
+ }else{
+  field(next,"Timing to investigate",c.trigger);field(next,"Evidence needed",c.verification);
+  field(next,"Possible permissioned route",c.route);
+  const terms=add($("research"),"dl");
+  field(terms,"Possible package",c.package);field(terms,"Exclude",c.exclude);field(terms,"Acceptance check",c.check);
+ }
+ add($("research"),"h3","Background only");
+ add($("research"),"p",c.context||"No saved background.","note");
+ if(c.source)add($("research"),"p",c.source,"note");
+}
+function setup(){
+ const other=worlds.find(w=>w.id==="unmatched");
+ const swaps=w=>[...(w?.offer_comparison||[]),w?.rows.find(r=>r.id==="patient")].filter(Boolean);
+ for(const [i,r] of swaps(worlds[0]).entries()){
+  tr($("swap"),r.offer?label("offer",r.offer):"Choose by signal",[pct(r.reach),fmt(r.monthly,4),fmt(swaps(other)[i]?.monthly,4)],r.offer?"":"active");
+ }
+ const checks={prior:"Prior adaptive approach",routes:"90 days · licenses",patient:"180 days · licenses",more:"180 days · conversations",quiet:"180 days · half stay quiet",refresh:"180 days · 10% lose clearance"};
+ for(const [k,row] of Object.entries(data.replication||{})){
+  const cells=tr($("replication"),checks[k],[pct(row.reach),pct(row.over),count(row.accepted180),count(row.accepted),fmt(row.monthly,4)]);
+  cells[0].className=tone(row);
+ }
+ text("sample",fmt(runs)+" simulated batches · "+eligible+" eligible profiles from "+total+" studios · "+(total-eligible)+" on hold · No outreach");
+ text("run","Studio Scout · Seed "+fmt(seed)+" · Synthetic results · Local review only");
+ text("reach-note","Reach counts unique decision conversations among all profiles clearing simulated manual review, averaging "+count(cleared)+" per batch. Missing timing signals, unavailable introductions and silence stay in the denominator. The "+threshold+" target comes from an earlier break-even model. The three reference strategies stay fixed.");
+ text("matrix-context","These pairings and combinations use "+worlds[0].label+" throughout. Changing the scenario above only changes the results and monthly sections.");
+ text("matrix-title","Explore "+fmt(matrix.length)+" fixed combinations");
+ text("above-label","Only combinations above "+threshold+" reach");
+ worlds.forEach((w,i)=>option("world",i,w.label));
+ $("world").value="0";$("world").addEventListener("change",scenario);
+ $("method").addEventListener("change",method);
+ scenario();
+ for(const r of worlds[0].rows)if(strategiesBySignal[r.id]?.length)option("learner",r.id,r.label);
+ if($("learner").children.length<2)$("learner-choice").style.display="none";
+ $("learner").value="yield";$("learner").addEventListener("change",pairings);
+ pairings();
+ for(const [key,choices] of Object.entries(entries)){
+  const terms=add($("definitions"),"dl");
+  option(key,"","All");
+  for(const [id,def] of Object.entries(choices)){
+   option(key,id,def.label);field(terms,def.label,def.detail);
+  }
+  $(key).addEventListener("change",filter);
+ }
+ $("above").addEventListener("change",filter);$("sort").addEventListener("change",filter);
+ $("reset").addEventListener("click",reset);reset();
+ cards.forEach((c,i)=>option("studio",i,c.studio+" · "+c.title+(c.hold?" · Hold":"")));
+ $("studio").value="0";$("studio").addEventListener("change",()=>inspect());
+ $("previous").addEventListener("click",()=>inspect(-1));$("next").addEventListener("click",()=>inspect(1));
+ inspect();
+}
+setup();
+</script>
+</body>
+</html>

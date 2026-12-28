@@ -1,0 +1,29 @@
+{
+  "round": 1,
+  "new": 900,
+  "results": {
+    "pair": {
+      "train": 238,
+      "validation": 62,
+      "decision": "promote",
+      "old_loss": 0.25,
+      "new_loss": 0.18628
+    },
+    "style": {
+      "train": 238,
+      "validation": 62,
+      "decision": "promote",
+      "old_loss": 0.25,
+      "new_loss": 0.23553
+    },
+    "lead": {
+      "train": 238,
+      "validation": 62,
+      "decision": "promote",
+      "old_loss": 0.25,
+      "new_loss": 0.22612
+    }
+  }
+}
+{'round': 1, 'decision': 'idle', 'new': 0}
+{'action': 'rollback', 'round': 1, 'frozen': True}

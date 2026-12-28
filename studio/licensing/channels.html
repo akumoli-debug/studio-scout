@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Studio Scout · Acquisition channels</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#173632;--muted:#506963;--green:#00684f;--line:#d4e2db;--mint:#ddf2e6;--warn:#854505;--sand:#fff0da}
+body{margin:0;color:var(--ink);background:#f3f6f3;font:15px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1140px,94%);margin:auto}
+header{background:#113236;color:white;padding:15px 0}
+.row,.brand,nav{display:flex;align-items:center;gap:15px;flex-wrap:wrap}.row{justify-content:space-between}
+.brand{font-weight:720;font-size:19px;letter-spacing:-.035em;gap:8px}
+.eyebrow{color:var(--green);text-transform:uppercase;letter-spacing:.11em;font-size:12px;font-weight:720}
+header .eyebrow{color:#ace9cd}header a{color:#fff;text-decoration:none;font-size:14px;font-weight:550}
+h1,h2,h3,p{margin:0}h1,h2,h3{letter-spacing:-.035em;line-height:1.2;text-wrap:balance}h1{font-size:clamp(30px,4vw,46px);margin:6px 0 10px}h2{font-size:23px}h3{font-size:17px}
+.intro{padding:29px 0 19px}.note,footer{font-size:13px;color:var(--muted)}.intro .note{margin-top:5px}
+.panel{padding:20px 22px;border:1px solid var(--line);background:white;border-radius:14px;margin-bottom:18px;min-width:0;scroll-margin:15px}
+.panel p,.panel details{margin-top:10px}.panel a,footer a,summary{color:var(--green);text-underline-offset:3px}
+select{display:block;font:inherit;font-size:14px;font-weight:500;width:100%;color:var(--ink);background:white;border:1px solid #9cb7b0;border-radius:7px;min-height:42px;margin-top:5px;padding:8px 12px;text-overflow:ellipsis}
+label,summary{font-size:14px;font-weight:660}summary{cursor:pointer}a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid #dd7a27;outline-offset:3px}
+.controls,.tiles,.split{display:grid;gap:14px}.controls{grid-template-columns:1fr 1.1fr 140px}.controls>*,.split>*{min-width:0}
+.tiles{grid-template-columns:repeat(4,1fr);margin-top:15px;gap:12px}
+.tiles article{padding:14px 16px;background:var(--mint);border-radius:10px;font-size:13px;overflow-wrap:anywhere}
+.tiles article:first-child{background:var(--ink);color:white}.tiles article:nth-child(3){background:#eff3ee}
+.tiles strong{display:block;font-size:clamp(25px,2.6vw,34px);letter-spacing:-.04em;margin:3px 0;line-height:1.25}
+.tiles b{font-size:13px}.tiles span{opacity:.94}
+.split{grid-template-columns:1.12fr 1fr;gap:18px}.split .panel{margin-bottom:18px}
+.scroll{overflow-x:auto;max-width:100%;margin:12px 0 5px}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px}
+th,td{padding:9px 10px;vertical-align:middle;line-height:1.35;border-bottom:1px solid #e1ebe4}
+th:first-child{text-align:left}tbody th{font-weight:545}td{white-space:nowrap}
+thead th{font-size:12px;background:#f2f6f3;color:#4d6560;font-weight:680}
+tbody tr:last-child>*{border:none}tbody tr.highlight{background:var(--mint)}tbody tr.summary{background:#f2f6f3}
+#work td:last-child{font-weight:670}td.loss{color:var(--warn)}
+.track{display:block;width:100%;min-width:52px;height:5px;margin-top:4px;border-radius:5px;background:#d6e4df}
+.track i{display:block;height:100%;border-radius:5px;background:#158064}
+.loss i{background:#ac661d}
+.message{background:var(--sand);border-radius:8px;padding:10px 13px;color:#754107;font-size:14px}
+#assumption{font-size:14px}.roles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.roles article{padding:12px 14px;background:#f1f6f2;border-radius:8px;font-size:14px}
+.roles p{margin:5px 0 0}footer{padding:5px 0 25px}
+@media(max-width:925px){.split{grid-template-columns:1fr;gap:0}.tiles{grid-template-columns:1fr 1fr}.panel{padding:15px}.controls{grid-template-columns:1fr 1fr}.controls label:last-child{grid-column:1/-1}.broad{min-width:800px}}
+@media(max-width:630px){.panel{padding:13px}.intro{padding:19px 0 14px}.controls,.roles{grid-template-columns:1fr;gap:9px}.tiles{gap:7px}.tiles article{padding:12px}header .eyebrow{font-size:10px}nav{order:3;width:100%;justify-content:space-between;gap:7px}header a{font-size:13px}.short{min-width:410px}h2{font-size:21px}th,td{padding:8px 7px}table{font-size:13px}}
+@media print{nav,footer{display:none}.wrap{width:100%}.panel{break-inside:avoid}.scroll{overflow:visible}.broad,.short{min-width:0}th,td{font-size:10px;padding:5px}.tiles article:first-child,header{color:var(--ink);background:white}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap row">
+ <div class="brand"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" fill="none"><circle cx="16" cy="16" r="14.4" stroke="#91d8bd" stroke-width="1.7"/><path d="M24 7 18 18 8 25 13 14z" fill="#a3f4cf"/><circle cx="16" cy="16" r="2" fill="#102f33"/></svg>Studio Scout</div>
+ <nav><a href="#effort">Operator time</a><a href="#channels">Channels</a><a href="../STUDY.md">Methods</a></nav>
+ <span class="eyebrow">Offline · Synthetic</span>
+</div></header>
+<main class="wrap">
+ <noscript>Enable local JavaScript to inspect this report.</noscript>
+ <div class="intro"><div class="eyebrow">Game licensing study · Independent prototype</div>
+  <h1>How much operator time could agents save?</h1>
+  <p id="sample"></p><p class="note">All outcomes, staffing and time savings are simulated. Nobody was contacted. This report cannot initiate an action.</p>
+ </div>
+ <section class="panel">
+  <div class="controls">
+   <label>Scenario<select id="world"></select></label>
+   <label>Coverage<select id="mix"></select></label>
+   <label>Cutoff<select id="day"><option value="2">Day 365</option><option value="1">Day 180</option><option value="0">Day 60</option></select></label>
+  </div>
+  <p id="assumption"></p>
+  <div class="tiles" aria-live="polite" id="tiles"></div>
+  <p id="explain"></p>
+  <p class="note" id="interval"></p>
+  <p class="message">Additional routes can fill a gap before the first contact. They cannot override a hold, retry an unanswered approach or improve the odds of acceptance. Broadening coverage adds work and can increase total deliveries by construction.</p>
+ </section>
+ <div class="split" id="effort">
+  <section class="panel"><div class="eyebrow">Work by stage · Day 365</div><h2>Operator minutes per batch</h2>
+   <div class="scroll" role="region" aria-label="Work by stage" tabindex="0">
+    <table class="short"><thead><tr><th scope="col">Task</th><th scope="col">Manual</th><th scope="col">Assisted</th><th scope="col">Saved</th></tr></thead><tbody id="work"></tbody></table>
+   </div>
+   <p class="note">Both columns include failed attempts. The comparison holds coverage fixed. Negative values indicate extra work. Call time stays fixed.</p>
+  </section>
+  <section class="panel"><div class="eyebrow">Progress · All cutoffs</div><h2>Outcomes per batch</h2>
+   <div class="scroll" role="region" aria-label="Stage counts by cutoff" tabindex="0">
+    <table><thead><tr><th scope="col">Milestone</th><th scope="col">Day 60</th><th scope="col">Day 180</th><th scope="col">Day 365</th></tr></thead><tbody id="progress"></tbody></table>
+   </div>
+   <p id="actions"></p>
+   <p id="quote" class="note"></p>
+   <p class="note">A quote, signature or unverified delivery earns no acceptance credit. Each studio counts once. Open cases remain unresolved at each cutoff.</p>
+  </section>
+ </div>
+ <section id="channels" class="panel">
+  <div class="row"><h2 id="heading">Compare routes</h2><a href="#top">Change assumptions ↑</a></div>
+  <p>Each individual row keeps direct access and adds only the named option. The pool combines all non-freelance routes. The final row also considers volunteered freelancer introductions.</p>
+  <div class="scroll" role="region" aria-label="Route outcomes" tabindex="0">
+   <table class="broad"><thead><tr><th scope="col">Route mix</th><th scope="col">Contacted<br>per batch</th><th scope="col">Accepted<br>per batch</th><th scope="col">Accepted per<br>100 contacted</th><th scope="col">Accepted per<br>100 assigned</th><th scope="col">Manual<br>hours</th><th scope="col">Assisted<br>hours</th><th scope="col">Including<br>partners</th></tr></thead><tbody id="routes"></tbody></table>
+  </div>
+  <p class="note">Hours are per accepted delivery. The last column adds modeled partner time to assisted operator time. A dash indicates an undefined rate. Small differences between individual channels reflect simulated random variation. No route has demonstrated superior performance.</p>
+  <details><summary>Review the roles and checks for all channels</summary><div class="roles" id="roles"></div></details>
+  <details><summary>Inspect the assumptions used in this run</summary>
+   <div class="scroll" role="region" aria-label="Simulation assumptions" tabindex="0">
+    <table><thead><tr><th>Parameter</th><th>Value</th><th>Source</th></tr></thead><tbody id="inputs"></tbody></table>
+   </div>
+   <p class="note">The inputs above cover access, response and work estimates. Downstream gates and durations remain synthetic. The methods guide lists omitted costs and the additional stress tests.</p>
+  </details>
+ </section>
+</main>
+<footer class="wrap row"><span id="footer"></span><a href="../STUDY.md">Study design and interpretation</a><a href="#top">Back to top ↑</a></footer>
+<script type="application/json" id="study">__CHANNEL_DATA__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id);
+const data=JSON.parse(el("study").textContent);
+const fmt=(n,k=2)=>Number.isFinite(n)?n.toLocaleString("en-US",{minimumFractionDigits:k,maximumFractionDigits:k}):"—";
+const pct=v=>Number.isFinite(v)?fmt(100*v,1)+"%":"—";
+function add(parent,tag,text="",cls=""){
+ const node=document.createElement(tag);node.textContent=text;
+ if(cls)node.className=cls;
+ parent.appendChild(node);return node;
+}
+function line(parent,label,cls=""){
+ const tr=add(el(parent),"tr","",cls);add(tr,"th",label).scope="row";return tr;
+}
+function option(id,key,label){add(el(id),"option",label).value=key}
+function tile(label,value,detail){
+ const item=add(el("tiles"),"article");
+ add(item,"b",label);add(item,"strong",value);add(item,"span",detail);
+}
+function mixName(r){return ["direct","pool","all"].includes(r.id)?r.label:"Direct + "+r.label.toLowerCase()}
+function render(){
+ const w=data.worlds[Number(el("world").value)],day=Number(el("day").value);
+ const selected=w.rows.find(r=>r.id===el("mix").value);
+ const base=w.rows[0].snapshots[day],cut=selected.snapshots[day];
+ for(const id of ["tiles","progress","work","routes"])el(id).textContent="";
+ el("assumption").textContent=w.detail;
+ tile("Manual direct",fmt(base.manual_hours_per_delivery),"operator hours per acceptance");
+ tile("Assisted selection",fmt(cut.hours_per_delivery),"operator hours per acceptance");
+ tile("Accepted per batch",fmt(cut.accepted,3),fmt(cut.per100_contacted)+" per 100 contacted");
+ tile("Including partners",fmt(cut.combined_hours_per_delivery),"combined hours per acceptance");
+ let explanation="There are too few accepted deliveries to compare unit labor at this cutoff.";
+ if(Number.isFinite(cut.hours_per_delivery)&&Number.isFinite(base.manual_hours_per_delivery)){
+   const delta=base.manual_hours_per_delivery-cut.hours_per_delivery;
+   explanation="Compared with manual direct, this selection uses "+fmt(Math.abs(delta))+" hours "+(delta>=0?"less":"more")+" per accepted delivery ("+pct(Math.abs(delta)/base.manual_hours_per_delivery)+"). At identical coverage, manual work takes "+fmt(cut.manual_hours_per_delivery)+" hours per acceptance.";
+ }
+ el("explain").textContent=explanation;
+ el("interval").textContent=day===2&&selected.saved_hours_mc95?
+ "Estimated hours saved versus manual direct range from "+fmt(selected.saved_hours_mc95[0])+" to "+fmt(selected.saved_hours_mc95[1])+" across a 95% simulation interval. This captures random draws only.":"Results depend on the assumed minutes saved and on case mix. The same outcomes are used for manual and assisted labor.";
+ const peak=Math.max(1,...selected.stages.map(s=>Math.abs(s.manual-s.assisted)));
+ for(const s of selected.stages){
+   const tr=line("work",s.label);add(tr,"td",fmt(s.manual,1));add(tr,"td",fmt(s.assisted,1));
+   const diff=s.manual-s.assisted,cell=add(tr,"td",fmt(diff,1),diff<0?"loss":"");
+   const bar=add(cell,"span","","track");bar.setAttribute("aria-hidden","true");
+   add(bar,"i").style.width=100*Math.abs(diff)/peak+"%";
+ }
+ const tasks={called:"Conversations",scoped:"Scope confirmed",quoted:"Qualified quote",signed:"Signed",delivered:"Delivered",accepted:"Accepted",open:"Open"};
+ for(const [k,v] of Object.entries(tasks)){
+   const tr=line("progress",v,k==="accepted"?"highlight":"");
+   for(const s of selected.snapshots)add(tr,"td",fmt(s[k],3));
+ }
+ el("actions").textContent="Per batch, "+fmt(selected.contacted)+" unique studios are contacted. "+fmt(selected.held)+" are held at human review and "+fmt(selected.no_route)+" lack a usable route. "+pct(selected.zero_batches)+" of batches end the year without an acceptance.";
+ el("quote").textContent="Median days from contact to quote at day 365 · "+fmt(selected.median_days_to_quote,1)+". Additional channel checks per batch · "+fmt(selected.checks)+".";
+ el("heading").textContent="Compare routes at day "+cut.day;
+ for(const r of w.rows){
+   const tr=line("routes",mixName(r),r===selected?"highlight":["direct","pool","all"].includes(r.id)?"summary":"");
+   add(tr,"td",fmt(r.contacted));
+   for(const k of ["accepted","per100_contacted","per100_assigned","manual_hours_per_delivery","hours_per_delivery","combined_hours_per_delivery"])add(tr,"td",fmt(r.snapshots[day][k],k==="accepted"?3:2));
+ }
+}
+el("sample").textContent=fmt(data.runs,0)+" matched batches · "+data.total+" studios · "+data.eligible+" assigned · "+data.held+" on initial hold";
+el("footer").textContent="Seed "+data.seed+" · Simulation only · "+(data.calibration.reviewed_counts&&Object.keys(data.calibration.reviewed_counts).length?"Includes reviewed scenario inputs":"Prior assumptions only");
+data.worlds.forEach((w,i)=>option("world",String(i),w.label));
+data.worlds[0].rows.forEach(r=>option("mix",r.id,mixName(r)));
+el("world").value="0";el("mix").value="all";el("day").value="2";
+for(const id of ["world","mix","day"])el(id).addEventListener("change",render);
+for(const c of data.channels){
+ const item=add(el("roles"),"article");add(item,"div",c.role,"eyebrow");add(item,"h3",c.label);add(item,"p",c.check);
+}
+for(const [key,value] of Object.entries(data.calibration.values)){
+ const tr=line("inputs",key.replaceAll("_"," ")),n=data.calibration.reviewed_counts[key];
+ add(tr,"td",key.endsWith("_minutes")?fmt(value,1)+" min":pct(value));
+ add(tr,"td",n?"Reviewed · n = "+fmt(n,0):"Assumed");
+}
+render();
+</script>
+</body>
+</html>

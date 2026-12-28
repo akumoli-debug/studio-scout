@@ -1,0 +1,30 @@
+{
+  "id": "pair-replay",
+  "studio": "Vellum Kite Workshop",
+  "game": "Lanterns Over Tair",
+  "person": "Tavi Orel",
+  "github_login": "tavi-vellumkite",
+  "repo": "vellum-kite-demo/lanterns-over-tair",
+  "domain": "vellumkite.example",
+  "job_title": "Technical director",
+  "ask": "one replay script, matching boat sprites and a short input trace",
+  "topic": "replay",
+  "do_not_contact": false,
+  "identity_verified": true,
+  "commits": [
+    {
+      "id": "gh-a001a001a001a001a001a001a001a001a001a001",
+      "text": "Fix replay drift by recording boat inputs on each simulation tick",
+      "url": "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/a001a001a001a001a001a001a001a001a001a001",
+      "author": "tavi-vellumkite"
+    }
+  ],
+  "transcript": [
+    {
+      "id": "pod-1",
+      "text": "Our replay tests use a single crossing so we can spot a boat drifting off course.",
+      "url": "https://vellumkite.example/podcast#t=23",
+      "author": "Tavi Orel"
+    }
+  ]
+}

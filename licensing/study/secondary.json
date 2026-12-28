@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "found": true,
+    "note": "The official SCS simulator forum requires the game log with reports and identifies the Euro Truck Simulator 2 log location.",
+    "url": "https://forum.scssoft.com/viewtopic.php?f=187&t=16653",
+    "queries": 2
+  },
+  {
+    "id": 2,
+    "found": true,
+    "note": "Hinterland instructs players to send the session log before launching the game again.",
+    "url": "https://steamcommunity.com/app/305620/discussions/4/1697168437854880326",
+    "queries": 2
+  },
+  {
+    "id": 3,
+    "found": false,
+    "note": "Unobserved. The Dead Cells support contact page did not expose a request for diagnostic files or reproduction steps.",
+    "url": "https://playdigious.helpshift.com/hc/en/7-dead-cells/contact-us/",
+    "queries": 2
+  },
+  {
+    "id": 4,
+    "found": false,
+    "note": "Unobserved. The troubleshooting post asks for the platform and a description of the issue.",
+    "url": "https://blog.astroneer.space/p/megatech-troubleshooting/",
+    "queries": 2
+  },
+  {
+    "id": 5,
+    "found": false,
+    "note": "Unobserved. The known-issues page links to diagnostics guidance but does not itself request a file or steps for Vermintide 2.",
+    "url": "https://support.fatshark.se/hc/en-us/articles/4408080360337-Known-Issues",
+    "queries": 2
+  },
+  {
+    "id": 6,
+    "found": false,
+    "note": "Unobserved. The patch notes invite detailed crash reports without specifying a required diagnostic.",
+    "url": "https://store.steampowered.com/news/posts/?appids=323190&enddate=1606301937&feed=steam_community_announcements",
+    "queries": 2
+  },
+  {
+    "id": 7,
+    "found": true,
+    "note": "The locked Space Engineers bug-report guide asks for reproduction steps and the affected session's log.",
+    "url": "https://steamcommunity.com/app/244850/discussions/1/523897653318639486/",
+    "queries": 2
+  },
+  {
+    "id": 8,
+    "found": false,
+    "note": "Unobserved. The notes describe automated version capture and a planned save attachment option, without explicitly requesting either from reporters.",
+    "url": "https://store.steampowered.com/news/posts/?appids=466560&enddate=1710439225&feed=steam_community_announcements",
+    "queries": 2
+  },
+  {
+    "id": 9,
+    "found": false,
+    "note": "Unobserved. No first-party reporting instructions surfaced within the search limit.",
+    "url": null,
+    "queries": 2
+  },
+  {
+    "id": 10,
+    "found": false,
+    "note": "Unobserved. A Steam thread mentions reproduction instructions, but the first-party status of its author could not be confirmed.",
+    "url": null,
+    "queries": 2
+  },
+  {
+    "id": 11,
+    "found": true,
+    "note": "Crate's Grim Dawn public test guide asks reporters to put the build number in the issue title.",
+    "url": "https://forums.crateentertainment.com/t/reporting-bugs-in-public-testing-please-read/109774",
+    "queries": 2
+  },
+  {
+    "id": 12,
+    "found": false,
+    "note": "Unobserved. The developer FAQ refers bugs to a form without naming a required diagnostic.",
+    "url": "https://steamcommunity.com/app/367520/discussions/0/154642447927846483",
+    "queries": 2
+  },
+  {
+    "id": 13,
+    "found": false,
+    "note": "Unobserved. Indexed mobile hotfix notes request device details for a display problem.",
+    "url": "https://forums.terraria.org/index.php?threads%2Fterraria-mobile-1-3-post-launch-hotfixes-build-notes.82436%2F=",
+    "queries": 2
+  },
+  {
+    "id": 14,
+    "found": true,
+    "note": "The Kenshi reporting guide requests reproduction steps and a crash dump for unexpected exits.",
+    "url": "https://steamcommunity.com/app/233860/discussions/1/6126615404775054838/",
+    "queries": 2
+  },
+  {
+    "id": 15,
+    "found": true,
+    "note": "Ludeon's indexed RimWorld reporting guide asks for steps that reproduce the problem and recommends a save when reproduction is difficult.",
+    "url": "https://ludeon.com/forums/index.php?topic=513.0",
+    "queries": 2
+  },
+  {
+    "id": 16,
+    "found": true,
+    "note": "The Sniper Elite 5 reporting checklist asks Steam players for a save and requests context from immediately before the issue.",
+    "url": "https://support.rebellion.com/hc/en-gb/articles/5338784596637-I-ve-found-a-bug-How-should-I-report-it",
+    "queries": 1
+  },
+  {
+    "id": 17,
+    "found": true,
+    "note": "Hello Games' No Man's Sky help center asks for saves to recreate the issue and recent crash dumps.",
+    "url": "https://hellogames.zendesk.com/hc/en-us/articles/115000520485-I-have-an-issue-to-report",
+    "queries": 2
+  },
+  {
+    "id": 18,
+    "found": false,
+    "note": "Unobserved. The official Bloons TD 6 thread requests a clear description and screenshots where useful.",
+    "url": "https://steamcommunity.com/app/960090/discussions/0/3561682880014819522/",
+    "queries": 2
+  },
+  {
+    "id": 19,
+    "found": false,
+    "note": "Unobserved. The instructions point to known issues and official support channels without an explicit diagnostic request.",
+    "url": "https://steamcommunity.com/app/261550/discussions/17/2968397584539417046/",
+    "queries": 2
+  },
+  {
+    "id": 20,
+    "found": true,
+    "note": "Facepunch asks for the most recent Rust crash dump and a description of what was happening in the game.",
+    "url": "https://support.facepunchstudios.com/hc/en-us/articles/5060859342737-How-to-find-Rust-s-crash-dmp-files?sort_by=votes",
+    "queries": 2
+  },
+  {
+    "id": 21,
+    "found": true,
+    "note": "Subset Games' indexed support instructions request a game log and identify the log for Into the Breach.",
+    "url": "https://www.subsetgames.com/contact.html",
+    "queries": 2
+  },
+  {
+    "id": 22,
+    "found": true,
+    "note": "The official Stardew Valley 1.6 reporting guide asks for the version and build number, along with the affected save.",
+    "url": "https://forums.stardewvalley.net/threads/please-read-this-before-reporting-1-6.31177/",
+    "queries": 2
+  },
+  {
+    "id": 23,
+    "found": false,
+    "note": "Unobserved. An official Broforce hotfix announcement listed repairs without a structured reporting request.",
+    "url": "https://store.steampowered.com/news/posts/?enddate=1703157893&feed=steam_community_announcements",
+    "queries": 2
+  },
+  {
+    "id": 24,
+    "found": false,
+    "note": "Unobserved. The support site explains where saves are stored without asking for one in a defect report.",
+    "url": "https://www.spiderwebsoftware.com/geneforge2/support.html",
+    "queries": 2
+  },
+  {
+    "id": 25,
+    "found": true,
+    "note": "Weather Factory asks for the Book of Hours version, autosave and player log.",
+    "url": "https://weatherfactory.biz/bhsupport/",
+    "queries": 1
+  },
+  {
+    "id": 26,
+    "found": false,
+    "note": "Unobserved. The patch notes direct players to a known-issues discussion without specifying files or reproduction steps.",
+    "url": "https://store.steampowered.com/news/posts/?appids=674930&enddate=1637860448&feed=steam_community_announcements",
+    "queries": 2
+  },
+  {
+    "id": 27,
+    "found": false,
+    "note": "Unobserved. The developer FAQ suggests checking local debug files without asking reporters to send them.",
+    "url": "https://steamcommunity.com/app/1410710/discussions/2/2970646211831601617/",
+    "queries": 2
+  },
+  {
+    "id": 28,
+    "found": false,
+    "note": "Unobserved. The studio page offered no reporting instructions specific to the original Reigns.",
+    "url": "https://www.nerial.co.uk/about-us",
+    "queries": 2
+  },
+  {
+    "id": 29,
+    "found": false,
+    "note": "Unobserved. The patch notes ask players to use the in-game reporting menu without naming a diagnostic to supply.",
+    "url": "https://store.steampowered.com/oldnews/?appgroupname=Tactical+Breach+Wizards&appids=1043810&feed=steam_community_announcements&l=spanish",
+    "queries": 2
+  },
+  {
+    "id": 30,
+    "found": false,
+    "note": "Unobserved. The display troubleshooting article gives a workaround and a support route without a diagnostic request.",
+    "url": "https://support.thebehemoth.com/hc/en-us/articles/204779439-When-I-launch-the-game-I-only-see-a-black-screen-but-hear-game-audio",
+    "queries": 2
+  }
+]

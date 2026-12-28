@@ -1,0 +1,24 @@
+{
+  "id": "studio-scope-v1",
+  "allowed_uses": [
+    "evaluation"
+  ],
+  "min_days": 30,
+  "max_days": 365,
+  "required_kinds": [
+    "code",
+    "art",
+    "chat",
+    "tickets",
+    "drives"
+  ],
+  "access": "recipient_only",
+  "windows": [
+    60,
+    180,
+    365
+  ],
+  "privacy_required": true,
+  "provisional": true,
+  "phrase": "source code, original visuals and related chat, ticket and shared drive records"
+}

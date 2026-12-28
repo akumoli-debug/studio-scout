@@ -1,0 +1,362 @@
+{
+  "cases": [
+    {
+      "case": "business",
+      "status": "review_only",
+      "reason": "Manual review required",
+      "variants": [
+        {
+          "subject": "A paid replay pilot for Lanterns Over Tair",
+          "body": "Hi Tavi,\n\nI saw the studio update “Record replay inputs for each river crossing”. On the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course.\n\nI’m proposing a paid pilot covering one replay script, matching boat sprites and a short input trace. The scope is 90 days of internal AI evaluation only, with no training or onward sharing.\n\nCould your team isolate that interaction for a pilot?\n\nBest,\n[Sender]",
+          "ledger": [
+            {
+              "clause": "I saw the studio update “Record replay inputs for each river crossing”.",
+              "source_id": "release-1",
+              "author": "Vellum Kite Workshop",
+              "url": "https://example.org/announcements",
+              "excerpt": "Record replay inputs for each river crossing",
+              "source_type": "studio update"
+            },
+            {
+              "clause": "On the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course.",
+              "source_id": "pod-1",
+              "author": "Tavi Orel",
+              "url": "https://example.org/transcript",
+              "excerpt": "Our replay tests use a single crossing so we can spot a boat drifting off course.",
+              "source_type": "podcast"
+            }
+          ],
+          "style": "scope",
+          "word_count": 80
+        },
+        {
+          "subject": "Lanterns Over Tair | Pricing a small test",
+          "body": "Hi Tavi,\n\nI’m scoping a paid pilot for one replay script, matching boat sprites and a short input trace.\n\nOn the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course. That reminded me of the studio update “Record replay inputs for each river crossing”.\n\nThe pilot covers 90 days of internal AI evaluation only, no training or onward sharing. What fee range would make this worthwhile?\n\nBest,\n[Sender]",
+          "ledger": [
+            {
+              "clause": "On the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course.",
+              "source_id": "pod-1",
+              "author": "Tavi Orel",
+              "url": "https://example.org/transcript",
+              "excerpt": "Our replay tests use a single crossing so we can spot a boat drifting off course.",
+              "source_type": "podcast"
+            },
+            {
+              "clause": "Record replay inputs for each river crossing",
+              "source_id": "release-1",
+              "author": "Vellum Kite Workshop",
+              "url": "https://example.org/announcements",
+              "excerpt": "Record replay inputs for each river crossing",
+              "source_type": "studio update"
+            }
+          ],
+          "style": "budget",
+          "word_count": 79
+        }
+      ],
+      "evidence": [
+        {
+          "id": "release-1",
+          "author": "Vellum Kite Workshop",
+          "url": "https://example.org/announcements",
+          "text": "Record replay inputs for each river crossing"
+        },
+        {
+          "id": "pod-1",
+          "author": "Tavi Orel",
+          "url": "https://example.org/transcript",
+          "text": "Our replay tests use a single crossing so we can spot a boat drifting off course."
+        }
+      ],
+      "interview": [
+        {
+          "id": "studio-01",
+          "url": "https://example.org/interview",
+          "author": "Tavi Orel",
+          "text": "We reproduce replay drift using one boat crossing."
+        }
+      ],
+      "payload": {
+        "studio": "Vellum Kite Workshop",
+        "person": "Tavi Orel",
+        "title": "Technical director",
+        "subject": "A paid replay pilot for Lanterns Over Tair",
+        "body": "Hi Tavi,\n\nI saw the studio update “Record replay inputs for each river crossing”. On the podcast, you mentioned that your replay tests use a single crossing so you can spot a boat drifting off course.\n\nI’m proposing a paid pilot covering one replay script, matching boat sprites and a short input trace. The scope is 90 days of internal AI evaluation only, with no training or onward sharing.\n\nCould your team isolate that interaction for a pilot?\n\nBest,\n[Sender]",
+        "status": "review_only",
+        "draft_id": "case-business",
+        "source_urls": [
+          "https://example.org/announcements",
+          "https://example.org/transcript"
+        ]
+      },
+      "calls": [
+        "api.apollo.io",
+        "api.clay.com"
+      ],
+      "mocked_calls": 2,
+      "network_attempts": 0,
+      "clay_attempts": 1
+    },
+    {
+      "case": "partner",
+      "status": "review_only",
+      "reason": "Manual review required",
+      "variants": [
+        {
+          "subject": "A paid replay pilot for Lanterns Over Tair",
+          "body": "Hi Tavi,\n\nI noticed your change to record boat replay inputs to diagnose drift. On the podcast, you mentioned that you replay a single boat crossing to check for drift.\n\nI’m proposing a paid pilot covering one replay script, matching boat sprites and a short input trace. The scope is 90 days of internal AI evaluation only, with no training or onward sharing.\n\nCould your team isolate that interaction for a pilot?\n\nBest,\n[Sender]",
+          "ledger": [
+            {
+              "clause": "I noticed your change to record boat replay inputs to diagnose drift.",
+              "source_id": "gh-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "author": "tavi-vellumkite",
+              "url": "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "excerpt": "Record boat replay inputs to diagnose drift",
+              "source_type": "commit"
+            },
+            {
+              "clause": "On the podcast, you mentioned that you replay a single boat crossing to check for drift.",
+              "source_id": "pod-1",
+              "author": "Tavi Orel",
+              "url": "https://example.org/transcript",
+              "excerpt": "We replay a single boat crossing to check for drift.",
+              "source_type": "podcast"
+            }
+          ],
+          "style": "scope",
+          "word_count": 74
+        },
+        {
+          "subject": "Lanterns Over Tair | Pricing a small test",
+          "body": "Hi Tavi,\n\nI’m scoping a paid pilot for one replay script, matching boat sprites and a short input trace.\n\nOn the podcast, you mentioned that you replay a single boat crossing to check for drift. That reminded me of the commit “Record boat replay inputs to diagnose drift”.\n\nThe pilot covers 90 days of internal AI evaluation only, no training or onward sharing. What fee range would make this worthwhile?\n\nBest,\n[Sender]",
+          "ledger": [
+            {
+              "clause": "On the podcast, you mentioned that you replay a single boat crossing to check for drift.",
+              "source_id": "pod-1",
+              "author": "Tavi Orel",
+              "url": "https://example.org/transcript",
+              "excerpt": "We replay a single boat crossing to check for drift.",
+              "source_type": "podcast"
+            },
+            {
+              "clause": "Record boat replay inputs to diagnose drift",
+              "source_id": "gh-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "author": "tavi-vellumkite",
+              "url": "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "excerpt": "Record boat replay inputs to diagnose drift",
+              "source_type": "commit"
+            }
+          ],
+          "style": "budget",
+          "word_count": 72
+        }
+      ],
+      "evidence": [
+        {
+          "id": "gh-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "author": "tavi-vellumkite",
+          "url": "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "text": "Record boat replay inputs to diagnose drift"
+        },
+        {
+          "id": "pod-1",
+          "author": "Tavi Orel",
+          "url": "https://example.org/transcript",
+          "text": "We replay a single boat crossing to check for drift."
+        }
+      ],
+      "interview": [
+        {
+          "id": "studio-01",
+          "url": "https://example.org/interview",
+          "author": "Tavi Orel",
+          "text": "We reproduce replay drift using one boat crossing."
+        }
+      ],
+      "payload": {
+        "studio": "Vellum Kite Workshop",
+        "person": "Tavi Orel",
+        "title": "Technical director",
+        "subject": "A paid replay pilot for Lanterns Over Tair",
+        "body": "Hi Tavi,\n\nI noticed your change to record boat replay inputs to diagnose drift. On the podcast, you mentioned that you replay a single boat crossing to check for drift.\n\nI’m proposing a paid pilot covering one replay script, matching boat sprites and a short input trace. The scope is 90 days of internal AI evaluation only, with no training or onward sharing.\n\nCould your team isolate that interaction for a pilot?\n\nBest,\n[Sender]",
+        "status": "review_only",
+        "draft_id": "case-partner",
+        "source_urls": [
+          "https://github.com/vellum-kite-demo/lanterns-over-tair/commit/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "https://example.org/transcript"
+        ]
+      },
+      "calls": [
+        "api.apollo.io",
+        "api.github.com",
+        "api.github.com",
+        "api.clay.com"
+      ],
+      "mocked_calls": 4,
+      "network_attempts": 0,
+      "clay_attempts": 1
+    },
+    {
+      "case": "empty",
+      "status": "review_only",
+      "reason": "Manual review required",
+      "calls": [
+        "api.apollo.io",
+        "api.clay.com"
+      ],
+      "mocked_calls": 2,
+      "network_attempts": 0,
+      "clay_attempts": 1
+    },
+    {
+      "case": "invalid_key",
+      "status": "hold",
+      "reason": "Apollo did not confirm a unique match. Check the provider before retrying.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "quota",
+      "status": "hold",
+      "reason": "Apollo did not confirm a unique match. Check the provider before retrying.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "redirect",
+      "status": "hold",
+      "reason": "Apollo did not confirm a unique match. Check the provider before retrying.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "ambiguous",
+      "status": "hold",
+      "reason": "Apollo did not confirm a unique match. Check the provider before retrying.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "wrong_name",
+      "status": "hold",
+      "reason": "Apollo did not confirm a unique match. Check the provider before retrying.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "wrong_domain",
+      "status": "hold",
+      "reason": "Apollo did not confirm a unique match. Check the provider before retrying.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "wrong_role",
+      "status": "hold",
+      "reason": "Review differing Apollo name, domain or role before drafting",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "optout",
+      "status": "hold",
+      "reason": "Opt-out or missing contact status",
+      "calls": [],
+      "mocked_calls": 0,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "withdrawn",
+      "status": "hold",
+      "reason": "Recheck consent, identity, Apollo title, permissions and draft metadata",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "automation",
+      "status": "hold",
+      "reason": "Confirm an isolated, manual-only destination first.",
+      "calls": [
+        "api.apollo.io"
+      ],
+      "mocked_calls": 1,
+      "network_attempts": 0,
+      "clay_attempts": 0
+    },
+    {
+      "case": "timeout",
+      "status": "hold",
+      "reason": "Provider unavailable or invalid response. Review the request before retrying.",
+      "duplicate_blocked": true,
+      "resolution": {
+        "draft_id": "case-timeout",
+        "decision": "confirmed_absent",
+        "review_ref": "operator-check-001",
+        "prior": "unknown",
+        "at": "2026-12-25T17:03:09.822018+00:00",
+        "automatic_retry": false
+      },
+      "calls": [
+        "api.apollo.io",
+        "api.clay.com"
+      ],
+      "mocked_calls": 2,
+      "network_attempts": 0,
+      "clay_attempts": 1
+    },
+    {
+      "case": "duplicate",
+      "status": "review_only",
+      "reason": "Manual review required",
+      "duplicate_blocked": true,
+      "calls": [
+        "api.apollo.io",
+        "api.clay.com"
+      ],
+      "mocked_calls": 2,
+      "network_attempts": 0,
+      "clay_attempts": 1
+    }
+  ],
+  "mocked_calls": 21,
+  "counts": {
+    "api.apollo.io": 14,
+    "api.github.com": 2,
+    "api.clay.com": 5
+  },
+  "network_attempts": 0,
+  "sends": 0
+}

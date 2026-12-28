@@ -1,0 +1,526 @@
+{
+  "namespace": "simulation",
+  "engine": "apple",
+  "held": 1,
+  "motions": {
+    "growth": {
+      "companies": 7,
+      "calls": 7,
+      "cards": [
+        {
+          "topic": "proof",
+          "companies": 4,
+          "calls": 4,
+          "question_gaps": 2,
+          "unreviewed": 0,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 1,
+                "blocked": 1,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 1,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 1,
+                "pending": 0
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 2,
+            "blocked": 2,
+            "pending": 0
+          },
+          "stages": {
+            "open": 2,
+            "next_step": 2
+          },
+          "draft": "What is the added value of the proposed solution?",
+          "title": "What will this test catch?",
+          "ask": "Which failure would your current benchmark miss? Let’s make that the pass condition.",
+          "show": "In the fictional ferry test, a one-line fix passes one of three checks. The corrected bow passes all three. Would that distinction change a decision?",
+          "drill": "Ask for one failure mode, then run the docking test against it.",
+          "avoid": "Never present the ferry result as model performance or customer evidence."
+        },
+        {
+          "topic": "budget",
+          "companies": 2,
+          "calls": 2,
+          "question_gaps": 0,
+          "unreviewed": 0,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 1
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 1,
+                "pending": 0
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 0,
+            "blocked": 1,
+            "pending": 1
+          },
+          "stages": {
+            "open": 2
+          },
+          "draft": "What is the most difficult part of pricing the files?",
+          "title": "The cost is unclear",
+          "ask": "Which part is hardest to price, the work to prepare the files or the right to use them?",
+          "show": "We can sketch two separate lines for preparation and a limited license. Which one needs review first?",
+          "drill": "Separate the two costs and identify who reviews the estimate.",
+          "avoid": "Do not name a rate, promise payment or imply a purchase."
+        },
+        {
+          "topic": "adoption",
+          "companies": 1,
+          "calls": 1,
+          "question_gaps": 1,
+          "unreviewed": 1,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 0,
+            "blocked": 0,
+            "pending": 0
+          },
+          "stages": {},
+          "draft": null,
+          "title": "It won’t fit our workflow",
+          "ask": "What’s the smallest input your existing evaluation harness can run?",
+          "show": "The mock task pairs one input trace with one expected frame. Which field would your harness need next?",
+          "drill": "Map one input and one expected output before discussing scale.",
+          "avoid": "Avoid promising compatibility or access to any partner files."
+        }
+      ]
+    },
+    "publisher": {
+      "companies": 8,
+      "calls": 8,
+      "cards": [
+        {
+          "topic": "isolation",
+          "companies": 4,
+          "calls": 4,
+          "question_gaps": 1,
+          "unreviewed": 0,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 1,
+                "blocked": 1,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 1,
+                "blocked": 0,
+                "pending": 1
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 2,
+            "blocked": 1,
+            "pending": 1
+          },
+          "stages": {
+            "open": 2,
+            "qualified_quote": 1,
+            "accepted": 1
+          },
+          "draft": null,
+          "title": "Pulling one piece is too much work",
+          "ask": "Could a closed bug ticket identify a replay, the matching sprite and one routine from the same build?",
+          "show": "The ferry brief pairs one move with one visual check. Could we start with a list of what exists, without any files?",
+          "drill": "Start with a resolved defect. Ask for an inventory and a separate effort estimate.",
+          "avoid": "Do not request an entire repository or assume extraction is free."
+        },
+        {
+          "topic": "scope",
+          "companies": 2,
+          "calls": 2,
+          "question_gaps": 1,
+          "unreviewed": 0,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 1,
+                "blocked": 0,
+                "pending": 0
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 1,
+                "blocked": 0,
+                "pending": 0
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 2,
+            "blocked": 0,
+            "pending": 0
+          },
+          "stages": {
+            "signed": 1,
+            "qualified_quote": 1
+          },
+          "draft": null,
+          "title": "Where will the data go?",
+          "ask": "Which uses must be excluded before your team can consider an evaluation?",
+          "show": "Our proposed scope is 90 days of internal evaluation only. Training and onward sharing are excluded. What else needs review?",
+          "drill": "Restate the proposed purpose and ask what must be excluded.",
+          "avoid": "Any expanded use needs separate review. Never imply a license exists."
+        },
+        {
+          "topic": "authority",
+          "companies": 1,
+          "calls": 1,
+          "question_gaps": 0,
+          "unreviewed": 0,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 1,
+                "pending": 0
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 0,
+            "blocked": 1,
+            "pending": 0
+          },
+          "stages": {
+            "open": 1
+          },
+          "draft": "What is the chain of title for the artwork, and who is the decision maker for approval of the matching routine?",
+          "title": "Who can authorize this?",
+          "ask": "Who controls the original art, and who can approve use of the matching routine?",
+          "show": "We can mark code, art and third-party material separately on a blank checklist. Which line needs a different reviewer?",
+          "drill": "Map the rights holder for each component before requesting files.",
+          "avoid": "A publisher credit or a verbal yes cannot clear rights."
+        },
+        {
+          "topic": "security",
+          "companies": 1,
+          "calls": 1,
+          "question_gaps": 0,
+          "unreviewed": 0,
+          "scores": {
+            "ask": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 1
+              }
+            },
+            "show": {
+              "initial": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              },
+              "repeat": {
+                "cleared": 0,
+                "blocked": 0,
+                "pending": 0
+              }
+            }
+          },
+          "preferred": "ask",
+          "decision": "Insufficient reviewed outcomes",
+          "outcomes": {
+            "cleared": 0,
+            "blocked": 0,
+            "pending": 1
+          },
+          "stages": {
+            "open": 1
+          },
+          "draft": "What metadata, if any, could you discuss without exposing source code?",
+          "title": "Source code cannot leave",
+          "ask": "Which metadata, if any, could you discuss without exposing source code?",
+          "show": "The fictional example uses a file inventory first. Would an empty checklist be appropriate for your security reviewer?",
+          "drill": "Keep files in place and ask whether a metadata review is permissible.",
+          "avoid": "Never request credentials, bypass controls or promise secure transfer."
+        }
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "call": 1,
+      "motion": "growth",
+      "source": "gong",
+      "unit": 2,
+      "detected": "proof",
+      "topic": "proof",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 2,
+      "motion": "growth",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "proof",
+      "topic": "proof",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 3,
+      "motion": "growth",
+      "source": "gong",
+      "unit": 2,
+      "detected": "proof",
+      "topic": "proof",
+      "reply": "no_question",
+      "corrected": false
+    },
+    {
+      "call": 3,
+      "motion": "growth",
+      "source": "gong",
+      "unit": 4,
+      "detected": "none",
+      "topic": "none",
+      "reply": "no_reply",
+      "corrected": false
+    },
+    {
+      "call": 4,
+      "motion": "growth",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "proof",
+      "topic": "proof",
+      "reply": "no_question",
+      "corrected": false
+    },
+    {
+      "call": 5,
+      "motion": "growth",
+      "source": "gong",
+      "unit": 2,
+      "detected": "budget",
+      "topic": "budget",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 6,
+      "motion": "growth",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "authority",
+      "topic": "adoption",
+      "reply": "no_question",
+      "corrected": true
+    },
+    {
+      "call": 7,
+      "motion": "growth",
+      "source": "gong",
+      "unit": 2,
+      "detected": "budget",
+      "topic": "budget",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 8,
+      "motion": "publisher",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "isolation",
+      "topic": "isolation",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 9,
+      "motion": "publisher",
+      "source": "gong",
+      "unit": 2,
+      "detected": "isolation",
+      "topic": "isolation",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 10,
+      "motion": "publisher",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "isolation",
+      "topic": "isolation",
+      "reply": "no_question",
+      "corrected": false
+    },
+    {
+      "call": 11,
+      "motion": "publisher",
+      "source": "gong",
+      "unit": 2,
+      "detected": "isolation",
+      "topic": "isolation",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 12,
+      "motion": "publisher",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "authority",
+      "topic": "scope",
+      "reply": "no_question",
+      "corrected": true
+    },
+    {
+      "call": 13,
+      "motion": "publisher",
+      "source": "gong",
+      "unit": 2,
+      "detected": "scope",
+      "topic": "scope",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 14,
+      "motion": "publisher",
+      "source": "chorus",
+      "unit": 2,
+      "detected": "authority",
+      "topic": "authority",
+      "reply": "question",
+      "corrected": false
+    },
+    {
+      "call": 15,
+      "motion": "publisher",
+      "source": "gong",
+      "unit": 2,
+      "detected": "security",
+      "topic": "security",
+      "reply": "question",
+      "corrected": false
+    }
+  ]
+}

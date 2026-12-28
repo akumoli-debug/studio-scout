@@ -1,0 +1,14 @@
+{
+  "files": {
+    "reviewer/control.json": "d2f0330ce1e7b38739d37d6db88e952814a5febb18a6f99d7e709a024b644cdf",
+    "reviewer/held_out.json": "1074de5af5a1d0c8b387705ca2b402e2734f1224bf27322409349db99ae498d0",
+    "reviewer/repairs.py": "83730042692d6165cdde807255ad14580cb3b6d179dcff76a0b91aaa17fd5d2f",
+    "solver/TASK.md": "5750ae425f7d52bae57700d63fe1367153eeeb097a90d5cdda9507557cf14781",
+    "solver/art.json": "b76023bdca98ecc510ac6e96e42e351edccaa4655d0c424da5ed6b5fb9b4c857",
+    "solver/crossing.py": "4976020f60fc14abe422e8a9723842a9ebefefe100208db231d25a047aaad869",
+    "solver/layout.json": "fcbe3f6ab48ab35c5f76036b2e1d35eb23b7426b5ace41a92fdb3bc298f31512",
+    "solver/trace.json": "409eb3691ac9198ce651cc22c6a1a3515a857850509456c34d1d38eacaecd37d"
+  },
+  "revision": "night-ferry-2",
+  "runner_sha256": "6306fcebc48c8c413a454a15a9966db1c40d7412910960403efa4d23339e80d9"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "case-catalog",
+  "studio": "Vellum Kite Workshop",
+  "game": "Lanterns Over Tair",
+  "person": "Tavi Orel",
+  "domain": "vellumkite.example",
+  "job_title": "Technical director",
+  "ask": "one replay script, matching boat sprites and a short input trace",
+  "topic": "replay",
+  "do_not_contact": false,
+  "identity_verified": true,
+  "transcript": [
+    {
+      "id": "pod-1",
+      "text": "Our replay tests use a single crossing so we can spot a boat drifting off course.",
+      "url": "https://vellumkite.example/podcast#t=23",
+      "author": "Tavi Orel"
+    }
+  ],
+  "sources_permitted": true,
+  "contact_reviewed": true,
+  "reviewed_on": "2026-12-25",
+  "external_processing_allowed": false,
+  "clay_review_allowed": false,
+  "announcements": [
+    {
+      "id": "release-1",
+      "text": "Record replay inputs for each river crossing",
+      "author": "Vellum Kite Workshop",
+      "url": "https://vellumkite.example/news/replay"
+    }
+  ],
+  "review_destination": {
+    "mode": "manual_review",
+    "sequences_enabled": false,
+    "downstream_automation": false
+  }
+}
