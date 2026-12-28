@@ -2,9 +2,9 @@
 
 Studio Scout helps teams license game source code, artwork and production records for AI evaluation. Its agents are Python modules that share a local case record. People approve outreach, terms and final delivery. The software cannot send email, sign contracts or buy data.
 
-**[Try the interactive demo →](https://akumoli-debug.github.io/studio-scout/)**
+**[Open the interactive demo →](https://akumoli-debug.github.io/studio-scout/)**
 
-Choose a contact route, approve or pause the first message, and check the studio’s files. After you accept the delivery, try changing the source file to see why the case reopens. The demo runs in your browser and sends nothing.
+Work through a fictional license for *Clockwork Port*. Choose who to contact, check whether the artist gave the studio permission and decide whether to accept the files. The demo runs in your browser.
 
 ## How the agents work together
 

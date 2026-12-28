@@ -4,65 +4,65 @@
 // tests/test_growth_workflow.py. There is no connection to operator records.
 const stages = [
   {
-    label: "Discovery", day: "Day 0", icon: "search", title: "Find the right contact",
+    label: "Discovery", day: "Day 0", icon: "search", title: "Who should we contact?",
     agents: [
-      ["Scout", "Finds Tide’s licensing page and links it to Clockwork Port."],
-      ["Route planner", "Checks 15 routes using one studio brief. Three are shown below."]
+      ["Scout", "Tide lists a licensing desk for Clockwork Port."],
+      ["Route planner", "Checked 15 routes. Only one lists a licensing contact for this game."]
     ],
-    task: "Choose a route", action: "Confirm route",
+    task: "Choose a contact", action: "Use this route",
     event: "You verified the studio listing and chose Tide’s licensing desk."
   },
   {
-    label: "Outreach", day: "Days 0–3", icon: "chat", title: "Review the first question",
+    label: "Outreach", day: "Days 0–3", icon: "chat", title: "What should we ask Tide?",
     agents: [
-      ["Call coach", "Earlier calls raised two concerns. Buyers worry about cost. Studios worry about separating files."],
-      ["Approach", "Uses both concerns to draft one question about preparation costs."]
+      ["Call coach", "Buyers need a price. Studios need to know how much work it’ll take to pull the files."],
+      ["Approach", "Ask for a prep estimate first. Tide can keep the files in-house."]
     ],
-    approval: 1, task: "Review the draft and contact permission", action: "Approve outreach",
+    approval: 1, task: "Draft for Tide’s licensing desk", action: "Approve outreach",
     event: "You approved the draft. In the story, an operator contacts Tide on day 1 and receives a reply on day 3."
   },
   {
-    label: "Rights & scope", day: "Days 4–6", icon: "key", title: "Check who owns the rights",
+    label: "Rights & scope", day: "Days 4–6", icon: "key", title: "Can Tide license the artwork?",
     agents: [
-      ["Authority", "Tide replied. Its signer is confirmed, but the artist’s original contract needs a separate check."],
-      ["Scope", "Keeps the quote on hold until someone verifies rights to all five items for this use."]
+      ["Authority", "Tide confirmed who can sign. The credits list a freelance artist."],
+      ["Scope", "Four items have clear paperwork. The quote depends on what the artist’s agreement allows."]
     ],
-    task: "Check the missing artwork evidence", action: "Confirm scope",
+    task: "Rights for this release", action: "Confirm scope",
     event: "You checked the artist’s grant, the authorized signer and the five items. Both sides agreed on scope."
   },
   {
-    label: "Quote & terms", day: "Days 9–10", icon: "quote", title: "Review the studio’s quote",
+    label: "Quote & terms", day: "Days 9–10", icon: "quote", title: "Does the quote fit the brief?",
     agents: [
-      ["Pricing", "Separates the cost of preparing the files from the license fee in Tide’s day 9 quote."],
-      ["Buyer review", "After you approve terms, the buyer review reuses the checked scope and quote to skip two repeat questions."]
+      ["Pricing", "Tide itemized its quote on day 9. File preparation is a separate charge."],
+      ["Buyer review", "Once you approve the terms, the buyer can skip two questions Tide already answered."]
     ],
-    approval: 2, task: "Approve the price and allowed use", action: "Approve terms",
+    approval: 2, task: "Tide’s quote", action: "Approve terms",
     event: "You approved the itemized quote for 180 days of evaluation by the buyer alone."
   },
   {
-    label: "Signature", day: "Day 44", icon: "pen", title: "Record the signed license",
+    label: "Signature", day: "Day 44", icon: "pen", title: "Both parties signed. What counts?",
     agents: [
-      ["License tracker", "Keeps the approved quote, signed agreement and accepted delivery as three separate milestones."],
-      ["Delivery planner", "Uses the list attached to the agreement to prepare five file checks."]
+      ["License tracker", "Tide and the buyer signed on day 44. The agreement is ready to record."],
+      ["Delivery planner", "The signed list names five files. The buyer still needs to check the delivery."]
     ],
-    task: "Confirm both parties signed outside Studio Scout", action: "Record signature",
+    task: "Case record", action: "Record signature",
     event: "Both parties signed outside the app. You recorded one license. No delivery was accepted yet."
   },
   {
-    label: "Delivery", day: "Day 123", icon: "box", title: "Verify the delivery",
+    label: "Delivery", day: "Day 123", icon: "box", title: "Do the files match?",
     agents: [
-      ["File verifier", "Compares five sample files with the signed list. A changed file blocks acceptance."],
-      ["Final review", "Checks for separate verification, legal review and technical sign-off before counting the delivery."]
+      ["File verifier", "Each file on the signed list has a fingerprint. A single mismatch stops acceptance."],
+      ["Final review", "You can approve only after an independent file check and legal and technical reviews."]
     ],
-    approval: 3, task: "Inspect the package before accepting it", action: "Accept delivery",
+    approval: 3, task: "Delivery checklist", action: "Accept delivery",
     event: "A verifier matched all five files. With the reviews on record, you gave the separate final approval."
   }
 ];
 
 const routes = [
-  ["Licensing desk", "Listed by Tide", "The studio’s own listing invites licensing inquiries. A reviewer still needs to approve the message."],
-  ["Publisher", "Distribution only", "This publisher handles distribution. There’s no evidence it can discuss Tide’s code or artwork. Try the licensing desk."],
-  ["Freelancer", "No referral consent", "A former artist knows the team, but neither side has opted in to an introduction. Try the licensing desk."],
+  ["Licensing desk", "Tide invites licensing inquiries.", "The studio’s own listing invites licensing inquiries. A reviewer still needs to approve the message."],
+  ["Publisher", "The deal covers distribution only.", "This publisher handles distribution. There’s no evidence it can discuss Tide’s code or artwork. Try the licensing desk."],
+  ["Freelancer", "No consent for an introduction.", "A former artist knows the team, but neither side has opted in to an introduction. Try the licensing desk."],
   ["Direct", "Business contact", "Verify the identity of the studio and permission to discuss this title."],
   ["Inbound", "Seller request", "Match the inquiry to the title and the person who can decide."],
   ["Fund", "Portfolio team", "Look for a studio-approved introduction, without sharing portfolio data."],
@@ -111,12 +111,12 @@ function timeline() {
       <button data-step="${i}" ${current ? 'aria-current="step"' : ""}
         aria-label="${s.label}, ${s.day}${s.approval ? ", manual approval" : ""}, ${done ? "completed" : i === state.completed ? "in progress" : "preview"}">
         <span class="marker">${done ? icon("check") + '<span class="number">' + (i+1) + "</span>" : pixel(s.icon)}</span>
-        <span class="step-name">${s.label}<small>${s.day}</small></span>
+        <span class="step-name">${s.label}</span>
         ${s.approval ? '<span class="approval-dot" title="Manual approval">'+icon("person")+'</span>' : ""}
       </button></li>`;
   }).join("");
-  $("#timeline").innerHTML = `<div class="timeline-top"><h2 class="label">Case timeline</h2><span>${state.completed} / 6</span></div>
-    <ol>${items}</ol><div class="legend">${icon("person")} Manual approval</div>`;
+  $("#timeline").innerHTML = `<div class="timeline-top"><h2>Case progress</h2><span>${state.completed} / 6</span></div>
+    <ol>${items}</ol><div class="legend">${icon("person")} Requires approval</div>`;
 }
 
 function artifact(i, live) {
@@ -124,20 +124,20 @@ function artifact(i, live) {
     case 0:
       return `<fieldset class="routes"><legend class="sr">Contact route</legend>${routes.slice(0, 3).map(([name, hint], n) =>
         `<label><input type="radio" name="route" value="${n}" ${state.route === n ? "checked" : ""} ${!live ? "disabled" : ""}>
-          <span>${name}<small>${hint}</small></span></label>`).join("")}</fieldset>
+          <span><strong>${name}</strong><small>${hint}</small></span></label>`).join("")}</fieldset>
         ${state.route ? notice(routes[state.route][2], "alert") : ""}`;
     case 1:
       return `<blockquote>“Could you estimate preparation separately without transferring files?”</blockquote>
-        <p class="note">Tide’s desk invites licensing inquiries. Approval lets a person send the draft in this simulation.</p>`;
+        <p class="note">A team member would send this manually. Approving here only advances the demo.</p>`;
     case 2:
       return fileList("scope") + (state.art
-        ? notice("The artist’s grant covers the original art for this evaluation. The reviewer confirms Tide can sign for all five items.", "check")
-        : `<p class="note">The studio credits an outside artist. Check whether Tide can license that artwork.</p>`);
+        ? notice("The artist’s agreement allows Tide to license the art for this evaluation. All five items can go into the quote.", "check")
+        : `<p class="note">Did the artist give Tide the right to license the artwork for AI evaluation?</p>`);
     case 3:
       return `<div class="figures"><div>Preparation<strong>$20</strong></div><div>License fee<strong>$80</strong></div><div>Total quote<strong>$100</strong></div></div>
-        <p class="note">Illustrative USD amounts. Nonexclusive, buyer-only AI evaluation for 180 days. No training or redistribution.</p>`;
+        <p class="note">Example prices in USD. The buyer gets 180 days for AI evaluation. Tide keeps ownership. Training and redistribution are excluded.</p>`;
     case 4:
-      return counts(true) + '<p class="note">The studio and buyer signed the agreed terms on day 44. Recording the signature leaves acceptance pending.</p>';
+      return counts(true) + '<p class="note">Record the agreement signed outside Studio Scout. The delivery count stays at zero.</p>';
     case 5:
       return fileList("delivery") + checkMessage();
   }
@@ -165,11 +165,11 @@ function notice(message, type) {
 
 function checkMessage() {
   switch (state.check) {
-    case "match": return accepted() ? notice("All five files match. The final reviewer accepted this delivery.", "check") : notice("All five files match. The independent verifier, legal reviewer and technical reviewer have signed off in this case. Final approval is yours.", "check");
-    case "mismatch": return notice("The source file changed. Only four files match. Acceptance is blocked until the original is restored, verified and approved again.", "alert");
+    case "match": return accepted() ? notice("All five files match. The final reviewer accepted this delivery.", "check") : notice("All five files match. The independent check passed and both reviewers signed off. You have the final call.", "check");
+    case "mismatch": return notice("The source file changed. Only four files match. Accepted deliveries dropped to zero. Restore the original and repeat the check before approving.", "alert");
     case "checking": return '<p class="note">Comparing file fingerprints…</p>';
     case "error": return notice("This browser could not verify the files. Open the HTTPS version in a browser that supports Web Crypto.", "alert");
-    default: return '<p class="note">Act as the independent verifier. Your browser will compare five harmless text samples to their expected fingerprints.</p>';
+    default: return '<p class="note">Run the independent check on five sample files. The comparison happens in your browser.</p>';
   }
 }
 
@@ -207,15 +207,15 @@ function actions(stage, live) {
 }
 
 function finished() {
-  return `<div class="topline"><span class="label">Day 123 · Case complete</span>${logButton()}</div>
+  return `<div class="topline"><span class="label">Case closed <span>/</span> Day 123</span>${logButton()}</div>
     <h2 id="title"><span class="seal">${icon("check")}</span>Delivery accepted</h2>
-    <p>Tide’s five files match the signed agreement. An independent verifier checked the package and a separate reviewer accepted it.</p>
+    <p>Five files checked, one delivery accepted. The buyer can now use the package for the agreed 180-day evaluation.</p>
     ${counts()}
     <div class="result">
-      <strong>What the agents carried forward</strong>
-      <p>One studio brief covered 15 routes. The buyer review skipped two questions already answered. All three approvals stayed with people.</p>
-      ${button("learning", "How feedback changes the next search " + icon("chevron"), "quiet learn")}
-      <p>If the source file changes, Studio Scout withdraws credit for the delivery. Try it with the sample package.</p>
+      <strong>Where the team saved work</strong>
+      <p>The team researched Tide once for all 15 routes. The buyer reused two answers from the scope and price discussions.</p>
+      ${button("learning", "What changes on the next search? " + icon("chevron"), "quiet learn")}
+      <p>Would this still count if the studio sent a different source file?</p>
     </div>
     <div class="actions">${button("change", icon("alert")+"Change source file", "quiet change")}${button("restart", "Run again " + icon("restart"), "primary")}</div>`;
 }
@@ -235,17 +235,18 @@ function render(focus) {
     const status = i > state.completed ? "Preview" : i < state.completed ? "Completed" : state.held ? "On hold" : "";
     const stateLabel = status ? " · " + status : "";
     const hint = state.held && active()
-      ? notice("You put this decision on hold. Nothing can advance until you resume the review and give approval.", "pause")
+      ? notice("On hold. Resume when you’re ready to review this decision.", "pause")
       : i > state.completed ? notice("Preview only. Continue from " + stages[state.completed].label + " to make this decision.", "lock")
       : "";
     workspace.innerHTML = `
-      <div class="topline"><span class="label">Step 0${i+1} / 06 <span>·</span> ${s.day}${stateLabel}</span>${logButton()}</div>
+      <div class="topline"><span class="label">${s.label} <span>/</span> ${s.day}${stateLabel}</span>${logButton()}</div>
       <h2 id="title">${s.title}</h2>
-      <dl class="agents">${s.agents.map(([role, detail]) =>
+      ${i===0 ? '<p class="brief-line">The buyer wants game code, art and production records for a 180-day AI test.</p>' : ''}
+      <dl class="agents" aria-label="Agent notes">${s.agents.map(([role, detail]) =>
         `<div><dt>${role}</dt><dd>${detail}</dd></div>`).join("")}</dl>
       <section class="decision" aria-labelledby="task">
-        <div class="decision-head"><span class="badge ${s.approval ? 'approval' : ''}">${icon("person")}${s.approval ? "Approval " + s.approval + " of 3" : "Manual check"}</span>
-        <h3 id="task">${s.task}</h3></div>
+        <div class="decision-head"><h3 id="task">${s.task}</h3>
+        <span class="badge ${s.approval ? 'approval' : ''}">${icon("person")}${s.approval ? "Approval " + s.approval + " of 3" : "Manual check"}</span></div>
         ${artifact(i, live)}${hint}
       </section>
       ${actions(s, live)}`;
@@ -319,7 +320,7 @@ function handle(action) {
         ${button("close", "Back to case", "primary")}`);
       return;
     case "routes":
-      showDetails("15 routes, one studio", '<p>Each route uses the same brief. A reviewer checks the evidence and chooses one way to proceed.</p><dl class="sheet">' +
+      showDetails("15 routes, one studio", '<p>The planner checked these routes against one studio brief. The first three are the options in Tide’s case.</p><dl class="sheet">' +
         routes.map(([name, , detail]) => `<div><dt>${name}</dt><dd>${detail}</dd></div>`).join("") + "</dl>");
       return;
     case "history":
