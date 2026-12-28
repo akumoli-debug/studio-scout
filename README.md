@@ -1,24 +1,36 @@
 # Studio Scout
 
-Studio Scout helps teams license game source code, artwork and production records for AI evaluation. It runs locally in Python and tracks each deal from the first research lead to a delivery the buyer can verify.
-
-In the fictional game [Night Ferry](publisher/Plain_Brief.md), the boat stops four pixels short of the pier. To test whether a coding agent can fix it, a buyer needs the movement code, ferry sprite, scene layout and replay **from the same build**. The publisher may control distribution while a contractor owns the sprite. Who can license all four pieces together?
-
-Studio Scout puts that question ahead of asking a developer to spend a day packaging files.
+Studio Scout helps teams license game source code, artwork and production records for AI evaluation. Its agents are Python modules that share a local case record. People approve outreach, terms and final delivery. The software cannot send email, sign contracts or buy data.
 
 ## How the agents work together
 
-The agents are Python modules that share a case record. A reviewer chooses a route, approves any outreach, reviews terms and makes the final acceptance decision. The software cannot send email, sign contracts or buy data.
+Could an AI trace a bug report back to the code and artwork behind it? To find out, a buyer wants to license five parts of *Clockwork Port* for 180 days. The request covers source code, original art and redacted copies of chats, tickets and shared drive records.
 
-| Agent | What it passes on |
-| --- | --- |
-| [Research and targeting](studio/channels.py) | One research brief per studio, with separate checks for each route. A publisher can clarify distribution rights. A QA partner might know which build produced the replay. |
-| [Call coach](coach/README.md) | Recurring concerns from reviewed, redacted calls. The targeting and evidence agents use those themes to preview which studios and sources deserve a closer look. |
-| [Approach](studio/agents/approach.py) | One draft question. When a buyer flags cost and the studio says extraction is difficult, it asks “Could you estimate preparation separately without transferring files?” |
-| [Scope and pricing](blocker_lab/FIELD.md) | A checklist for the exact revision and a worksheet separating retrieval costs from the license fee. A second reviewer confirms prior work before the team reuses it. Shared issue IDs keep the same question from resurfacing at the next stage. |
-| [Delivery and review](blocker_lab/WORKFLOW.md) | A file check against the signed schedule and a record of unresolved issues. Reviewers still assess rights and technical quality. The system counts signatures and accepted deliveries separately. |
+Follow **Tide Fixture Ltd**, the fictional studio behind the game, from its licensing desk to an accepted delivery. The dates come from a [scripted rehearsal](blocker_lab/WORKFLOW.md).
 
-**How feedback changes the next search.** In the [workflow test](tests/test_growth_workflow.py), three fictional leads from licensing desks turned out to be the wrong rights holders. The next plan flagged an earlier check of the contracting entity for that route and buyer brief. When one studio opted out, the evidence fell below the threshold and the recommendation disappeared.
+<picture>
+  <source media="(max-width: 600px)" srcset="acquisition_flow/clockwork-port-mobile.svg">
+  <img src="acquisition_flow/clockwork-port.svg" width="840" alt="Clockwork Port timeline. Agents prepare a studio brief, a draft question, a scope check and a quote breakdown. People approve outreach and terms. The day 44 signature becomes one accepted delivery on day 123 after file checks and final human approval.">
+</picture>
+
+<details>
+<summary>Read the six steps in text and see the draft question</summary>
+
+1. **Day 0 · Discovery.** The [scout and route planner](studio/channels.py) use one studio brief to check 15 routes. A reviewer verifies Tide’s identity and chooses its licensing desk.
+2. **Days 0–3 · Outreach.** The [call coach](coach/README.md) flags two concerns from reviewed calls. Buyers worry about cost and studios struggle to separate files. The [approach agent](studio/agents/approach.py) turns both into one question. A reviewer checks permission and approves the draft. An operator contacts Tide manually and gets a reply on day 3.
+
+   > Could you estimate preparation separately without transferring files?
+
+3. **Days 4–6 · Rights and scope.** The [scope check](blocker_lab/FIELD.md) pauses until a reviewer verifies who can sign for Tide and which materials the studio controls. Both sides confirm the five items.
+4. **Days 9–10 · Quote.** The pricing worksheet separates preparation costs from the license fee. Tide quotes the work. A reviewer approves the terms. The buyer review skips two questions already answered during scope and pricing.
+5. **Day 44 · Signature.** Both parties sign outside Studio Scout. The license allows only the buyer to evaluate the files. The accepted delivery count is still zero.
+6. **Day 123 · Delivery.** An independent verifier checks the five files against the signed list. With legal and technical reviews on record, a separate reviewer gives [final approval](licensing_review/CONTROLS.md). The case now counts as one accepted delivery.
+
+</details>
+
+**What happens if a file changes?** The [workflow test](tests/test_growth_workflow.py) swaps out the source file after approval. At the next check, Studio Scout stops counting the delivery and flags the case for review.
+
+**How feedback changes the next search.** Three other fictional licensing desks turned out to be the wrong rights holders. The planner then suggested checking the contracting entity earlier for that route and buyer brief. When one studio opted out, the evidence fell below the threshold and the suggestion disappeared.
 
 ## Try it on 30 studios
 

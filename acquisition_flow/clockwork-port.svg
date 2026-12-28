@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="840" height="906" viewBox="0 0 840 906" role="img" aria-labelledby="title desc">
+  <title id="title">Clockwork Port — one fictional acquisition from discovery to accepted delivery</title>
+  <desc id="desc">The agents prepare the case for Tide Fixture Ltd. People approve contact and terms. A signed license on day 44 becomes one accepted delivery only after verification and final approval on day 123. These dates are scripted.</desc>
+  <style>
+    text { font-family: Arial, "Liberation Sans", sans-serif; fill: #192e46; }
+    .caps { font-family: "Courier New", monospace; font-size: 15px; font-weight: bold; letter-spacing: 1.3px; }
+    .kicker { fill: #ffcd8d; }
+    .game { font-family: Georgia, "Times New Roman", serif; font-size: 46px; font-weight: bold; fill: #fff9ed; }
+    .when { fill: #475972; }
+    .agent { fill: #07655f; }
+    .people { fill: #94411c; }
+    .day { font-size: 16px; fill: #52647b; }
+    .step { font-size: 18px; font-weight: bold; }
+    .name { font-size: 18px; font-weight: bold; fill: #0a605a; }
+    .body { font-size: 18px; }
+    .accepted { font-size: 18px; fill: #07594a; font-weight: bold; }
+  </style>
+  <!-- Clockwork Port at dusk. All artwork is drawn on a two-pixel grid. -->
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102043"/><stop offset=".52" stop-color="#395697"/>
+      <stop offset=".85" stop-color="#f08882"/><stop offset="1" stop-color="#ffbb7f"/>
+    </linearGradient>
+    <linearGradient id="dusk">
+      <stop stop-color="#0e203e"/><stop offset=".42" stop-color="#0e203e"/>
+      <stop offset=".64" stop-color="#0e203e" stop-opacity="0"/>
+    </linearGradient>
+    <g id="port" shape-rendering="crispEdges">
+      <path fill="url(#sky)" d="M0 0h420v60H0z"/>
+      <path fill="#ffdb9e" d="M304 10h7v1h2v2h2v3h1v6h-1v2h-2v2h-2v1h-7v-1h-2v-2h-2v-2h-1v-6h1v-3h2v-2h2z"/>
+      <path fill="#fff3cb" d="M303 11h7v1h2v1h1v3h1v4h-1v2h-1v1h-2v1h-6v-1h-2v-2h-1v-5h1v-3h1z"/>
+      <path fill="#fff4cc" d="M202 11h1v1h-1zM254 6h1v1h-1zM276 11h1v1h-1zM289 5h1v1h-1zM330 16h1v1h-1zM345 6h1v1h-1zM390 10h1v1h-1zM409 7h1v1h-1zM245 21h1v1h-1zM217 16h1v4h-1zM216 17h3v1h-3zM322 5h1v3h-1zM321 6h3v1h-3zM401 17h1v3h-1zM400 18h3v1h-3z"/>
+      <path fill="#a083ad" d="M180 34h42v-3h6v-1h9v1h4v2h11v2h-72zM265 25h9v-2h5v-2h8v2h3v1h5v2h-30zM338 28h9v-2h7v-2h4v1h8v3h10v2h-38zM382 24h9v-1h6v-2h8v2h5v2h10v1h-38z"/>
+      <path fill="#ffb899" d="M270 26h20v1h-20zM224 36h36v1h-36zM305 31h14v1h-14zM395 27h25v1h-25zM373 35h22v1h-22z"/>
+      <path fill="#625782" d="M180 45h17v-5h19v3h6v-4h7v5h13v-3h9v5h9v-3h50v-4h4v3h6v-5h5v4h8v-6h5v7h5v-4h6v2h4v-5h4v-2h2v2h5v6h8v-5h6v6h12v3h27v15H180z"/>
+      <path fill="#313a68" d="M180 47h35v5h20v-2h12v2h19v2h12v-5h7v-4h3v-3h6v3h4v4h6v-2h4v-2h4v4h8v-5h12v-3h3v3h9v-4h13v-4h10v10h8v-3h45v19H180z"/>
+      <path fill="#ffb176" d="M285 49h1v2h-1zM288 49h1v2h-1zM292 46h1v2h-1zM298 52h2v1h-2zM307 50h1v1h-1zM310 50h1v1h-1zM319 48h1v2h-1zM323 48h1v2h-1zM333 47h2v1h-2zM340 47h2v1h-2z"/>
+      <!-- Dock crane, counterweight and hoist -->
+      <path fill="none" stroke="#172b4d" stroke-width="1" d="M205 31l19-12 38 12M211 51l12-18 11 18M224 33v-16M256 31v8"/>
+      <path fill="#13253f" d="M201 30h62v2h-62zM218 27h8v10h-8zM203 32h7v4h-7zM224 36h2v16h-2zM255 38h3v2h-3zM250 40h12v5h-12zM176 43h25v-5h11v13h24v6h5v5h-65z"/>
+      <path fill="#ffbd71" d="M222 28h3v2h-3zM220 18h2v1h-2z"/>
+      <!-- Quay, warehouses and clock tower -->
+      <path fill="#101f3b" d="M328 53h9v-5h8v-4h4v-2h4v-2h3v2h3v1h5V20h-2v-3h3v-3h2v-2h2V9h2V5h1V2h1v3h1v4h2v3h2v2h2v3h2v3h-2v24h5v-4h2v-2h3v-2h5v2h3v2h4v-6h3v-3h4v-2h4v2h4v3h3v28h-92z"/>
+      <path fill="#74466c" d="M364 20h4v22h-4zM365 15h2v-2h2v-2h2V9h1v4h-2v2h-2v2h-3zM346 45h11v9h-11zM389 41h7v13h-7zM407 36h8v18h-8z"/>
+      <path fill="#192f54" d="M366 19h13v11h-13zM361 31h21v1h-21zM363 17h19v1h-19zM337 54h83v3h-83z"/>
+      <path fill="#ffcd7a" d="M370 20h5v1h1v1h1v5h-1v1h-1v1h-5v-1h-1v-1h-1v-5h1v-1h1zM372 2h1v1h-1zM367 34h2v4h-2zM371 34h2v4h-2zM375 34h2v4h-2zM367 41h2v3h-2zM375 41h2v3h-2zM348 47h2v3h-2zM352 47h2v3h-2zM359 48h2v2h-2zM390 43h2v3h-2zM394 43h2v3h-2zM399 43h2v3h-2zM409 38h2v3h-2zM413 38h2v3h-2zM339 50h3v1h-3z"/>
+      <path fill="#191f3f" d="M372 21h1v4h-1zM373 25h2v1h-2z"/>
+      <path fill="#ffd58d" d="M340 53h1v2h-1zM380 53h1v2h-1zM403 53h1v2h-1zM327 49h2v2h-2z"/>
+      <path fill="#142944" d="M327 51h2v6h-2zM322 56h98v4h-98z"/>
+      <!-- Reflections and tugboat -->
+      <path fill="#163351" d="M0 60h420v14H0z"/>
+      <path fill="#347289" d="M173 61h134v1H173zM256 63h27v1h-27zM295 65h37v1h-37zM329 62h40v1h-40zM345 68h32v1h-32zM387 63h27v1h-27zM396 70h24v1h-24zM259 69h33v1h-33zM311 70h16v1h-16zM219 66h19v1h-19z"/>
+      <path fill="#f18f70" d="M292 60h30v1h-30zM301 62h15v1h-15zM303 64h8v1h-8zM298 67h14v1h-14zM303 70h4v1h-4zM338 62h6v1h-6zM347 64h4v1h-4zM365 61h15v1h-15zM368 63h5v1h-5zM375 65h4v1h-4zM386 62h14v1h-14zM394 66h3v1h-3zM409 64h5v1h-5z"/>
+      <path fill="#ffe29c" d="M296 61h18v1h-18zM300 63h5v1h-5zM307 66h6v1h-6zM372 62h4v1h-4zM384 64h4v1h-4z"/>
+      <path fill="#14243c" d="M244 55h12v-5h3v-4h7v-8h1v8h6v2h-2v5h11v3h6v-1h5v3h-2v2h-2v2h-42v-2h-2v-2h-1zM252 48h3v8h-3z"/>
+      <path fill="#ff8767" d="M267 38h5v2h-5zM252 48h3v2h-3zM247 59h43v1h-43z"/>
+      <path fill="#ffeeaf" d="M260 48h4v2h-4zM265 48h4v2h-4zM258 52h13v2h-13zM273 55h6v1h-6zM250 56h3v1h-3z"/>
+      <path fill="#8fc9bc" d="M240 62h13v1h-13zM273 63h16v1h-16zM284 66h7v1h-7zM263 66h6v1h-6z"/>
+      <path fill="url(#dusk)" d="M0 0h420v74H0z"/>
+    </g>
+  </defs>
+  <defs>
+    <!-- Small pixel glyphs mark the handoffs on the timeline. -->
+    <g id="search">
+      <path fill="#182e49" d="M4 1h5v1h2v2h1v5h-1v1h1v1h1v1h1v1h1v2h-2v-1h-1v-1h-1v-1h-1v-1H9v1H4v-1H2V9H1V4h1V2h2z"/>
+      <path fill="#73d5cb" d="M4 3h5v1h1v5H9v1H4V9H3V4h1z"/>
+      <path fill="#fff" d="M5 4h3v1H6v1H5zM4 6h1v1H4z"/>
+    </g>
+    <g id="chat">
+      <path fill="#162e48" d="M1 2h13v1h1v8h-1v1H8v1H7v1H6v1H4v-3H1v-1H0V3h1z"/>
+      <path fill="#7ad8cd" d="M2 4h11v6H6v1H5v-1H2z"/>
+      <path fill="#193752" d="M4 6h1v2H4zM7 6h1v2H7zM10 6h1v2h-1z"/>
+    </g>
+    <g id="key">
+      <path fill="#172f4c" d="M8 1h5v1h2v2h1v5h-2v1H9v1H8v2H6v2H0v-5h2V8h2V6h2V3h2z"/>
+      <path fill="#ffc467" d="M9 3h4v1h1v4H8v1H7v2H5v2H2v-2h1V9h2V7h3V4h1z"/>
+      <path fill="#172f4c" d="M11 4h2v2h-2z"/>
+    </g>
+    <g id="quote">
+      <path fill="#18314c" d="M2 0h9v1h1v1h1v1h1v13H2z"/>
+      <path fill="#ffdf9d" d="M4 2h6v3h2v9H4z"/>
+      <path fill="#193650" d="M5 6h6v1H5zM5 9h3v1H5zM10 9h1v1h-1zM5 12h6v1H5z"/>
+    </g>
+    <g id="pen">
+      <path fill="#162e48" d="M11 0h2v1h1v1h1v1h1v2h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1H9v1H8v1H7v1H5v1H1v-4h1V9h1V8h1V7h1V6h1V5h1V4h1V3h1V2h1V1h1zM9 14h7v1H9z"/>
+      <path fill="#ffb263" d="M11 2h2v1h1v2h-2V4h-1zM8 5h1v1h1v1h1v1h-1v1H9v1H8v1H7v1H6v1H3v-3h1V9h1V8h1V7h1V6h1z"/>
+      <path fill="#fff2d2" d="M3 10h1v1h1v1h1v1H3z"/>
+    </g>
+    <g id="box">
+      <path fill="#112f42" d="M3 1h10v1h1v2h1v1h1v10H0V5h1V4h1V2h1z"/>
+      <path fill="#ffce77" d="M4 3h3v2H3V4h1zM9 3h3v1h1v1H9zM2 7h12v6H2z"/>
+      <path fill="#bf773f" d="M6 7h4v3H6zM2 12h12v1H2z"/>
+    </g>
+  </defs>
+  <path fill="#fffdf7" d="M0 0h840v906H0z"/>
+  <use xlink:href="#port" transform="scale(2)"/>
+  <text x="28" y="49" class="caps kicker">TIDE FIXTURE LTD  /  FICTIONAL CASE</text>
+  <text x="26" y="105" class="game">Clockwork Port</text>
+  <path fill="#f2f1e9" d="M0 148h840v49H0z"/>
+  <text x="24" y="179" class="caps when">TIMELINE</text>
+  <text x="178" y="179" class="caps agent">STUDIO SCOUT AGENTS</text>
+  <text x="514" y="179" class="caps people">PEOPLE</text>
+  <path fill="#e4f6ee" d="M0 785h840v121H0z"/>
+  <path fill="none" stroke="#ccdad9" d="M496 197V905M0 197H840"/>
+  <path fill="none" stroke="#88aaa9" stroke-width="2" stroke-dasharray="4 5" d="M138 250V840"/>
+  <g id="stage-1">
+    <text x="22" y="243" class="day">Day 0</text>
+    <text x="22" y="267" class="step">Discovery</text>
+    <circle cx="138" cy="249" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
+    <use xlink:href="#search" transform="translate(126 237) scale(1.5)"/>
+    <text x="178" y="231.5" class="name">Scout → Route planner</text>
+    <text x="178" y="256.5" class="body">Scout flags Tide’s licensing page.<tspan x="178" dy="23">The planner checks 15 routes.</tspan></text>
+    <text x="514" y="243.5" class="body">A reviewer checks Tide’s identity<tspan x="514" dy="23">and selects its licensing desk.</tspan></text>
+  </g>
+  <g id="stage-2">
+    <path stroke="#cfdad8" d="M0 302H112M163 302H840"/>
+    <text x="22" y="357" class="day">Days 0–3</text>
+    <text x="22" y="381" class="step">Outreach</text>
+    <circle cx="138" cy="363" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
+    <use xlink:href="#chat" transform="translate(126 351) scale(1.5)"/>
+    <text x="178" y="334" class="name">Call coach → Approach</text>
+    <text x="178" y="359" class="body">Past calls flag prep costs. The<tspan x="178" dy="23">draft asks Tide for an estimate</tspan><tspan x="178" dy="23">before anyone shares files.</tspan></text>
+    <text x="514" y="346" class="body">A reviewer checks permission<tspan x="514" dy="23">and approves the draft. An</tspan><tspan x="514" dy="23">operator writes to Tide.</tspan></text>
+  </g>
+  <g id="stage-3">
+    <path stroke="#cfdad8" d="M0 425H112M163 425H840"/>
+    <text x="22" y="480" class="day">Days 4–6</text>
+    <text x="22" y="504" class="step">Rights</text>
+    <circle cx="138" cy="486" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
+    <use xlink:href="#key" transform="translate(126 474) scale(1.5)"/>
+    <text x="178" y="457" class="name">Authority → Scope</text>
+    <text x="178" y="482" class="body">After Tide replies, the scope<tspan x="178" dy="23">check waits for proof of rights</tspan><tspan x="178" dy="23">for all five items.</tspan></text>
+    <text x="514" y="469" class="body">A reviewer verifies Tide’s rights<tspan x="514" dy="23">and who can sign. Both sides</tspan><tspan x="514" dy="23">agree on which files to include.</tspan></text>
+  </g>
+  <g id="stage-4">
+    <path stroke="#cfdad8" d="M0 548H112M163 548H840"/>
+    <text x="22" y="603" class="day">Days 9–10</text>
+    <text x="22" y="627" class="step">Quote</text>
+    <circle cx="138" cy="609" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
+    <use xlink:href="#quote" transform="translate(126 597) scale(1.5)"/>
+    <text x="178" y="580" class="name">Pricing → Buyer review</text>
+    <text x="178" y="605" class="body">Pricing separates prep costs from<tspan x="178" dy="23">license fees. Buyer review skips</tspan><tspan x="178" dy="23">two questions already answered.</tspan></text>
+    <text x="514" y="592" class="body">Tide sends a quote. A reviewer<tspan x="514" dy="23">checks the price and permitted</tspan><tspan x="514" dy="23">use, then approves the terms.</tspan></text>
+  </g>
+  <g id="stage-5">
+    <path stroke="#cfdad8" d="M0 671H112M163 671H840"/>
+    <text x="22" y="722" class="day">Day 44</text>
+    <text x="22" y="746" class="step">Signature</text>
+    <circle cx="138" cy="728" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
+    <use xlink:href="#pen" transform="translate(126 716) scale(1.5)"/>
+    <text x="178" y="710.5" class="name">License tracking</text>
+    <text x="178" y="735.5" class="body">The case shows a signed license<tspan x="178" dy="23">and zero accepted deliveries.</tspan></text>
+    <text x="514" y="711" class="body">Both parties sign. The buyer alone<tspan x="514" dy="23">may use the files for 180 days</tspan><tspan x="514" dy="23">of AI evaluation.</tspan></text>
+  </g>
+  <g id="stage-6">
+    <path stroke="#cfdad8" d="M0 785H112M163 785H840"/>
+    <text x="22" y="839" class="day">Day 123</text>
+    <text x="22" y="863" class="step">Delivery</text>
+    <circle cx="138" cy="845" r="21" fill="#79dfc1" stroke="#0b7a66"/>
+    <use xlink:href="#box" transform="translate(126 833) scale(1.5)"/>
+    <text x="178" y="816" class="name">Verification → Final review</text>
+    <text x="178" y="841" class="body">An independent verifier runs the<tspan x="178" dy="23">file check. All five files match</tspan><tspan x="178" dy="23">the signed list.</tspan></text>
+    <text x="514" y="826" class="body">After legal and technical checks,<tspan x="514" dy="23">a final reviewer approves the files.</tspan></text>
+    <text x="514" y="878" class="accepted">1 accepted delivery</text>
+  </g>
+<path fill="none" stroke="#cfdad8" d="M.5 148V905.5H839.5V148"/>
+</svg>
