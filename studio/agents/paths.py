@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from .. import deals, eligibility, offers
+from . import referrals
 from ..licensing import agents
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -38,7 +39,7 @@ def annotated(row, profile):
     if profile != offers.STUDIO_SCOPE or row.get("namespace") != "public_research":
         return False
     key = row.get("studio"), row.get("game") or row.get("title")
-    return "flags" in row or "team" in row or key in notes()[1]
+    return "evidence_pack" in row or "flags" in row or "team" in row or key in notes()[1]
 
 
 def assess(row):
@@ -49,6 +50,8 @@ def assess(row):
     if (not isinstance(flags, list) or not all(isinstance(f, str) for f in flags)
             or len(flags) != len(set(flags)) or set(flags) - agents.POINTS.keys()):
         raise ValueError("Expected distinct reviewed studio evidence flags")
+    if "evidence_pack" in row:
+        return referrals.derive(row)
     game = row.get("game") or row.get("title")
     studio = row.get("studio")
     sources = deals._links(row)
@@ -120,20 +123,27 @@ def opening(assessment, channel, question):
     if not assessment.get("title") or not question:
         return None
     if channel == "direct":
-        offer = f"We’re interested in a paid AI evaluation license for {assessment['title']}."
+        if "routes" in assessment:
+            offer = f"We’d like to license a sample of {assessment['topic']} for a paid AI evaluation."
+        else:
+            offer = f"We’re interested in a paid AI evaluation license for {assessment['title']}."
     else:
-        offer = assessment["path"]["offer"]
+        offer = (assessment.get("routes", {}).get(channel) or [assessment["path"]])[0]["offer"]
     return f"{offer} {question} An estimate is enough. No files needed."
 
 
 def apply(plan, channel, assessment, coached):
     """Keep all route checks visible. Only supported leads get a research question."""
-    path = assessment["path"]
+    options = assessment.get("routes", {}).get(channel, [])
+    path = options[0] if options else assessment["path"]
     score = assessment["score"]
     role, grade, value, question = None, "unsupported", None, None
     if not assessment["hold"] and channel == "direct":
         role, grade, value = assessment["role"], "studio", score
         question = assessment["question"]
+        if "routes" in assessment:
+            plan["evidence"].update(source=assessment["evidence"]["url"], signal=assessment["evidence"]["detail"])
+            plan["approach"].update(action=assessment["action"], stop=assessment["stop"])
     elif not assessment["hold"] and path and channel == path["channel"]:
         role, grade = path["role"], path["evidence"]
         value = round(score * SUPPORT[grade], 2)
@@ -144,7 +154,10 @@ def apply(plan, channel, assessment, coached):
     plan["evidence"].update(grade=grade, access_verified=False)
     plan["approach"].update(question=question, coach_question=coached if question else None)
     plan["approach"]["opening"] = opening(assessment, channel, question)
-    plan["approach"]["access_check"] = ACCESS[channel] if question else None
+    plan["approach"]["access_check"] = ACCESS.get(channel) if question else None
+    if options:
+        plan["evidence"]["introductions"] = [dict(option) for option in options]
+        plan["approach"]["access_check"] = path["access"]
     if value is None:
         plan["targeting"]["coach_preview"] = None
     elif plan["targeting"]["coach_preview"] is not None:
