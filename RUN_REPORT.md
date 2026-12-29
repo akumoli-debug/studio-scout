@@ -1,6 +1,22 @@
 # Studio Scout | Offline validation
 
-The original demo passed 64 tests. The audited snapshot passed 212. The local baseline before connecting the channels passed 237. The connected workflow passed 281. The rights-holder study passed 308, the commercial study passed 325, the buyer study passed 342 and the reuse study passed 371. The current offline suite passes **406 tests**. No live provider, outreach, export, purchase or legal approval was used.
+The original demo passed 64 tests. The audited snapshot passed 212. The local baseline before connecting the channels passed 237. The connected workflow passed 281. The rights-holder study passed 308, the commercial study passed 325, the buyer study passed 342 and the reuse study passed 371. The shared-blocker study passed 406. The current offline suite passes **415 tests**. No live provider, outreach, export, purchase or legal approval was used.
+
+## Research queue and branching demo
+
+We reran the scout and channel planner on [the same 30 titles](licensing/study/frame.json). The original seed-41 study, including its 20 seeds and 64 cycles, reproduced byte for byte. The [new comparison](licensing/route_comparison.json) concerns what happened when the study reached the acquisition planner. The earlier desk study used a different baseline.
+
+- **Before.** The prior pipeline at `8d64bab` gave each of the 25 eligible studios 9.76 points and the same scope question. It broke ties alphabetically.
+- **After.** The planner preserves each studio’s research question and applies the [study rubric](studio/licensing/agents.py) to reviewed evidence. The 25 eligible titles span ten scores. Five research holds remain in place. All 30 are blocked from contact.
+- **Alternative routes.** A reviewer wrote [one candidate approach per eligible title](data/studio_paths.json), including a source, a role, a proposed offer and a reason to stop. The agent matches those notes to the studio, domain, title and evidence. It does not infer a private relationship. Of 375 channel checks, 50 have a research question and 325 have neither a priority nor an opening.
+- **Weighting.** A documented relationship keeps the original research score, a production process gets 75% and a public clue gets 50%. The 3, 8 and 14 cases in these groups are editorial judgments. These weights have no demonstrated predictive value.
+- **Checks.** Removing the cited source, replacing the domain or setting an opt-out independently stopped the planner for each of the 25 eligible titles. [Nine regression tests](tests/test_research_board.py) also cover stale IDs, missing annotations, publication safeguards, questions for new titles and reproduction of the public data.
+
+The comparison joins the saved outcomes after scoring. The original and revised top tens had 10 and 9 documented visual fixes, respectively. Both had 6 examples of structured reporting guidance. Averaging over possible tie orders gives 9.2 and 9.0 fixes, and 3.6 and 5.5 reporting examples. The reporting measure was exploratory. The labels were already known from earlier research, so this retrospective check cannot establish a conversion improvement. See the [study protocol](licensing/study/PROTOCOL.md) for exclusions and limitations.
+
+The [interactive demo](https://akumoli-debug.github.io/studio-scout/) reads a static board generated from saved public notes. The [fictional case](https://akumoli-debug.github.io/studio-scout/#case) separately exercises a full archive, a desk pilot and a QA referral pilot. Browser checks cover the publisher hold, inadequate art rights, rejection of live access, separate reviews, changed files and reapproval. The pilot’s day 30 and archive’s day 123 are scripted outcomes. They do not predict time to close.
+
+For a field test, compare a direct-only review with a direct-plus-alternative review across comparable studios. Track independently verified introductions, accepted deliveries per 100 studios contacted, operator hours per acceptance and coverage per delivery. Keep pilots and archive licenses separate. No field experiment has taken place.
 
 ## False matches, shared blockers and growth operations
 

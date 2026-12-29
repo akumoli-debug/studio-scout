@@ -1,6 +1,6 @@
 """Acquisition routes are distinct from where a lead was discovered."""
 from . import deals, eligibility, offers, suppression
-from .agents import approach, calls, choices, signals, targeting
+from .agents import approach, calls, choices, signals, targeting, paths
 
 CHANNELS = {
     "direct": "Studio business route",
@@ -43,12 +43,14 @@ PLAYBOOK = {
     "freelancer": ("Authorized producer", "Verify the referral agreement, both opt-ins and a genuine route gap."),
 }
 
-def _briefs(row, channels, coach, profile):
+def _briefs(row, channels, coach, profile, assessment=None):
     """Share this row's analysis within one invocation. Build separate route records."""
     context = calls.extract(coach,simulated=False) if coach else calls.Context(None,None,False)
     topic = context.focus
     pages, excluded = signals.sources(row)
     points = deals.source([row],profile=profile)[0]["priority_score"]
+    if assessment:
+        points = assessment["score"]
     preview = targeting.expanded([dict(row,priority_score=points)],topic,"medium")[0] if topic else {}
     question = approach.question(context) or (
         "Which parts of the proposed scope could the rights holder consider, and what must be excluded?")
@@ -64,6 +66,8 @@ def _briefs(row, channels, coach, profile):
             commercial="Compare seller terms, price, term and AI uses. Record a separate human decision.",
             technical="Check the exact signed schedule against local bytes. Never execute delivered content.",
             sending_enabled=False, automatic_activation=False, human_review_only=True)
+        if assessment:
+            paths.apply(routes[channel], channel, assessment, approach.question(context))
     return routes
 
 
@@ -71,7 +75,10 @@ def brief(row, channel, coach=None, profile=offers.STUDIO_SCOPE):
     """Internal agent handoff. No raw excerpts, recipients or suggested authority."""
     if channel not in CHANNELS:
         raise ValueError("channel requires a registered acquisition route.")
-    return _briefs(row,(channel,),coach,profile)[channel]
+    assessment = paths.assess(row) if paths.annotated(row, profile) else None
+    if assessment and (assessment["hold"] or offers.exclusion(row,profile) or row.get("bucket")=="excluded"):
+        raise ValueError("Resolve the research hold first.")
+    return _briefs(row,(channel,),coach,profile,assessment)[channel]
 
 
 def plan(rows, profile, coach=None):
@@ -87,7 +94,10 @@ def plan(rows, profile, coach=None):
                 ("Excluded by intake." if row.get("bucket")=="excluded" else ""))
         if "urls" in row and "sources" not in row:
             row=dict(row,sources=[dict(url=url,label="Public study evidence") for url in row["urls"]])
-        routes = {} if hold else _briefs(row,CHANNELS,coach,profile)
+        assessment = paths.assess(row) if not hold and paths.annotated(row,profile) else None
+        if assessment:
+            hold = assessment["hold"]
+        routes = {} if hold else _briefs(row,CHANNELS,coach,profile,assessment)
         entries.append(dict(row=i,studio=row.get("studio"),title=row.get("game",row.get("title")),
                             hold=hold, channels=routes,approved_for_contact=False))
     return dict(offer=profile,rows=entries,channel_names=dict(CHANNELS),eligible=sum(not e["hold"] for e in entries),

@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-26",
+  "studios": 30,
+  "eligible": 25,
+  "approved_for_contact": 0,
+  "before": {
+    "top10_ids": [
+      6,
+      9,
+      22,
+      11,
+      20,
+      5,
+      23,
+      17,
+      2,
+      7
+    ],
+    "distinct_scores": 1,
+    "public_fixes": {
+      "top10": 10,
+      "all_eligible": 23,
+      "mean_over_ties": 9.2
+    },
+    "structured_reports": {
+      "top10": 6,
+      "all_eligible": 9,
+      "mean_over_ties": 3.6
+    },
+    "distinct_questions": 1
+  },
+  "after": {
+    "top10_ids": [
+      20,
+      1,
+      6,
+      11,
+      7,
+      8,
+      5,
+      14,
+      15,
+      13
+    ],
+    "distinct_scores": 10,
+    "public_fixes": {
+      "top10": 9,
+      "all_eligible": 23,
+      "mean_over_ties": 9.0
+    },
+    "structured_reports": {
+      "top10": 6,
+      "all_eligible": 9,
+      "mean_over_ties": 5.5
+    },
+    "distinct_questions": 50,
+    "checks": 375,
+    "unscored": 325,
+    "channels": {
+      "archive": 4,
+      "freelancer": 1,
+      "inbound": 3,
+      "port": 2,
+      "publisher": 4,
+      "qa": 4,
+      "tools": 7
+    },
+    "evidence": {
+      "artifact": 14,
+      "hold": 5,
+      "relationship": 3,
+      "workflow": 8
+    }
+  },
+  "limits": "Retrospective public evidence only. No response, time, license or delivery outcomes."
+}

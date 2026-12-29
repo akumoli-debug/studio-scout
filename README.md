@@ -1,16 +1,32 @@
 # Studio Scout
 
-Studio Scout helps teams license game source code, artwork and production records for AI evaluation. Its agents are Python modules that share a local case record. People approve outreach, terms and final delivery. The software cannot send email, sign contracts or buy data.
+A buyer wants to test whether AI can trace a visual bug back to a code change. If the studio has retired its engine, could saved renders and test records answer the question without a rebuild?
 
-**[Open the interactive demo →](https://akumoli-debug.github.io/studio-scout/)**
+[Inspect the Frostpunk example](https://akumoli-debug.github.io/studio-scout/#studio-6) · [Browse 30 studios](https://akumoli-debug.github.io/studio-scout/) · **[Play a licensing deal →](https://akumoli-debug.github.io/studio-scout/#case)**
 
-Work through a fictional license for *Clockwork Port*. Choose who to contact, check whether the artist gave the studio permission and decide whether to accept the files. The demo runs in your browser.
+Studio Scout helps a data acquisition team decide **who to approach, what to ask for and when to walk away**. It takes a buyer’s request for game code, artwork and production records through research, a licensing discussion and file review. Its agents are Python modules that share a local case record. People approve outreach, terms and final delivery. Studio Scout cannot send email, sign contracts or buy data.
+
+## Three decisions from the research queue
+
+| Studio | What the team can try | When to stop |
+| --- | --- | --- |
+| [11 bit studios · Frostpunk](https://akumoli-debug.github.io/studio-scout/#studio-6) | Before asking anyone to restore the [original engine](https://11bitstudios.com/pl/the-reveal-of-frostpunk-1886/), ask an archivist whether paired renders, source changes and test reports survived. Offer a paid evaluation on those records. | The buyer needs a running build or only the remake survives. |
+| [SCS Software · Euro Truck Simulator 2](https://akumoli-debug.github.io/studio-scout/#studio-1) | Use the [map QA process](https://blog.scssoft.com/2026/06/under-hood-in-game-map-qa.html?m=0) to define a pilot. Could the same drive through one unbranded junction fail before a fix and pass after it? | Testers can’t match the revisions or exclude branded objects. |
+| [Introversion · Prison Architect](https://akumoli-debug.github.io/studio-scout/#studio-10) | Pause. The developer [reported selling the title](https://introversion.co.uk/prisonarchitect/). Check which party retained the historical code and artwork. | Keep the title off the approach list until rights are clear. |
+
+The studios and public sources are real. The proposals are research hypotheses. Nobody has confirmed access, interest or permission. In the demo, switch to **Studio direct** to compare the usual business route. **Access & timing** shows how an introduction could work and what to verify first.
 
 ## How the agents work together
 
-Could an AI trace a bug report back to the code and artwork behind it? To find out, a buyer wants to license five parts of *Clockwork Port* for 180 days. The request covers source code, original art and redacted copies of chats, tickets and shared drive records.
+[Play the fictional case](https://akumoli-debug.github.io/studio-scout/#case) as the buyer of *Clockwork Port*. Choose a route and see how the offer changes.
 
-Follow **Tide Fixture Ltd**, the fictional studio behind the game, from its licensing desk to an accepted delivery. The dates come from a [scripted rehearsal](blocker_lab/WORKFLOW.md).
+- **Licensing desk.** Tide reports three years of Jira and Perforce history. Of 1,280 fixes, 420 link a ticket, change and QA result. The buyer can propose a 180-day archive license or a smaller paid pilot.
+- **QA partner.** An approved introduction uncovers 96 linked fixes across two releases. The art grant excludes AI evaluation. Try a 30-day pilot with 40 fixes, code and redacted tickets only.
+- **Publisher.** Its distribution deal gives it no mandate to negotiate this license. The case stops until you switch routes.
+
+The buyer handles extraction from one approved snapshot. Tide declines recurring access. A signature and an accepted delivery are counted separately. Change a file after acceptance to see why that matters.
+
+The illustration follows the full archive route. All dates and volumes are fictional.
 
 <picture>
   <source media="(max-width: 600px)" srcset="acquisition_flow/clockwork-port-mobile.svg">
@@ -18,23 +34,39 @@ Follow **Tide Fixture Ltd**, the fictional studio behind the game, from its lice
 </picture>
 
 <details>
-<summary>Read the six steps in text and see the draft question</summary>
+<summary>Follow the agent handoffs and human decisions</summary>
 
-1. **Day 0 · Discovery.** The [scout and route planner](studio/channels.py) use one studio brief to check 15 routes. A reviewer verifies Tide’s identity and chooses its licensing desk.
-2. **Days 0–3 · Outreach.** The [call coach](coach/README.md) flags two concerns from reviewed calls. Buyers worry about cost and studios struggle to separate files. The [approach agent](studio/agents/approach.py) turns both into one question. A reviewer checks permission and approves the draft. An operator contacts Tide manually and gets a reply on day 3.
+1. **Discovery.** The [scout and planner](studio/channels.py) share one studio brief across 15 channel checks. An operator verifies Tide’s identity and selects the licensing desk.
+2. **Outreach.** The [call coach](coach/README.md) flags how much staff time a request could consume. An operator checks the recipient, permission and draft before any manual contact.
 
-   > Could you estimate preparation separately without transferring files?
+   > We’re exploring a paid AI evaluation license for Clockwork Port. Roughly how many bug tickets still link to a fix and a test result? An estimate is enough. No exports needed.
 
-3. **Days 4–6 · Rights and scope.** The [scope check](blocker_lab/FIELD.md) pauses until a reviewer verifies who can sign for Tide and which materials the studio controls. Both sides confirm the five items.
-4. **Days 9–10 · Quote.** The pricing worksheet separates preparation costs from the license fee. Tide quotes the work. A reviewer approves the terms. The buyer review skips two questions already answered during scope and pricing.
-5. **Day 44 · Signature.** Both parties sign outside Studio Scout. The license allows only the buyer to evaluate the files. The accepted delivery count is still zero.
-6. **Day 123 · Delivery.** An independent verifier checks the five files against the signed list. With legal and technical reviews on record, a separate reviewer gives [final approval](licensing_review/CONTROLS.md). The case now counts as one accepted delivery.
+3. **Scope.** The [scope check](blocker_lab/FIELD.md) asks who can sign for Tide, which records link together and whether the art grant covers the proposed use. The reviewer chooses the full archive.
+4. **Quote.** A reviewer compares the studio’s restrictions with the buyer’s offer. A single snapshot with payment on acceptance works in this example. Any expansion needs a separate agreement.
+5. **Day 44.** The operator records the signed license. The accepted delivery count remains zero.
+6. **Day 123.** A verifier checks five files against the signed list. With separate legal and technical reviews on record, a reviewer gives [final approval](licensing_review/CONTROLS.md).
 
 </details>
 
 **What happens if a file changes?** The [workflow test](tests/test_growth_workflow.py) swaps out the source file after approval. At the next check, Studio Scout stops counting the delivery and flags the case for review.
 
 **How feedback changes the next search.** Three other fictional licensing desks turned out to be the wrong rights holders. The planner then suggested checking the contracting entity earlier for that route and buyer brief. When one studio opted out, the evidence fell below the threshold and the suggestion disappeared.
+
+## What changed on the same 30 studios
+
+The previous planner discarded the study’s title-specific questions. All 25 eligible studios received the same score and the same fallback question. The updated [research agent](studio/agents/paths.py) rebuilds priorities from the evidence and uses [reviewed notes](data/studio_paths.json) to propose an alternative. The demo displays the saved output. It runs no live searches.
+
+| Offline comparison | Previous planner | Updated planner |
+| --- | ---: | ---: |
+| Distinct priority scores among 25 eligible studios | 1 | 10 |
+| Distinct research questions | 1 | 50 |
+| First ten with structured bug reporting | 6 | 6 |
+| First ten with a documented visual fix | 10 | 9 |
+| Studios approved for contact | 0 | 0 |
+
+**The ranking results were mixed.** The previous order broke a 25-way tie alphabetically. Averaging across possible tie orders gives 3.6 versus 5.5 structured reports and 9.2 versus 9.0 visual fixes in the first ten. Both checks reuse public research. Neither measures licensing interest, conversion or time saved. [Comparison data](licensing/route_comparison.json) · [Method and limitations](RUN_REPORT.md#research-queue-and-branching-demo)
+
+Of 375 channel checks, 325 lacked support and received no priority or message. Each eligible studio has one direct and one alternative approach. Only **three** alternatives cite a documented business relationship. Eight cite a process and fourteen rely on a weaker public clue. Every introduction requires permission.
 
 ## Try it on 30 studios
 
@@ -45,7 +77,13 @@ python3 -B run.py scout --input licensing/run/study.json --profile studio-scope-
 python3 -B run.py channels --input private/queue.json --out private/routes.json
 ```
 
-On a fresh checkout, **25 studios qualify for research and none are cleared for contact**. Open `private/routes.json` and compare the `publisher`, `desk` and `freelancer` entries for one studio. The planner runs the shared analysis 25 times to produce 375 route plans across 15 channels.
+Open `private/routes.json` and compare `direct` and `qa` for SCS Software. Look at `research_role`, `access_check`, `opening` and `stop`. Five studios remain on research hold. All 30 require review before contact.
+
+To regenerate the two public research files locally, use a fresh folder. The builder accepts only the frozen study and reviewed notes. It stops if a suppression changes the cohort.
+
+```sh
+python3 -B -m studio.licensing.board --out private/board
+```
 
 To follow a fictional deal through all 15 routes, run the integration test. The second command runs the full offline suite.
 
@@ -54,9 +92,9 @@ python3 -B -m unittest discover -s tests -p 'test_growth_workflow.py' -v
 python3 -B -m unittest discover -s tests -v
 ```
 
-## Where the time goes
+## Earlier simulation of operator time
 
-In an [offline study](blocker_lab/README.md), we replayed the same 30 profiles 80,000 times. The scenario below assumes reviewers mistakenly treated 10% of new tasks as complete and every alternative question ran into the same obstacle.
+In a separate [offline study](blocker_lab/README.md), we replayed the same 30 profiles 80,000 times. The scenario below assumes reviewers mistakenly treated 10% of new tasks as complete and every alternative question ran into the same obstacle.
 
 | Simulated workflow | Hours per batch | Hours per accepted delivery | Batches with no acceptance by day 365 |
 | --- | ---: | ---: | ---: |

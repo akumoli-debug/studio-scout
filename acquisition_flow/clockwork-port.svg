@@ -119,7 +119,7 @@
     <circle cx="138" cy="363" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
     <use xlink:href="#chat" transform="translate(126 351) scale(1.5)"/>
     <text x="178" y="334" class="name">Call coach → Approach</text>
-    <text x="178" y="359" class="body">Past calls flag prep costs. The<tspan x="178" dy="23">draft asks Tide for an estimate</tspan><tspan x="178" dy="23">before anyone shares files.</tspan></text>
+    <text x="178" y="359" class="body">Tide wants to limit staff time.<tspan x="178" dy="23">The draft asks how many fixes</tspan><tspan x="178" dy="23">link to tickets and QA results.</tspan></text>
     <text x="514" y="346" class="body">A reviewer checks permission<tspan x="514" dy="23">and approves the draft. An</tspan><tspan x="514" dy="23">operator writes to Tide.</tspan></text>
   </g>
   <g id="stage-3">
@@ -129,7 +129,7 @@
     <circle cx="138" cy="486" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
     <use xlink:href="#key" transform="translate(126 474) scale(1.5)"/>
     <text x="178" y="457" class="name">Authority → Scope</text>
-    <text x="178" y="482" class="body">After Tide replies, the scope<tspan x="178" dy="23">check waits for proof of rights</tspan><tspan x="178" dy="23">for all five items.</tspan></text>
+    <text x="178" y="482" class="body">Tide reports 420 linked fixes.<tspan x="178" dy="23">Scope review checks the art</tspan><tspan x="178" dy="23">grant and all five file types.</tspan></text>
     <text x="514" y="469" class="body">A reviewer verifies Tide’s rights<tspan x="514" dy="23">and who can sign. Both sides</tspan><tspan x="514" dy="23">agree on which files to include.</tspan></text>
   </g>
   <g id="stage-4">
@@ -138,9 +138,9 @@
     <text x="22" y="627" class="step">Quote</text>
     <circle cx="138" cy="609" r="21" fill="#e4f1ef" stroke="#a9cfca"/>
     <use xlink:href="#quote" transform="translate(126 597) scale(1.5)"/>
-    <text x="178" y="580" class="name">Pricing → Buyer review</text>
-    <text x="178" y="605" class="body">Pricing separates prep costs from<tspan x="178" dy="23">license fees. Buyer review skips</tspan><tspan x="178" dy="23">two questions already answered.</tspan></text>
-    <text x="514" y="592" class="body">Tide sends a quote. A reviewer<tspan x="514" dy="23">checks the price and permitted</tspan><tspan x="514" dy="23">use, then approves the terms.</tspan></text>
+    <text x="178" y="580" class="name">Terms → Buyer review</text>
+    <text x="178" y="605" class="body">Tide declines live access. The<tspan x="178" dy="23">buyer can extract and redact</tspan><tspan x="178" dy="23">one approved snapshot.</tspan></text>
+    <text x="514" y="592" class="body">A reviewer approves a fixed<tspan x="514" dy="23">fee payable on acceptance</tspan><tspan x="514" dy="23">and buyer-only evaluation.</tspan></text>
   </g>
   <g id="stage-5">
     <path stroke="#cfdad8" d="M0 671H112M163 671H840"/>

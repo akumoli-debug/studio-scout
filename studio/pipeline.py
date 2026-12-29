@@ -5,7 +5,7 @@ from . import deals,outreach,connectors,offers,podcast
 from .eligibility import suppressed
 from .review import read,write,get
 from .learning import policy
-from .agents import targeting
+from .agents import targeting, paths
 
 def _next(row,offer):
     """Ask only for the next review. A discovered lead has no delivery inventory yet."""
@@ -47,6 +47,8 @@ def scout(rows,weights=None,*,guidance=None,profile=None):
     offer=offers.load(profile)['id']
     config={k:v for k,v in (weights or {}).items() if k in deals.WEIGHTS}
     ranking=deals.source(rows,config if any(config.values()) else None,profile=offer)
+    if any(paths.annotated(r, offer) for r in ranking):
+        ranking = paths.prioritize(ranking, offer)
     results=[_next(r,offer) for r in ranking]
     if guidance and guidance.actions:
         results=targeting.expanded(results,guidance.context.focus,guidance.actions["targeting"])

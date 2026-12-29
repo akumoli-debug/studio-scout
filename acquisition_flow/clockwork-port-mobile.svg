@@ -117,7 +117,7 @@
     <text x="54" y="368" class="step" style="font-size:21px">Outreach</text>
     <text x="362" y="368" class="day" text-anchor="end">Days 0–3</text>
     <text x="54" y="399" class="name">Call coach → Approach</text>
-    <text x="54" y="422" class="body">Past calls flag prep costs. The<tspan x="54" dy="23">draft asks Tide for an estimate</tspan><tspan x="54" dy="23">before anyone shares files.</tspan></text>
+    <text x="54" y="422" class="body">Tide wants to limit staff time.<tspan x="54" dy="23">The draft asks how many fixes</tspan><tspan x="54" dy="23">link to tickets and QA results.</tspan></text>
     <text x="54" y="498" class="name people" style="fill:#94411c">People</text>
     <text x="54" y="521" class="body">A reviewer checks permission<tspan x="54" dy="23">and approves the draft. An</tspan><tspan x="54" dy="23">operator writes to Tide.</tspan></text>
   </g>
@@ -128,7 +128,7 @@
     <text x="54" y="626" class="step" style="font-size:21px">Rights</text>
     <text x="362" y="626" class="day" text-anchor="end">Days 4–6</text>
     <text x="54" y="657" class="name">Authority → Scope</text>
-    <text x="54" y="680" class="body">After Tide replies, the scope<tspan x="54" dy="23">check waits for proof of rights</tspan><tspan x="54" dy="23">for all five items.</tspan></text>
+    <text x="54" y="680" class="body">Tide reports 420 linked fixes.<tspan x="54" dy="23">Scope review checks the art</tspan><tspan x="54" dy="23">grant and all five file types.</tspan></text>
     <text x="54" y="756" class="name people" style="fill:#94411c">People</text>
     <text x="54" y="779" class="body">A reviewer verifies Tide’s rights<tspan x="54" dy="23">and who can sign. Both sides</tspan><tspan x="54" dy="23">agree on which files to include.</tspan></text>
   </g>
@@ -138,10 +138,10 @@
     <use xlink:href="#quote" transform="translate(13 867) scale(1.5)"/>
     <text x="54" y="884" class="step" style="font-size:21px">Quote</text>
     <text x="362" y="884" class="day" text-anchor="end">Days 9–10</text>
-    <text x="54" y="915" class="name">Pricing → Buyer review</text>
-    <text x="54" y="938" class="body">Pricing separates prep costs from<tspan x="54" dy="23">license fees. Buyer review skips</tspan><tspan x="54" dy="23">two questions already answered.</tspan></text>
+    <text x="54" y="915" class="name">Terms → Buyer review</text>
+    <text x="54" y="938" class="body">Tide declines live access. The<tspan x="54" dy="23">buyer can extract and redact</tspan><tspan x="54" dy="23">one approved snapshot.</tspan></text>
     <text x="54" y="1014" class="name people" style="fill:#94411c">People</text>
-    <text x="54" y="1037" class="body">Tide sends a quote. A reviewer<tspan x="54" dy="23">checks the price and permitted</tspan><tspan x="54" dy="23">use, then approves the terms.</tspan></text>
+    <text x="54" y="1037" class="body">A reviewer approves a fixed<tspan x="54" dy="23">fee payable on acceptance</tspan><tspan x="54" dy="23">and buyer-only evaluation.</tspan></text>
   </g>
   <g id="stage-5">
     <path stroke="#cfdad8" d="M50 1105H384"/>
