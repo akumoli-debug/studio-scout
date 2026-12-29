@@ -100,7 +100,7 @@ def validate(row,mode,*,as_of=None,profile=None):
         return 'Check the offer profile and its match to the prospect'
     if reason:=offers.exclusion(row,selected):
         return reason
-    if selected==offers.STUDIO_SCOPE and not offers.reviewed_ref(row.get('profile_fit_ref')):
+    if selected in offers.STUDIO_PROFILES and not offers.reviewed_ref(row.get('profile_fit_ref')):
         return 'Supply profile_fit_ref for the human studio fit review'
     if selected!=offers.LEGACY or tier!='A' or 'buyer_scope' in row:
         if not deals.buyer_scope_valid(row.get('buyer_scope'),'evaluation',profile=selected):
@@ -218,6 +218,8 @@ def _role_brief(row,brief,sources,guidance):
         lines.append(clause)
         claims.append(ledger.entry(sources[0],'studio update',clause))
     question='Who can review a licensing proposal for this title?'
+    if brief['id']==offers.PILOT:
+        question='How many internal tickets link to a code change and a QA result?'
     if guidance and brief['id'] in (offers.STUDIO_SCOPE,offers.LEGACY,"code-and-art-v1"):
         if guidance.actions:
             from .agents import choices

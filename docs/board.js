@@ -34,8 +34,9 @@
       return;
     }
     const heading = `<div class="sheet-head">
-      <div><span class="label">${escape(r.title)}</span><h1>${escape(r.studio)}</h1></div>
+      <div><span class="label">${escape(r.title)}</span><h1>${escape(r.studio)}</h1><span class="unverified">Access unverified</span></div>
       <button id="sources" aria-label="Inspect evidence and research score">
+        <span class="score-label">Research priority</span>
         <strong>${r.hold ? "Hold" : r.score + '<small> / 100</small>'}</strong>
         <span>${r.hold ? "Sources" : "Why this score?"}</span></button>
       </div>`;
@@ -93,15 +94,18 @@
   function switchView() {
     const playing = location.hash === "#case";
     const match = /^#studio-(\d+)$/.exec(location.hash);
-    document.title = `Studio Scout · ${playing ? "Clockwork Port" : "Studio research"}`;
+    const network = ["", "#partners", "#network-sheet"].includes(location.hash);
+    document.title = `Studio Scout · ${network ? "Partner map" : playing ? "Clockwork Port" : "Studio research"}`;
+    $("#network").hidden = !network;
+    $("#partners-link").setAttribute("aria-current", network ? "page" : "false");
     $("#walkthrough").hidden = !playing;
-    $("#board").hidden = playing;
+    $("#board").hidden = playing || network;
     $("[data-action=restart]").hidden = !playing;
-    $("#research-link").setAttribute("aria-current", playing ? "false" : "page");
+    $("#research-link").setAttribute("aria-current", playing || network ? "false" : "page");
     $("#case-link").setAttribute("aria-current", playing ? "page" : "false");
-    $(".skip").href = playing ? "#workspace" : "#research-sheet";
-    $(".skip").textContent = playing ? "Skip to case" : "Skip to studio";
-    if (playing) return;
+    $(".skip").href = network ? "#network-sheet" : playing ? "#workspace" : "#research-sheet";
+    $(".skip").textContent = network ? "Skip to partner" : playing ? "Skip to case" : "Skip to studio";
+    if (playing || network) return;
     if (match) {
       current = rows.find(r => r.id === Number(match[1])) || rows[0];
       if (!matches().includes(current)) {

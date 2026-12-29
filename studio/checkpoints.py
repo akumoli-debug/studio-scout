@@ -1,5 +1,5 @@
 """Three explicit human checkpoints. No transport, signing, payment or file transfer code."""
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -72,6 +72,8 @@ def spec(folder):
             or case.get("offer",publishers.OFFER) not in offers.IDS
             or not offers.reviewed_ref(case.get("recipient_ref"))):
         raise ValueError("case.json fields require a valid group, namespace, mode, recipient_ref and offer.")
+    if case.get("offer") == offers.PILOT and "method" not in case:
+        raise ValueError("case.json method requires a tracked authority review for the pilot.")
     if "agent" not in case:
         return case, calls.Context(None,None,False), None
     if (not isinstance(case["agent"],str) or case["agent"] not in EXPERIMENTS
@@ -233,6 +235,8 @@ def _terms(folder, action, case, outreach_approval):
     quote_fields = {"amount_minor","currency","pricing_model","term_days","uses","exclusivity"}
     dates = {"contacted_on","replied_on","qualified_quote_on"}
     profile = case.get("offer",publishers.OFFER)
+    if profile == offers.PILOT:
+        quote_fields.add("pilot_fixes")
     dated = "contacted_on" in terms
     required = common | (dates | quote_fields if dated else {"reply_day","qualified_quote_day"})
     if set(terms)!=required or terms.get("offer")!=profile:
@@ -261,6 +265,8 @@ def _terms(folder, action, case, outreach_approval):
             raise ValueError(f"terms.json {field} requires a distinct human evidence reference.")
     if dated:
         scope = _read(folder,"prospect")["buyer_scope"]
+        if profile == offers.PILOT and (terms["pricing_model"] != "fixed" or not terms["amount_minor"]):
+            raise ValueError("terms.json pilot requires a positive fixed fee for one approved snapshot.")
         if type(terms["amount_minor"]) is not int or not 0<=terms["amount_minor"]<=10**15:
             raise ValueError("terms.json amount_minor requires a nonnegative integer in minor currency units.")
         if not isinstance(terms["currency"],str) or not re.fullmatch("[A-Z]{3}",terms["currency"]):
@@ -314,9 +320,21 @@ def _manifest(folder, final, profile, *, as_of=None, delivery=False):
             or not manifest.get("agreement_id")
             or not deals.matches_buyer(prospect,manifest,"evaluation",profile=profile)):
         raise ValueError("manifest.json agreement_id requires the asserted agreement, legal_ref, title, buyer and scope.")
-    if delivery:
-        if not offers.reviewed_ref(final["technical_ref"]):
-            raise ValueError("outcome.json technical_ref requires a separate technical review.")
+    if profile == offers.PILOT:
+        terms = _read(folder,"terms")
+        pilot = manifest.get("pilot_review")
+        # The pilot starts on signature. Its final calendar day is inclusive.
+        signed = _day(final["signed_on"], "outcome.json signed_on")
+        expires = signed + timedelta(days=terms["term_days"] - 1)
+        if manifest.get("agreement_expires") != expires.isoformat():
+            raise ValueError("manifest.json pilot requires a 30-day term starting on the signature date.")
+        if (not isinstance(pilot, dict) or pilot.get("linked_fixes") != terms["pilot_fixes"]
+                or pilot.get("quote_ref") != terms["quote_ref"]
+                or final.get("technical_ref") == final.get("legal_ref")):
+            raise ValueError("manifest.json pilot requires the approved quote, count and separate reviews.")
+    if delivery and not offers.reviewed_ref(final["technical_ref"]):
+        raise ValueError("outcome.json technical_ref requires a separate technical review.")
+    if delivery or profile == offers.PILOT:
         if (deals.rights(prospect,manifest,"evaluation",as_of=as_of or clock.today(),profile=profile)["status"]!="review"
                 or any(f["revision"]!=final["revision"] or f["uses"]!=["evaluation"] for f in manifest["files"])):
             raise ValueError("manifest.json files require human rights review, matching revisions and grants.")

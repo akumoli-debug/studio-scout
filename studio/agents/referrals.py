@@ -4,6 +4,9 @@ Only controlled categories select words. Source prose is displayed as evidence, 
 inserted in a suggested conversation. No facts confer a mandate, consent or authority.
 """
 from collections import defaultdict
+from functools import lru_cache
+import json
+from pathlib import Path
 import re
 
 from .. import deals, eligibility
@@ -13,17 +16,17 @@ from ..licensing import agents
 # Each constraint identifies when the proposed sample would be unusable.
 CHECKS = (
     ("replay", "Playtest lead", "recorded test runs",
-     "how many staff playtests have video, an input log and an exact build ID?",
+     "do any internal playtests include video, timed inputs and an exact build ID? A rough count would help.",
      "Use a single internal session to check the input clock before estimating volume.",
      "Stop if player data cannot be separated or the clocks do not align."),
     ("tickets", "QA producer", "resolved bugs",
-     "how many internal tickets link to a change, the affected build and a passing retest?",
+     "does the team keep its own issue records? If so, how many link a change, a build and a passing retest?",
      "Take one patch and count staff-written reproductions with both build IDs.",
      "Exclude player submissions. Stop if the fix cannot be joined to the report."),
-    ("tools", "Tools lead", "editor revisions",
-     "how many shipped scenes have an editor version, a source revision and an original asset export?",
-     "Check one scene on two saved editor versions without distributing the editor.",
-     "Stop if exports depend on an unlicensed tool or community assets."),
+    ("tools", "Tools lead", "production records",
+     "do your internal tools keep a history linking original assets to source revisions and shipped builds? If so, roughly how many?",
+     "Check for internal version history first. Public modding tools alone cannot establish it.",
+     "Stop if only community content survives or exports depend on restricted tools."),
     ("art", "Art production lead", "art revisions",
      "how many original assets have a version history linked to a build and an internal review?",
      "Compare two revisions of a single studio-authored asset using approved renders.",
@@ -80,6 +83,30 @@ PARTNERS = {
 }
 FACTS = {c[0] for c in CHECKS} | {"sales", "staffing", "transfer"}
 GUARDS = ("existing", "referred", "blocked_studios", "declined_partners")
+
+
+# A partner can only pass a proposal along. A different studio must grant access.
+INVITES = {
+    "publisher": "At your next catalog review, could you offer the producer of {title} a private discussion about a paid AI evaluation, separate from distribution rights?",
+    "qa": "Could your QA account lead check who commissioned testing on {title} and whether they would pass a paid AI retest proposal to the studio?",
+    "port": "Could the producer who handled the {title} port offer the original studio a paid AI evaluation of two comparable builds?",
+    "tools": "Would you offer the {title} team a paid AI evaluation of its own exports through an existing tools review?",
+    "freelancer": "If your agreement allows it, could you pass a paid AI evaluation proposal to the producer of {title} without sharing any work?",
+    "adviser": "If your mandate covers {title}, could you let the studio decide whether to discuss a paid AI evaluation?",
+    "fund": "Could you invite the founders behind {title} to consider a paid AI evaluation of their own production records?",
+}
+
+
+@lru_cache(maxsize=1)
+def unresolved():
+    """Carry forward the original study's exclusions, without reading its approaches."""
+    root = Path(__file__).resolve().parents[2] / "licensing/study"
+    frame = json.loads((root/"frame.json").read_text(encoding="utf-8"))
+    raw = json.loads((root/"evidence.json").read_text(encoding="utf-8"))["entries"]
+    held = {r["id"] for r in raw if r.get("hold") or r.get("exclusion")
+            or r["team"] in {"scope", "small"} or "release" not in r["flags"]}
+    return {value for r in frame if r["id"] in held
+            for value in (deals._company(r["studio"]), r["domain"])}
 
 
 def check_name(text):
@@ -196,6 +223,8 @@ def derive(row):
     if (row.get("merged_rows") or row.get("game") != pack["title"] or row["team"] != staffing(pack)
             or any(row.get(k) != pack[k] for k in ("studio", "title", "domain"))):
         hold = "Reconcile this studio, domain and game."
+    if identity(row["studio"]) in unresolved() or row["domain"] in unresolved():
+        hold = "Resolve a prior research hold before considering another route."
     if "transfer" in kinds or flags(pack) != sorted(row["flags"]) or any(f["url"] not in urls for f in facts):
         hold = "Recheck sources, evidence or title ownership."
     if hold:
@@ -217,7 +246,7 @@ def derive(row):
             partner=name, channel=channel, role=owner, evidence="relationship",
             signal=edge["detail"], source=edge["url"], action=value, stop=cutoff,
             trigger=event, access=f"Check whether {name} still works with {pack['studio']} and has permission to offer an introduction at {event}.",
-            intro=f"Would you be willing to pass a paid AI evaluation opportunity to the {game} producer? Please let the studio opt in directly. No names or files needed.",
+            intro=INVITES[channel].format(title=game) + " Let the studio opt in directly. Please share no contacts or files.",
             offer=f"We could start with a paid AI evaluation of {second[2]}.",
             question=f"For {game}, {second[3]}", sample=second[4], sample_stop=second[5]))
     for paths in alternatives.values():

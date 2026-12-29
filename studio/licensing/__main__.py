@@ -87,7 +87,8 @@ def main():
     if args.studio_register and not args.freelancers:
         parser.error("--studio-register requires --freelancers")
     if args.scope:
-        result = scope.review(review.read(args.scope))
+        register = review.read(args.scope)
+        result = scope.review(register, campaign=register.get("campaign") if isinstance(register, dict) else None)
         print(encode(result))
         if result["problems"] or result["excluded"]:
             raise SystemExit(1)

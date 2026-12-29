@@ -1,6 +1,18 @@
 # Studio Scout | Offline validation
 
-The original demo passed 64 tests. The audited snapshot passed 212. The local baseline before connecting the channels passed 237. The connected workflow passed 281. The rights-holder study passed 308, the commercial study passed 325, the buyer study passed 342 and the reuse study passed 371. The shared-blocker study passed 406. The current offline suite passes **415 tests**. No live provider, outreach, export, purchase or legal approval was used.
+The original demo passed 64 tests. The audited snapshot passed 212. The local baseline before connecting the channels passed 237. The connected workflow passed 281. The rights-holder study passed 308, the commercial study passed 325, the buyer study passed 342 and the reuse study passed 371. The shared-blocker study passed 406. The research queue passed 415. The current offline suite passes **438 tests**. No live provider, outreach, export, purchase or legal approval was used.
+
+## Five new studios and a working code-and-tickets pilot
+
+[Partner map](https://akumoli-debug.github.io/studio-scout/#partners) · [Evidence and method](licensing/network/README.md) · [First run](licensing/network/first_run.json) · [Revised run](licensing/network/current.json)
+
+The rules were committed before the planner author reviewed the five names. A separate researcher supplied facts and credited relationships. The previous workflow produced one fallback question. The new planner prepared four direct openings from three question patterns. One studio fell below the team-size threshold. Six remaining partner credits covered three distinct studios. With the credits removed, the planner proposed no introductions. No studio was cleared for contact.
+
+The first pass assumed too much about internal development tools and repeated the same request across partner roles. After revising those general rules, the six credits produced five distinct introduction requests. Coverage did not change. The revised pass reuses the same five cases. This is a functional check, with no measured increase in acquisition.
+
+The browser’s counts and partner order matched the Python planner for all 256 combinations of four available partners and four studios that could already be in the pipeline. Desktop and phone checks covered both research views, the opt-in brief, the publisher hold, both pilot paths, the archive path and withdrawal after a changed file. The original study replayed byte for byte starting at seed 41.
+
+The new [pilot profile](acquisition_flow/QA_PILOT.md) uses one 30-day buyer-only evaluation snapshot with redacted tickets and studio-owned code. [Python tests](tests/test_qa_pilot.py) run the fictional 40-fix deal from a QA referral and a licensing desk through signature, file checks and separate human approvals. Reviewers still need to establish rights, inspect embedded content and verify actual counts. The browser exercises a scripted case, separate from operator state.
 
 ## Research queue and branching demo
 

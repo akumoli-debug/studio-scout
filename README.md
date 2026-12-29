@@ -1,28 +1,42 @@
 # Studio Scout
 
-A buyer wants to test whether AI can trace a visual bug back to a code change. If the studio has retired its engine, could saved renders and test records answer the question without a rebuild?
+Studio Scout helps a data acquisition team decide **which game studios to pursue, who might introduce them and when to stop**. It turns public evidence into questions about licensing game code, original artwork and production records for AI evaluation.
 
-[Inspect the Frostpunk example](https://akumoli-debug.github.io/studio-scout/#studio-6) · [Browse 30 studios](https://akumoli-debug.github.io/studio-scout/) · **[Play a licensing deal →](https://akumoli-debug.github.io/studio-scout/#case)**
+**[Open the partner map →](https://akumoli-debug.github.io/studio-scout/#partners)**
 
-Studio Scout helps a data acquisition team decide **who to approach, what to ask for and when to walk away**. It takes a buyer’s request for game code, artwork and production records through research, a licensing discussion and file review. Its agents are Python modules that share a local case record. People approve outreach, terms and final delivery. Studio Scout cannot send email, sign contracts or buy data.
+Try declining Hooded Horse. Mohawk Games loses its only documented partner route in this sample. Unfrozen still has two. That distinction tells a researcher where to look for a direct business contact and where another introduction might work.
 
-## Three decisions from the research queue
+## What five new studios revealed
 
-| Studio | What the team can try | When to stop |
-| --- | --- | --- |
-| [11 bit studios · Frostpunk](https://akumoli-debug.github.io/studio-scout/#studio-6) | Before asking anyone to restore the [original engine](https://11bitstudios.com/pl/the-reveal-of-frostpunk-1886/), ask an archivist whether paired renders, source changes and test reports survived. Offer a paid evaluation on those records. | The buyer needs a running build or only the remake survives. |
-| [SCS Software · Euro Truck Simulator 2](https://akumoli-debug.github.io/studio-scout/#studio-1) | Use the [map QA process](https://blog.scssoft.com/2026/06/under-hood-in-game-map-qa.html?m=0) to define a pilot. Could the same drive through one unbranded junction fail before a fix and pass after it? | Testers can’t match the revisions or exclude branded objects. |
-| [Introversion · Prison Architect](https://akumoli-debug.github.io/studio-scout/#studio-10) | Pause. The developer [reported selling the title](https://introversion.co.uk/prisonarchitect/). Check which party retained the historical code and artwork. | Keep the title off the approach list until rights are clear. |
+A researcher collected public facts and project credits for five studios outside the original 30. We froze the [planning rules](https://github.com/akumoli-debug/studio-scout/commit/150b9e318b7462a0766335af50d5f660650a78c6) before reviewing the names. The input contained no pitches or recommended approaches. The agents chose questions, roles, offers and stop rules from reusable templates.
 
-The studios and public sources are real. The proposals are research hypotheses. Nobody has confirmed access, interest or permission. In the demo, switch to **Studio direct** to compare the usual business route. **Access & timing** shows how an introduction could work and what to verify first.
+| What the evidence showed | What the team should check |
+| --- | --- |
+| [Hooded Horse](https://hoodedhorse.com/games/old-world) publishes *Old World* and co-publishes [*Olden Era*](https://unfrozen.studio/press-kit/). | Could a portfolio producer privately pass an invitation to Mohawk Games and Unfrozen? Both studios would decide separately. |
+| [QLOC](https://q-loc.com/projects/) credits QA work on *Expedition 33* and *Olden Era*. | Count Sandfall Interactive once. Unfrozen is already covered above. QLOC credits the publishers for *Olden Era*, so a direct relationship with the developer needs verification. |
+| [Mega Crit](https://store.steampowered.com/app/2868840/Slay_the_Spire_2/) publishes its own game. | Start with the studio. No outside route appeared in the reviewed evidence. |
+| [Eremite Games](https://eremitegames.com/) describes a six-person team. | Pause both partner routes. Recheck staffing against this buyer’s ten-person minimum before spending time on the title. |
+
+**Six credits point to three studios.** Two partner reviews cover all three on paper. Kepler Interactive and Ubisoft remain backups. Removing every partner credit left four direct research questions and no suggested introductions.
+
+These are research leads. No partner has agreed to introduce anyone, no studio has confirmed licensing interest and no one was contacted. The sample deliberately includes overlap. [See the first run, its mistakes and the revised rules](licensing/network/README.md).
 
 ## How the agents work together
+
+1. **Scout** checks evidence, title, staffing and exclusions. A score ranks research priority only.
+2. **Referral planner** counts each studio once, flags overlap and proposes the next person to verify. Existing accounts, previous referrals and declined partners can be removed locally.
+3. **Call coach and scope reviewer** use approved feedback to suggest what to ask. The studio confirms tools, years, volume, ownership and permitted uses. A person reviews each introduction and commercial offer.
+4. **Delivery reviewer** checks the signed inventory against local files. Separate human reviews decide acceptance. Studio Scout cannot email, sign contracts or pay anyone.
+
+## Try a licensing deal
 
 [Play the fictional case](https://akumoli-debug.github.io/studio-scout/#case) as the buyer of *Clockwork Port*. Choose a route and see how the offer changes.
 
 - **Licensing desk.** Tide reports three years of Jira and Perforce history. Of 1,280 fixes, 420 link a ticket, change and QA result. The buyer can propose a 180-day archive license or a smaller paid pilot.
 - **QA partner.** An approved introduction uncovers 96 linked fixes across two releases. The art grant excludes AI evaluation. Try a 30-day pilot with 40 fixes, code and redacted tickets only.
 - **Publisher.** Its distribution deal gives it no mandate to negotiate this license. The case stops until you switch routes.
+
+The [30-day pilot](acquisition_flow/QA_PILOT.md) runs through the Python workflow from either the QA introduction or the licensing desk. It covers code and tickets only. A request that also requires art remains open. The browser rehearses those decisions with invented records.
 
 The buyer handles extraction from one approved snapshot. Tide declines recurring access. A signature and an accepted delivery are counted separately. Change a file after acceptance to see why that matters.
 
@@ -52,7 +66,17 @@ The illustration follows the full archive route. All dates and volumes are ficti
 
 **How feedback changes the next search.** Three other fictional licensing desks turned out to be the wrong rights holders. The planner then suggested checking the contracting entity earlier for that route and buyer brief. When one studio opted out, the evidence fell below the threshold and the suggestion disappeared.
 
-## What changed on the same 30 studios
+## Three decisions from the [original 30 studios](https://akumoli-debug.github.io/studio-scout/#research)
+
+| Studio | What the team can try | When to stop |
+| --- | --- | --- |
+| [11 bit studios · Frostpunk](https://akumoli-debug.github.io/studio-scout/#studio-6) | Before asking anyone to restore the [original engine](https://11bitstudios.com/pl/the-reveal-of-frostpunk-1886/), ask an archivist whether paired renders, source changes and test reports survived. Offer a paid evaluation on those records. | The buyer needs a running build or only the remake survives. |
+| [SCS Software · Euro Truck Simulator 2](https://akumoli-debug.github.io/studio-scout/#studio-1) | SCS describes an [internal QA team using Mantis](https://blog.scssoft.com/2026/06/under-hood-in-game-map-qa.html?m=0). Ask how many reports for one Euro Truck release link to an asset change and a passing retest. | Testers can’t match the revisions or exclude branded objects. |
+| [Introversion · Prison Architect](https://akumoli-debug.github.io/studio-scout/#studio-10) | Pause. The developer [reported selling the title](https://introversion.co.uk/prisonarchitect/). Check which party retained the historical code and artwork. | Keep the title off the approach list until rights are clear. |
+
+The studios and public sources are real. The proposals are research hypotheses. Nobody has confirmed access, interest or permission. In the demo, switch to **Studio direct** to compare the usual business route. **Access & timing** shows how an introduction could work and what to verify first.
+
+### What changed on the same 30 studios
 
 The previous planner discarded the study’s title-specific questions. All 25 eligible studios received the same score and the same fallback question. The updated [research agent](studio/agents/paths.py) rebuilds priorities from the evidence and uses [reviewed notes](data/studio_paths.json) to propose an alternative. The demo displays the saved output. It runs no live searches.
 
@@ -68,21 +92,25 @@ The previous planner discarded the study’s title-specific questions. All 25 el
 
 Of 375 channel checks, 325 lacked support and received no priority or message. Each eligible studio has one direct and one alternative approach. Only **three** alternatives cite a documented business relationship. Eight cite a process and fourteen rely on a weaker public clue. Every introduction requires permission.
 
-## Try it on 30 studios
+## Run it locally
 
 Run these commands from the repository root with Python 3.10 or later. The example uses saved public research and the standard library. It needs no API keys.
 
 ```sh
+python3 -B -m studio.licensing.network --input licensing/study/new_studios.json --experiment --out private/partners
 python3 -B run.py scout --input licensing/run/study.json --profile studio-scope-v1 --out private/queue.json
 python3 -B run.py channels --input private/queue.json --out private/routes.json
 ```
 
-Open `private/routes.json` and compare `direct` and `qa` for SCS Software. Look at `research_role`, `access_check`, `opening` and `stop`. Five studios remain on research hold. All 30 require review before contact.
+The five-studio run creates `private/partners/network.json` and a queue for manual review. [Use your own reviewed evidence and exclusions](licensing/network/README.md#run-on-another-batch).
 
-To regenerate the two public research files locally, use a fresh folder. The builder accepts only the frozen study and reviewed notes. It stops if a suppression changes the cohort.
+For the original 30, open `private/routes.json` and compare `direct` and `qa` for SCS Software. Look at `research_role`, `access_check`, `opening` and `stop`. Five studios remain on research hold. All 30 require review before contact.
+
+To regenerate the public research files locally, use a fresh folder. The builder accepts only the frozen study and reviewed notes. It stops if a suppression changes the cohort.
 
 ```sh
 python3 -B -m studio.licensing.board --out private/board
+python3 -B -m studio.licensing.partner_board --out private/partner-board
 ```
 
 To follow a fictional deal through all 15 routes, run the integration test. The second command runs the full offline suite.
@@ -94,7 +122,7 @@ python3 -B -m unittest discover -s tests -v
 
 ## Earlier simulation of operator time
 
-In a separate [offline study](blocker_lab/README.md), we replayed the same 30 profiles 80,000 times. The scenario below assumes reviewers mistakenly treated 10% of new tasks as complete and every alternative question ran into the same obstacle.
+In a separate [offline study](blocker_lab/README.md), we replayed the original 30 profiles 80,000 times. The scenario below assumes reviewers mistakenly treated 10% of new tasks as complete and every alternative question ran into the same obstacle.
 
 | Simulated workflow | Hours per batch | Hours per accepted delivery | Batches with no acceptance by day 365 |
 | --- | ---: | ---: | ---: |

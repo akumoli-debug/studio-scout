@@ -77,7 +77,7 @@ class Referrals(unittest.TestCase):
             self.assertNotEqual(row["direct"]["question"],row["routes"][0]["question"])
         row = network.generate([fictional("Unused", [], ("tickets",))])["studios"][0]
         self.assertEqual(row["routes"],[])
-        self.assertIn("internal tickets",row["direct"]["opening"])
+        self.assertIn("issue records",row["direct"]["opening"])
 
     def test_tearing_out_the_credit_disables_the_introduction(self):
         record = fictional("Delta", ["TestPort"])
@@ -118,3 +118,23 @@ class Referrals(unittest.TestCase):
         self.assertEqual(data["partners"][0]["additional"],["Alpha"])
         for r in data["studios"][0]["routes"]:
             self.assertTrue(all(r[k] for k in ("intro","trigger","stop","source","action","sample","access")))
+
+
+    def test_prior_transfer_hold_survives_reimport(self):
+        row = fictional("Introversion Software", ["Bridge"])
+        row.update(domain="introversion.co.uk",title="Prison Architect")
+        self.assertEqual(network.generate([row])["summary"]["holds"],1)
+
+    def test_experiments_keep_private_exclusions(self):
+        ledger=dict(existing=["Bravo"], declined_partners=["Canal"],referred=["Delta"])
+        result=network.experiment(self.rows, ledger)
+        self.assertEqual(result["without_credits"]["direct"],3)
+        self.assertTrue(all(p["partner"]!="Canal" and p["remaining"] < 3
+                            for p in result["decline_scenarios"]))
+
+    def test_intro_changes_with_partner_role(self):
+        item=fictional("Echo",["Bridge"])
+        item["links"].append(note("publisher",partner="Label"))
+        choices=network.generate([item])["studios"][0]["routes"]
+        self.assertEqual(len({p["intro"] for p in choices}),2)
+        self.assertEqual(len({p["opening"] for p in choices}),1)

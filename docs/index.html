@@ -4,15 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#102440">
-  <meta name="description" content="Explore 30 game studios, compare two paths to a rights holder and play through a fictional licensing deal.">
+  <meta name="description" content="Compare referral partners across five new studios, browse 30 original studio profiles and practice a licensing deal.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
   <title>Studio Scout · Studio research</title>
   <link rel="icon" type="image/svg+xml" href="./scout.svg">
   <link rel="stylesheet" href="./style.css">
   <link rel="stylesheet" href="./board.css">
+  <link rel="stylesheet" href="./network.css">
   <script defer src="./demo.js"></script>
   <script defer src="./research.js"></script>
   <script defer src="./board.js"></script>
+  <script defer src="./connections.js"></script>
+  <script defer src="./network.js"></script>
 </head>
 <body>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
@@ -72,7 +75,8 @@
     <div class="frame bar">
       <div class="brand"><img src="./scout.svg" width="35" height="30" alt="">Studio Scout</div>
       <nav class="modes" aria-label="Demo views">
-        <a href="#research" id="research-link">Studio research</a>
+        <a href="#partners" id="partners-link">Partner map</a>
+        <a href="#research" id="research-link">30 studios</a>
         <a href="#case" id="case-link">Play a deal <span aria-hidden="true">→</span></a>
       </nav>
       <button class="quiet" data-action="restart" hidden><svg class="line" viewBox="0 0 24 24"><use href="#restart"/></svg>Restart</button>
@@ -84,6 +88,13 @@
   </header>
   <main class="frame">
     <noscript>This demo needs JavaScript. <a href="https://github.com/akumoli-debug/studio-scout#how-the-agents-work-together">Read the illustrated case on GitHub.</a></noscript>
+    <section id="network" aria-label="Referral partner research" hidden>
+      <div class="layout">
+        <aside id="partners-list" aria-label="Network browser"></aside>
+        <section id="network-sheet" aria-label="Partner details" tabindex="-1"></section>
+      </div>
+      <footer>Five new studios · Public evidence only · Simulated changes stay in this tab</footer>
+    </section>
     <section id="board" aria-label="Studio research" hidden>
       <div class="layout">
         <aside id="finder" aria-label="Find a studio">

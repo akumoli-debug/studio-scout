@@ -1,0 +1,21 @@
+{
+  "id": "code-tickets-pilot-v1",
+  "allowed_uses": [
+    "evaluation"
+  ],
+  "min_days": 30,
+  "max_days": 30,
+  "required_kinds": [
+    "code",
+    "tickets"
+  ],
+  "access": "recipient_only",
+  "windows": [
+    60,
+    180,
+    365
+  ],
+  "privacy_required": true,
+  "provisional": true,
+  "phrase": "one snapshot of studio-owned source code and redacted tickets without attachments"
+}

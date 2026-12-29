@@ -123,7 +123,7 @@ def new(group, queue, index, *, channel="direct", signal="now", profile=None, or
         prospect["domain"] = deals._host(row.get("official_url")) or deals._host(row.get("source_contact")) or None
     prospect.setdefault("sources",[])
     prospect.setdefault("evidence_tier","C")
-    if profile==offers.STUDIO_SCOPE:
+    if profile in offers.STUDIO_PROFILES:
         prospect.setdefault("profile_fit_ref",None)
     # Reuse supplied buyer metadata only if independently reviewed, never from research.
     brief = row.get("buyer_scope") if row.get("namespace")=="operator" else None
@@ -136,13 +136,15 @@ def new(group, queue, index, *, channel="direct", signal="now", profile=None, or
         route.update(current_holder_ref=None)
     if signal!="now":
         route.update(signal_ref=None)
-    if channel=="freelancer" or profile==offers.STUDIO_SCOPE:
+    if channel=="freelancer" or profile in offers.STUDIO_PROFILES:
         route.update(title_ref=None)
     record = dict(namespace="operator",group=group,channel=channel,signal=signal,
                   origin=origin or row.get("origin") or "direct",offer=profile,prospect=prospect,route=route,
                   brief=brief or dict(dict.fromkeys(BUYER),use="evaluation",access="recipient_only"),
                   terms=dict.fromkeys(TERMS),outcome=dict.fromkeys(RESULT),
                   studio_register=None,referrals=None,coach=None,schedule=None)
+    if profile == offers.PILOT:
+        record["terms"]["pilot_fixes"] = None
     _stop(approach is not None and method is None,"approach","select the verification method first.")
     if method is not None:
         record.update(method=method,approach="standard" if approach is None else approach,
@@ -156,12 +158,16 @@ def new(group, queue, index, *, channel="direct", signal="now", profile=None, or
     return status(group)
 
 
+def _campaign(record):
+    return offers.PILOT if record["offer"] == offers.PILOT else scope.CAMPAIGN
+
+
 def _inputs(record, values):
     # An explicit veto in an operator register applies even if another attachment
     # is invalid. Do not infer a studio-wide opt-out from a helper's refusal.
     ledger = values.get("studio_register")
     if (isinstance(ledger,dict) and ledger.get("namespace")=="operator"
-            and ledger.get("campaign")==scope.CAMPAIGN and isinstance(ledger.get("records"),list)):
+            and ledger.get("campaign") in offers.STUDIO_PROFILES and isinstance(ledger.get("records"),list)):
         for entry in ledger["records"]:
             if (isinstance(entry,dict) and entry.get("group")==record["group"] and entry.get("reviewed") is True
                     and (entry.get("suppressed") is True or
@@ -177,7 +183,7 @@ def _inputs(record, values):
             # Keep only the reviewed topic counts. No raw transcript is stored here.
             value = channels.calls.aggregate(value)
         if name=="studio_register":
-            scope.review(value,strict=True)
+            scope.review(value,strict=True,campaign=_campaign(record))
             matches=[r for r in value["records"] if r["group"]==record["group"]]
             _stop(len(matches)!=1,name,"identify exactly one matching studio.")
             entry=matches[0]
@@ -267,7 +273,9 @@ def _validate(record, group):
           record.get("signal") not in channels.SIGNALS,"origin/channel/signal","choose registered values.")
     for field in ("prospect","brief","route","terms","outcome"):
         _stop(not isinstance(record.get(field),dict),field,"supply a JSON object.")
-    for field,keys in (("terms",TERMS),("outcome",RESULT)):
+    pilot = record["offer"] == offers.PILOT
+    _stop(pilot and not record.get("method"), "method", "assign the pilot authority method before review.")
+    for field,keys in (("terms",(*TERMS,"pilot_fixes") if pilot else TERMS),("outcome",RESULT)):
         _stop(set(record[field])!=set(keys),field,"use exactly "+", ".join(keys)+".")
     offers.load(record["offer"])
     p = record["prospect"]
@@ -289,7 +297,7 @@ def _missing(r):
             required.append("ask")
     elif p.get("evidence_tier")=="B":
         required.append("announcements")
-    if r["offer"]==offers.STUDIO_SCOPE:
+    if r["offer"] in offers.STUDIO_PROFILES:
         required += ["profile_fit_ref"]
     fields = ["prospect."+k for k in required if p.get(k) in (None,"",[])]
     fields.extend("brief."+k for k in BUYER if r["brief"].get(k) in (None,""))
@@ -308,9 +316,11 @@ def _stage_missing(r):
         expected=["contacted_on","manual_contact_ref"]
         if t["qualified_quote_on"] or any(t[k] is not None for k in PRICES) or o["signed_on"]:
             expected.extend(("replied_on","qualified_quote_on",*PRICES))
+            if r["offer"] == offers.PILOT:
+                expected.append("pilot_fixes")
             if r.get("studio_register"):
                 expected.remove("commercial_ref")
-            if r["offer"]==offers.STUDIO_SCOPE and not r.get("studio_register"):
+            if r["offer"] in offers.STUDIO_PROFILES and not r.get("studio_register"):
                 fields.append("studio_register")
         fields.extend("terms."+k for k in expected if t[k] in (None,""))
     if any(v is not None for v in o.values()):
@@ -350,7 +360,7 @@ def _authorize(folder, r):
         refs.append("signal_ref")
     for name in refs:
         _stop(not offers.reviewed_ref(route.get(name)),"route."+name,"supply reviewed evidence.")
-    if channel=="freelancer" or r["offer"]==offers.STUDIO_SCOPE or "invitation_ref" in route:
+    if channel=="freelancer" or r["offer"] in offers.STUDIO_PROFILES or "invitation_ref" in route:
         _stop(not re.fullmatch(r"title-[1-9][0-9]{0,8}",str(route.get("title_ref"))),"route.title_ref","supply title-N.")
     if channel=="freelancer":
         ref=r["referrals"]
@@ -365,7 +375,7 @@ def _authorize(folder, r):
         _stop(card["status"]!="introduction_review" or card["group"]!=r["group"] or
               card["title_ref"]!=route["title_ref"],"referrals","recheck title, route gap, opt-ins and conflicts.")
     if r["studio_register"]:
-        check = scope.review(r["studio_register"],strict=True)
+        check = scope.review(r["studio_register"],strict=True,campaign=_campaign(r))
         _stop(len(check["studios"])!=1,"studio_register","match just one scope.")
         card = check["studios"][0]
         _stop(card["status"]!="ready_for_scope_review" or card["group"]!=r["group"] or
@@ -377,9 +387,14 @@ def _authorize(folder, r):
         for event,key in (("contacted","contacted_on"),("replied","replied_on"),("seller_quote","qualified_quote_on")):
             _stop(event in events and events[event]["on"]!=r["terms"][key],
                   "terms."+key,"reconcile the observed date with the studio register.")
-    if r["terms"]["qualified_quote_on"] and r["offer"]==offers.STUDIO_SCOPE:
+    if r["terms"]["qualified_quote_on"] and r["offer"] in offers.STUDIO_PROFILES:
         _stop(not r["studio_register"] or "scope_confirmed" not in card["observed_stages"],
               "studio_register","attach the confirmed scope before a quote.")
+        if r["offer"] == offers.PILOT:
+            count = r["terms"]["pilot_fixes"]
+            linked = card["coverage"]["counts"]["linked_build_code_qa"]
+            _stop(type(count) is not int or not 0 < count <= (linked or 0), "terms.pilot_fixes",
+                  "limit the paid sample to the confirmed count of linked fixes.")
     # A second case for an already worked company must never become a retry.
     identities=suppression.keys(p)
     for other in gates.ROOT.glob("org-*"):

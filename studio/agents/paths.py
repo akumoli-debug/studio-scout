@@ -129,6 +129,8 @@ def opening(assessment, channel, question):
             offer = f"We’re interested in a paid AI evaluation license for {assessment['title']}."
     else:
         offer = (assessment.get("routes", {}).get(channel) or [assessment["path"]])[0]["offer"]
+    if "routes" in assessment:
+        return f"{offer} {question} No files needed."
     return f"{offer} {question} An estimate is enough. No files needed."
 
 
@@ -155,9 +157,10 @@ def apply(plan, channel, assessment, coached):
     plan["approach"].update(question=question, coach_question=coached if question else None)
     plan["approach"]["opening"] = opening(assessment, channel, question)
     plan["approach"]["access_check"] = ACCESS.get(channel) if question else None
+    if question and path and channel == path["channel"] and path.get("access"):
+        plan["approach"]["access_check"] = path["access"]
     if options:
         plan["evidence"]["introductions"] = [dict(option) for option in options]
-        plan["approach"]["access_check"] = path["access"]
     if value is None:
         plan["targeting"]["coach_preview"] = None
     elif plan["targeting"]["coach_preview"] is not None:

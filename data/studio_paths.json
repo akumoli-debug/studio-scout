@@ -5,13 +5,14 @@
     "title": "Euro Truck Simulator 2",
     "channel": "qa",
     "source": "https://blog.scssoft.com/2026/06/under-hood-in-game-map-qa.html?m=0",
-    "signal": "SCS describes how map testers reproduce and report faults to developers.",
-    "role": "Map QA lead",
-    "action": "After a map update, ask an opted-in QA lead to nominate one unbranded junction for a paid retest study. Have the studio’s producer confirm the rights before discussing an export.",
+    "signal": "SCS describes a 20-person map QA team that uses Mantis and internal chat to work with design and art. It gives defect counts for American Truck Simulator. Euro Truck volumes are unknown.",
+    "role": "World Map Design QA Lead",
+    "action": "Ask the studio’s business lead to invite its internal map QA owner. Check how many Mantis reports for one Euro Truck update link to an asset revision and a retest. No outside tester has been verified.",
     "question": "Could a map tester identify one unbranded junction where the same test drive failed before a fix and passed afterward?",
     "stop": "Drop this sample if revisions cannot be matched or branded objects cannot be excluded.",
     "evidence": "workflow",
-    "offer": "We’d like to pay for an AI test on one road fix in Euro Truck Simulator 2. We can handle the comparison on an approved copy."
+    "offer": "We’d like to pay for an AI test on one road fix in Euro Truck Simulator 2. We can handle the comparison on an approved copy.",
+    "access": "Start at the studio’s approved business intake. Confirm the internal QA lead can discuss counts. Only consider an outside partner if a real referral and both opt-ins are documented."
   },
   {
     "id": 2,
@@ -76,12 +77,14 @@
     "source": "https://11bitstudios.com/pl/the-reveal-of-frostpunk-1886/",
     "signal": "The Frostpunk 1886 announcement discusses retirement of the original Liquid Engine.",
     "role": "Build preservation lead",
-    "action": "At engine retirement, offer to evaluate paired renders and source changes without restoring the old engine. Get separate buyer approval for a non-runnable sample.",
+    "action": "Confirm the buyer can use paired renders without a running build. Then ask the original producer who controls the source history and retained QA records.",
     "question": "If the retired engine can’t run, how many original scenes still have paired renders, source changes and QA reports?",
     "stop": "Stop if only the later edition survives or the buyer needs an executable build.",
     "evidence": "workflow",
     "offer": "We’d fund an AI evaluation of Frostpunk using saved renders so your team could skip restoring the old engine.",
-    "verification": "Confirm a dated retirement milestone and at least one surviving pair of original renders. Get buyer sign-off that a non-runnable comparison meets the evaluation need."
+    "verification": "Confirm current custody and at least one surviving pair of original renders. Get buyer sign-off on a non-runnable sample.",
+    "trigger": "Check for an archive review of the original game. The engine announcement is background only.",
+    "access": "First ask the studio’s licensing lead who manages the original archive. The old engine announcement says nothing about current custody."
   },
   {
     "id": 7,

@@ -40,10 +40,11 @@ For a different search, `python3 -B run.py discover ORIGIN TERM` writes dated qu
 | `studio-scope-v1` | Code, art and redacted chat, tickets and drive records | 30–365 |
 | `code-and-art-v1` | Source code and original visuals from one revision | 1–180 |
 | `art-only-v1` | Original visuals | 1–180 |
+| [`code-tickets-pilot-v1`](QA_PILOT.md) | Studio-owned code and redacted tickets from one approved snapshot | 30 |
 | `code-only-v1` | Source code | 1–180 |
 | `one-move-eval-v1` | Code, art, layout and trace from one revision | 90 |
 
-All [profiles](../data/offers/) limit use to evaluation by the named recipient. The new profiles are provisional. the buyer has supplied no verified requirements or price band here. The studio profile excludes catalog and template inventory. For a brief limited to matching source and visuals, use `--profile code-and-art-v1` for both `scout` and `channels`. Keep work for a client separate from material the seller controls. Training, onward access, resale and third-party rights are outside these profiles.
+All [profiles](../data/offers/) limit use to evaluation by the named recipient. The new profiles are provisional. The buyer has supplied no verified requirements or price band here. The studio profile excludes catalog and template inventory. For a brief limited to matching source and visuals, use `--profile code-and-art-v1` for both `scout` and `channels`. Keep work for a client separate from material the seller controls. Training, onward access, resale and third-party rights are outside these profiles.
 
 | Route IDs | What a human must establish |
 | --- | --- |

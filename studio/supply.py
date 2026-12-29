@@ -207,7 +207,7 @@ def score(r, *, profile=None):
     route=deals.route(r)
     slots=tuple(k for k in SLOTS if k in brief["required_kinds"])
     values={k:POINTS[r[k]] for k in slots}
-    if brief["id"]==offers.STUDIO_SCOPE:
+    if brief["id"] in offers.STUDIO_PROFILES:
         values['reviewed studio fit']=offers.fit_points(r,profile)
     if route['status']=='unverified':
         values['cited route']=10

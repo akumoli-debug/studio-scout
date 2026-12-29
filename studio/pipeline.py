@@ -28,7 +28,7 @@ def _next(row,offer):
     else:
         checks=[('game',bool(row.get('game')),'Identify a title controlled by this studio.'),
                 ('legal_entity',bool(row.get('legal_entity')),'Confirm the contracting entity for this title.'),
-                ('profile_fit_ref',offer!=offers.STUDIO_SCOPE or offers.reviewed_ref(row.get('profile_fit_ref')),
+                ('profile_fit_ref',offer not in offers.STUDIO_PROFILES or offers.reviewed_ref(row.get('profile_fit_ref')),
                  'Review staffing, shipped revenue title and control of studio records.'),
                 ('source_contact',routing['status']!='hold',routing['reason']),
                 ('contact_reviewed',row.get('contact_reviewed') is True,'Review the business route and contact basis.'),

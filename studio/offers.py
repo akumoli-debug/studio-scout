@@ -7,7 +7,9 @@ import re
 ROOT = Path(__file__).resolve().parents[1] / "data" / "offers"
 LEGACY = "one-move-eval-v1"
 STUDIO_SCOPE = "studio-scope-v1"
-IDS = (LEGACY, STUDIO_SCOPE, "code-and-art-v1", "art-only-v1", "code-only-v1")
+PILOT = "code-tickets-pilot-v1"
+STUDIO_PROFILES = (STUDIO_SCOPE, PILOT)
+IDS = (LEGACY, *STUDIO_PROFILES, "code-and-art-v1", "art-only-v1", "code-only-v1")
 LABELS = {"code": "source code", "art": "original artwork", "layout": "level layout",
           "trace": "input and output trace", "chat": "redacted chat", "tickets": "redacted tickets",
           "drives": "redacted shared drive records"}
@@ -39,6 +41,9 @@ def load(profile=None):
             or type(brief["provisional"]) is not bool
             or not isinstance(brief["phrase"], str) or not brief["phrase"].strip()):
         raise ValueError(f"{path.name} must define a complete, limited recipient-only evaluation profile.")
+    if key == PILOT and (brief["required_kinds"] != ["code", "tickets"]
+                         or (brief["min_days"], brief["max_days"]) != (30, 30)):
+        raise ValueError("The pilot requires exactly code and tickets for a 30-day evaluation.")
     return brief
 
 
@@ -47,12 +52,17 @@ def reviewed_ref(value):
             and value.casefold() not in {"unknown", "pending", "replace", "todo", "placeholder", "none", "null"})
 
 
+def ownership(profile):
+    return ("owns_tickets", "owns_code") if profile == PILOT else (
+        "owns_chat", "owns_tickets", "owns_code", "owns_drives")
+
+
 def exclusion(row, profile=None):
     """Only observed exclusions apply. Unknown facts still need human confirmation."""
     key = LEGACY if profile is None else profile
     if key not in IDS:
         raise ValueError("Check the offer profile before screening candidates.")
-    if key != STUDIO_SCOPE:
+    if key not in STUDIO_PROFILES:
         return ""
     labels = [str(row.get(k,"")).casefold().replace("_"," ").replace("-"," ").strip()
               for k in ("route","channel","source","kind","bucket","source_bucket","signal","exclusion")]
@@ -67,14 +77,14 @@ def exclusion(row, profile=None):
             return "Excluded material under the studio records brief."
         if ((type(fit.get("team_size")) is int and not 10 <= fit["team_size"] <= 500)
                 or any(fit.get(k) is False for k in ("stable_team","shipped_revenue_title",
-                                                      "owns_chat","owns_tickets","owns_code","owns_drives"))):
+                                                      *ownership(key)))):
             return "Studio record requirements fail. Recheck team, release and control."
     return ""
 
 
 def fit_points(row, profile=None):
     """Bounded research credit for a documented studio fit. Unknowns earn zero."""
-    if profile != STUDIO_SCOPE or exclusion(row, profile) or not reviewed_ref(row.get("profile_fit_ref")):
+    if profile not in STUDIO_PROFILES or exclusion(row, profile) or not reviewed_ref(row.get("profile_fit_ref")):
         return 0
     fit = row.get("fit")
     if not isinstance(fit,dict):
@@ -82,4 +92,4 @@ def fit_points(row, profile=None):
     team = fit.get("team_size")
     return (5 * int(type(team) is int and 10 <= team <= 500)
             + 5 * sum(fit.get(k) is True for k in ("stable_team","shipped_revenue_title"))
-            + 2 * sum(fit.get(k) is True for k in ("owns_chat","owns_tickets","owns_code","owns_drives")))
+            + 2 * sum(fit.get(k) is True for k in ownership(profile)))

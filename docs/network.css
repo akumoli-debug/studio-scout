@@ -1,0 +1,102 @@
+/* Portfolio review uses the same case sheet as the deal rehearsal. */
+.phone-new { display:none; }
+.brief-list { padding-left:20px; margin:10px 0 18px; }
+.brief-list li+li { margin-top:8px; }
+.branch a { white-space:nowrap; }
+.partner-ask button { color:var(--green); margin-top:10px; gap:3px; }
+#partners-list { display:flex; flex-direction:column; background:#192f4b; }
+#network-sheet { background:var(--paper); color:var(--body); min-width:0; padding:28px 36px; }
+#network-sheet:focus { outline:none; }
+#network-sheet h1 { font:600 36px/1.15 Georgia,serif; width:100%; color:var(--ink); letter-spacing:-1px; margin:5px 0; }
+#network-sheet h2 { font-size:19px; color:var(--ink); letter-spacing:-.4px; margin:18px 0 6px; }
+#network-sheet a, #workspace .result a { color:#125d65; text-underline-offset:3px; font-size:14px; }
+.net-title .label,.net-legend { color:var(--brick); }
+.net-title { border-bottom:1px solid var(--rule); padding-bottom:15px; margin-bottom:16px; }
+.unverified { color:var(--muted); font-size:14px; display:inline-block; margin-top:3px; }
+#sources .score-label { color:var(--muted); text-decoration:none; }
+.network-top { padding:23px 20px 16px; background:#142943; }
+.network-top p { color:#cfdaeb; font-size:14px; margin-top:6px; }
+.network-top strong,.network-top button { color:var(--gold); }
+.network-top button { font-size:13px; text-decoration:underline; text-underline-offset:3px; }
+.net-legend { padding:13px 20px 9px; display:flex; justify-content:space-between; color:#bfcfe6; font:600 11px/1.3 var(--mono); letter-spacing:1px; text-transform:uppercase; }
+.net-item { display:flex; justify-content:space-between; width:100%; gap:6px; border-top:1px solid #344967; padding:10px 20px; text-align:left; color:#fff9e7; font-size:15px; }
+.net-item small { display:block; color:#bacade; margin-top:4px; font-size:13px; font-weight:400; }
+.net-item b { font:600 13px var(--mono); color:#bdd9ef; text-align:right; }
+.net-item:hover { background:#294460; }
+.net-item[aria-pressed=true] { background:var(--gold); color:var(--night); }
+.net-item[aria-pressed=true] :is(b,small) { color:#26394d; }
+.net-item:focus-visible { outline-offset:-3px; }
+.studio-item { padding-block:11px; }
+.studio-item b { font:500 13px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; white-space:nowrap; }
+.menu-picks + .menu-picks { margin-bottom:10px; }
+#network-reset { padding:15px; border-top:1px solid #425976; color:var(--gold); margin-top:auto; }
+#network-reset:disabled { color:#b2c2d7; }
+.section-pair { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+.section-pair button { color:var(--green); font-size:13px; gap:5px; }
+.branches { padding-left:12px; margin:6px 0 0 4px; }
+.branch { position:relative; padding:0 0 13px 12px; }
+.branch:last-child { padding-bottom:0; }
+.branch::before { position:absolute; content:""; top:12px; left:-12px; width:16px; height:1px; background:#587a81; }
+.branch::after { position:absolute; content:""; left:-13px; top:0; height:100%; width:2px; background:#587a81; }
+.branch:last-child::after { height:13px; }
+.branch-title { display:flex; align-items:center; gap:10px; justify-content:space-between; }
+.branch-title span { color:var(--muted); font:700 12px var(--mono); letter-spacing:.6px; text-transform:uppercase; }
+.branch-title .new { color:var(--green); }
+.branch-title button { color:var(--green); text-align:left; font-size:16px; gap:3px; min-height:24px; }
+#network-sheet button:hover,.network-top button:hover,#network-reset:enabled:hover { text-decoration:underline; text-underline-offset:3px; }
+.branch p { margin-top:3px; font-size:15px; }
+.partner-ask p { font-size:15px; margin-top:7px; }
+.partner-ask .label { color:var(--brick); }
+.net-actions { display:flex; align-items:center; justify-content:space-between; gap:14px; border-top:1px solid var(--rule); padding-top:16px; margin-top:19px; }
+.net-actions p { color:var(--muted); font-size:14px; }
+.net-actions button { flex-shrink:0; color:var(--ink); border:1px solid #617080; padding:11px 14px; }
+.intro-list { display:flex; gap:9px; flex-wrap:wrap; margin:13px 0; }
+.intro-list button { padding:10px 12px; border:1px solid var(--green); color:var(--green); gap:4px; }
+.mobile-pick { display:none; }
+@media(max-width:1050px) {
+  #network-sheet { padding:24px; }
+  .net-item,.network-top,.net-legend { padding-inline:15px; }
+  .network-top h2 { font-size:17px; }
+}
+@media(max-width:850px) {
+  #partners-list { display:grid; grid-template-columns:1fr auto; }
+  .network-top { grid-column:1/-1; padding:14px 16px; }
+  .mobile-pick { display:flex; }
+  .mobile-pick button { padding:10px 13px; font-size:14px; }
+  .mobile-pick button[aria-pressed=true] { color:var(--gold); box-shadow:inset 0 -3px var(--gold); }
+  #network-reset { grid-area:2/2; padding:10px; margin:0; border:0; font-size:13px; }
+  .menu-picks { display:none; }
+  .menu-picks.picked { display:grid; grid-template-columns:1fr 1fr; grid-column:1/-1; margin:0; }
+  .net-legend,.net-item small { display:none; }
+  .net-item { padding:10px 12px; font-size:14px; border-right:1px solid #344967; }
+  .modes { gap:14px; }
+  .modes a { white-space:nowrap; }
+  .bar { column-gap:12px; }
+  .brand { font-size:19px; }
+}
+@media(max-width:745px) {
+  .bar { flex-wrap:wrap; padding-top:9px; row-gap:0; }
+  .modes { order:3; width:100%; padding:0; gap:0; }
+  .modes a { flex:1; text-align:center; padding:10px 0; }
+  .brand { margin-right:auto; }
+}
+@media(max-width:600px) {
+  #network-sheet { padding:18px; font-size:15px; }
+  .net-item { display:block; padding:9px 12px; }
+  .net-item b { display:block; margin-top:2px; text-align:left; font-size:12px; }
+  .phone-new { display:inline; }
+  .net-item:last-child:nth-child(even) { grid-column:1/-1; }
+  #network-sheet h1 { font-size:29px; }
+  #network-sheet h2 { font-size:17px; }
+  .net-title .label { font-size:11px; }
+  .net-actions { flex-wrap:wrap; }
+  .net-actions button { width:100%; }
+  .net-title { margin-bottom:12px; padding-bottom:12px; }
+
+  #network .section-pair button { text-align:right; flex-shrink:0; }
+  .partner-ask { padding:13px; }
+  .intro-list button { width:100%; justify-content:space-between; text-align:left; }
+  .modes a { font-size:13px; }
+  #sources .score-label { max-width:85px; }
+  .menu-picks.picked .net-item:not(.studio-item) b { font-weight:500; }
+}

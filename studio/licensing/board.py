@@ -65,7 +65,7 @@ def build():
                           direct_access=direct["approach"]["access_check"],
                           alternate_verification=path.get("verification", verification))
             record.update(score=direct["targeting"]["priority"], factors=row["research_factors"],
-                          trigger=trigger, verification=verification, timing_source=row["urls"][index],
+                          trigger=path.get("trigger", trigger), verification=verification, timing_source=row["urls"][index],
                           direct_role=direct["targeting"]["research_role"],
                           direct=direct["approach"]["opening"], role=other["targeting"]["research_role"],
                           alternative=other["approach"]["opening"], priority=other["targeting"]["priority"])

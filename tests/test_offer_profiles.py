@@ -25,7 +25,7 @@ def prospect(tier="C",profile=offers.STUDIO_SCOPE):
     page = "https://juniper.example.org/business"
     row = dict(id="org-12",studio="Juniper Test",game="River",domain="juniper.example.org",
                legal_entity="Juniper Test Ltd",recipient_ref="route-12",offer=profile,
-               buyer_scope=scope(90 if profile==offers.LEGACY else 180),profile_fit_ref="review-12",
+               buyer_scope=scope(min(180,offers.load(profile)["max_days"])),profile_fit_ref="review-12",
                reviewed_on=DAY.isoformat(),sources_permitted=True,contact_reviewed=True,
                identity_verified=True,do_not_contact=False,suppressed=False,published_business_route=True,
                source_contact=page,contact="licensing@juniper.example.org",sources=[dict(label="Studio page",url=page)],
@@ -42,6 +42,9 @@ def operator_manifest(row):
              privacy_review=dict(approved=True,redaction_ref="redaction-2",lawful_basis_ref="lawful-2"))
     m["files"]=[dict(m["files"][0],kind=k,id="fixture-"+k,sha256="a"*64)
                 for k in offers.load(row["offer"])["required_kinds"]]
+    if row["offer"] == offers.PILOT:
+        m.update(offer=offers.PILOT, pilot_review=dict(studio_owned=True, attachment_free=True,
+                 single_snapshot=True, linked_fixes=40, review_ref="pilot-1", quote_ref="quote-1"))
     return m
 
 

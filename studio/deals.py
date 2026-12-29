@@ -175,10 +175,11 @@ def source(studios: list[dict], weights: dict | None = None, *, profile=None) ->
             record["profile_exclusion"] = excluded
             if excluded:
                 record.update(priority_score=0, rationale=excluded)
-            elif brief["id"] == offers.STUDIO_SCOPE:
+            elif brief["id"] in offers.STUDIO_PROFILES:
                 record["fit_points"] = offers.fit_points(row, profile)
-                record["priority_score"] = round(score * .77 + record["fit_points"], 2)
-                record["rationale"] += f" Reviewed studio fit contributes {record['fit_points']} of 23 points."
+                fit_limit = 15 + 2 * len(offers.ownership(profile))
+                record["priority_score"] = round(score * ((100-fit_limit)/100) + record["fit_points"], 2)
+                record["rationale"] += f" Reviewed studio fit contributes {record['fit_points']} of {fit_limit} points."
         groups[find(key)].append(record)
     results = []
     for rows in groups.values():
@@ -255,13 +256,14 @@ def buyer_scope_valid(scope, use, *, limited=False, profile=None):
             or type(scope["duration_days"]) is not int or scope["duration_days"] <= 0):
         return False
     brief = offers.load(profile)
-    return (scope["access"] == brief["access"] and use in brief["allowed_uses"]
+    return ((brief["id"] != offers.PILOT or scope["buyer_role"] == "direct_licensee")
+            and scope["access"] == brief["access"] and use in brief["allowed_uses"]
             and brief["min_days"] <= scope["duration_days"] <= brief["max_days"])
 
 
 def matches_buyer(row, manifest, use, *, profile=None):
     scope = row.get("buyer_scope")
-    if manifest.get("simulation") is True and scope is None:
+    if manifest.get("simulation") is True and scope is None and profile != offers.PILOT:
         # Keep the generic, explicitly synthetic rights drill. A named profile
         # always constrains the use, including when rehearsed with test data.
         return (manifest.get("recipient") == _DEMO_RECIPIENT
@@ -289,9 +291,19 @@ def rights(row: dict, manifest: dict | None = None, use="evaluation", *, as_of=N
             or "offer" in m and m["offer"] != brief["id"],
             "Offer mismatch.", "Which brief covers the package?")
     missing(bool(offers.exclusion(row,profile)), "Excluded for this offer.", "Which product is in scope?")
-    if brief["id"] == offers.STUDIO_SCOPE and m.get("simulation") is not True:
+    if brief["id"] in offers.STUDIO_PROFILES and m.get("simulation") is not True:
         missing(not offers.reviewed_ref(row.get("profile_fit_ref")), "Missing reviewed studio fit.",
                 "Which review confirms the studio controls the required records?")
+    if brief["id"] == offers.PILOT:
+        pilot = m.get("pilot_review")
+        missing(m.get("offer") != offers.PILOT or not isinstance(pilot, dict)
+                or set(pilot) != {"linked_fixes", "studio_owned", "attachment_free", "single_snapshot", "review_ref", "quote_ref"}
+                or type(pilot.get("linked_fixes")) is not int or pilot["linked_fixes"] <= 0
+                or any(pilot.get(field) is not True for field in ("studio_owned", "attachment_free", "single_snapshot"))
+                or not offers.reviewed_ref(pilot.get("review_ref")) or not offers.reviewed_ref(pilot.get("quote_ref"))
+                or pilot["review_ref"] == pilot["quote_ref"] or bool(m.get("attachments")),
+                "Missing or inconsistent pilot review.",
+                "Which review covers the licensed count, studio ownership and attachment-free snapshot?")
     if brief["privacy_required"] and m.get("simulation") is not True:
         privacy = m.get("privacy_review")
         missing(not isinstance(privacy, dict) or privacy.get("approved") is not True
@@ -339,6 +351,9 @@ def rights(row: dict, manifest: dict | None = None, use="evaluation", *, as_of=N
             continue
         kind = f["kind"]
         label = _LABEL.get(kind, "unlisted material")
+        if brief["id"] == offers.PILOT:
+            missing(bool(f.get("attachments")) or f.get("uses") != ["evaluation"],
+                    "Pilot contains attachments or another use.", "Can you isolate one evaluation-only snapshot?")
         missing(kind not in required, "Unexpected file kind.", "Can you exclude material outside the buyer brief?")
         if m.get("simulation") is not True:
             missing(not isinstance(f.get("sha256"), str) or not re.fullmatch("[0-9a-f]{64}", f["sha256"]),

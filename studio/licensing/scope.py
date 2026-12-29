@@ -1,10 +1,10 @@
 """Read-only review of independently confirmed, anonymous studio metadata."""
-from .. import clock
+from .. import clock, offers
 from collections import Counter
 from datetime import date
 import re
 
-CAMPAIGN = "studio-scope-v1"
+CAMPAIGN = offers.STUDIO_SCOPE
 REQUIRED = ("stable_team", "shipped_revenue_title", "owns_chat", "owns_tickets", "owns_code", "owns_drives")
 EXCLUSIONS = ("asset_store_or_template", "other_studio_footage", "crypto_or_token")
 COUNTS = ("internal_issues", "linked_build_code_qa", "original_art", "synchronized_inputs")
@@ -38,9 +38,10 @@ def _count(value):
     return value
 
 
-def _fit(fit):
+def _fit(fit, campaign=CAMPAIGN):
     _fields(fit, ("team_size", *REQUIRED, *EXCLUSIONS))
-    unknown = sorted(k for k, value in fit.items() if value is None)
+    required = ("stable_team", "shipped_revenue_title", *offers.ownership(campaign))
+    unknown = sorted(k for k in ("team_size", *required, *EXCLUSIONS) if fit[k] is None)
     failed = []
     if fit["team_size"] is not None and not 10 <= _count(fit["team_size"]) <= 500:
         failed.append("outside_size_band")
@@ -50,7 +51,7 @@ def _fit(fit):
             continue
         if type(value) is not bool:
             raise ValueError("Use reviewed booleans or null for unresolved criteria.")
-        if value != (key in REQUIRED):
+        if key in (*required, *EXCLUSIONS) and value != (key in required):
             failed.append(key)
     return failed, unknown
 
@@ -116,7 +117,7 @@ def _events(events, as_of, receipts):
 def _review(snapshot):
     """Summarize one authorized snapshot. No side effects, action permissions or learning writes."""
     _fields(snapshot, ("namespace", "campaign", "as_of", "records"))
-    if (snapshot["namespace"] != "operator" or snapshot["campaign"] != CAMPAIGN
+    if (snapshot["namespace"] != "operator" or snapshot["campaign"] not in offers.STUDIO_PROFILES
             or not isinstance(snapshot["records"], list)):
         raise ValueError("Use separate, authorized studio scoping records for this campaign.")
     as_of = _day(snapshot["as_of"])
@@ -134,7 +135,7 @@ def _review(snapshot):
         _reference(group, "org")
         _reference(row["title_ref"], "title")
         _reference(row["review_ref"], "review")
-        issues, gaps = _fit(row["fit"])
+        issues, gaps = _fit(row["fit"], snapshot["campaign"])
         coverage = _coverage(row["coverage"], as_of)
         _fields(row["costs_usd_cents"], COSTS)
         _count(row["review_minutes"])
@@ -150,6 +151,9 @@ def _review(snapshot):
         receipts.add(row["review_ref"])
         events = row["events"]
         _events(events, as_of, receipts)
+        if (snapshot["campaign"] == offers.PILOT and "scope_confirmed" in events
+                and not coverage["counts"]["linked_build_code_qa"]):
+            raise ValueError("A confirmed pilot scope requires reviewed linked fixes.")
         if set(events).difference(EARLY) and (issues or gaps):
             raise ValueError("Resolve studio eligibility before recording milestones for this campaign.")
         status = "held" if issues else "unknown" if gaps else "ready_for_scope_review"
@@ -169,7 +173,7 @@ def _review(snapshot):
         cards.append(dict(group=group, title_ref=row["title_ref"], status=status, failed=issues,
                           unknown=gaps, coverage=coverage, observed_stages=[s for s in STAGES if s in events]))
     accepted = totals["accepted_delivery"]
-    return dict(namespace="operator", campaign=CAMPAIGN, as_of=as_of.isoformat(), totals=totals,
+    return dict(namespace="operator", campaign=snapshot["campaign"], as_of=as_of.isoformat(), totals=totals,
                 duplicates=len(snapshot["records"])-len(seen), studios=sorted(cards, key=lambda c:c["group"]),
                 unresolved=dict(unresolved), failed=dict(failed), awaiting_stage=dict(pending),
                 review_minutes=minutes, reviewer_hours=_ratio(minutes, 60),
@@ -179,9 +183,11 @@ def _review(snapshot):
                 human_review_only=True, sending_enabled=False, clearance_granted=False, automatic_activation=False)
 
 
-def review(snapshot, *, strict=False):
+def review(snapshot, *, strict=False, campaign=CAMPAIGN):
     """Report usable rows and named exclusions. Downstream authorization requires strict mode."""
     _fields(snapshot, ("namespace", "campaign", "as_of", "records"))
+    if snapshot["campaign"] != campaign:
+        raise ValueError("Use the studio register for the selected offer.")
     if not isinstance(snapshot["records"], list):
         raise ValueError("Expected a list of scoping records.")
     _review(dict(snapshot,records=[]))

@@ -10,11 +10,14 @@ from ..agents import referrals
 PROFILE = offers.STUDIO_SCOPE
 
 
+def research_queue(records, ledger=None):
+    suppression.reconcile()
+    return pipeline.scout(referrals.prepare(records, ledger), profile=PROFILE)
+
+
 def generate(records, ledger=None):
     """Use the shared scout and channel gates. Never emit case, contact or approval data."""
-    suppression.reconcile()
-    prepared = referrals.prepare(records, ledger)
-    queue = pipeline.scout(prepared, profile=PROFILE)
+    queue = research_queue(records, ledger)
     plan = channels.plan(queue, PROFILE)
     rows = []
     for row, decision in zip(queue, plan["rows"], strict=True):
@@ -55,14 +58,15 @@ def generate(records, ledger=None):
                 human_review_only=True, automatic_activation=False, purchase_enabled=False)
 
 
-def experiment(records):
+def experiment(records, ledger=None):
     """Measure dependence on public credits. No synthetic responses or license outcomes."""
-    baseline = generate(records)
-    no_links = generate([dict(p, links=[]) for p in records])
+    baseline = generate(records, ledger)
+    no_links = generate([dict(p, links=[]) for p in records], ledger)
     sensitivity = []
     for partner in baseline["partners"]:
         name = partner["partner"]
-        loss = generate(records, {"declined_partners": [name]})
+        prior = ledger or {}
+        loss = generate(records, dict(prior, declined_partners=[*prior.get("declined_partners", []), name]))
         fallback = [r["studio"] for r in loss["studios"] if r["studio"] in partner["studios"]
                     and not r["hold"] and not r["routes"]]
         sensitivity.append(dict(partner=name, remaining=loss["summary"]["with_partner"],
@@ -74,14 +78,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--input", required=True, type=Path, help="Reviewed facts and credits only")
     parser.add_argument("--out", required=True, type=Path, help="A new local directory")
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--ledger", type=Path, help="Private exclusions. Never publish a ledger or its output.")
-    mode.add_argument("--experiment", action="store_true", help="Replay with credits removed and partners unavailable")
+    parser.add_argument("--ledger", type=Path, help="Private exclusions. Never publish a ledger or its output.")
+    parser.add_argument("--experiment", action="store_true", help="Replay with credits removed and partners unavailable")
     args = parser.parse_args()
     inputs = review.read(args.input)
-    data = experiment(inputs) if args.experiment else generate(inputs, review.read(args.ledger) if args.ledger else None)
+    ledger = review.read(args.ledger) if args.ledger else None
+    data = (experiment if args.experiment else generate)(inputs, ledger)
     args.out.mkdir(mode=0o700, parents=True, exist_ok=False)
     review.write(args.out/"network.json", data)
+    queue = research_queue(inputs, ledger)
+    # Excluded rows have no place in the operator handoff. Reconcile again on case creation.
+    available = {r["domain"] for r in data["studios"] if not r["hold"]}
+    review.write(args.out/"queue.json", [r for r in queue if not r.get("hold") and r["domain"] in available])
     print(json.dumps(data["summary"], indent=2))
 
 

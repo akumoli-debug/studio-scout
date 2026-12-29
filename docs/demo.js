@@ -64,7 +64,7 @@ const packs = {
   full: { label: "Archive license", term: 180, examples: 420, kinds: ["code", "art", "tickets", "chat", "drives"],
           description: "420 linked fixes with cleared art, redacted chat and drive records." },
   pilot: { label: "Paid pilot", term: 30, examples: 40, kinds: ["code", "tickets"],
-           description: "40 fixes with studio code and redacted tickets only. No images or attachments." }
+           description: "40 fixes in one snapshot of studio code and redacted tickets. No images or attachments." }
 };
 
 // These digests match the five inert text fixtures in tests/test_flow_cli.py.
@@ -293,6 +293,7 @@ function finished() {
     <div class="result">
       <strong>What the ${routeName()} changed</strong>
       <p>${lead.outcome}</p>
+      ${state.scope === "pilot" ? '<p>This pilot excludes artwork. A buyer who needs the full archive still has an open requirement. <a target="_blank" rel="noopener" href="https://github.com/akumoli-debug/studio-scout/blob/main/acquisition_flow/QA_PILOT.md">See the Python pilot checks ↗</a></p>' : ""}
       ${button("learning", "What changes on the next search? " + icon("chevron"), "quiet learn")}
       <p>Would this still count if the studio sent a different source file?</p>
     </div>

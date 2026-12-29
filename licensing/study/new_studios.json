@@ -1,0 +1,235 @@
+[
+  {
+    "studio": "Eremite Games",
+    "title": "Against the Storm",
+    "domain": "eremitegames.com",
+    "facts": [
+      {
+        "kind": "release",
+        "detail": "Hooded Horse dates the full release to December 8, 2023.",
+        "url": "https://www.hoodedhorse.com/games/against-the-storm"
+      },
+      {
+        "kind": "sales",
+        "detail": "An August 2026 developer diary on Steam reports two million copies sold.",
+        "url": "https://store.steampowered.com/news/posts/?enddate=1786539667&feed=steam_community_announcements"
+      },
+      {
+        "kind": "staffing",
+        "detail": "Eremite describes itself as a team of six on its studio homepage.",
+        "url": "https://eremitegames.com/",
+        "count": 6
+      },
+      {
+        "kind": "qa",
+        "detail": "The Experimental Branch enables extra logs and assertions and keeps separate saves from the main game.",
+        "url": "https://eremitegames.com/ats-experimental-branch/"
+      },
+      {
+        "kind": "art",
+        "detail": "Update 1.7 changed scaffold animations to follow irregular building footprints.",
+        "url": "https://eremitegames.com/quality-of-life-update-1-7/"
+      },
+      {
+        "kind": "port",
+        "detail": "At announcement, the console build was at 1.5.5 and PC was at 1.7.6. The controller interface required a redesign.",
+        "url": "https://eremitegames.com/ats-console-announcement/"
+      }
+    ],
+    "links": [
+      {
+        "partner": "Hooded Horse",
+        "kind": "publisher",
+        "detail": "Eremite announced Hooded Horse as its publishing partner for Against the Storm.",
+        "url": "https://eremitegames.com/eremite-games-hooded-horse/"
+      },
+      {
+        "partner": "QLOC",
+        "kind": "port",
+        "detail": "Eremite credits QLOC with adapting Against the Storm for consoles and redesigning controls.",
+        "url": "https://eremitegames.com/ats-console-announcement/"
+      }
+    ]
+  },
+  {
+    "studio": "Mohawk Games",
+    "title": "Old World",
+    "domain": "mohawkgames.com",
+    "facts": [
+      {
+        "kind": "release",
+        "detail": "Mohawk announced the July 1, 2021 launch of Old World on the Epic Games Store.",
+        "url": "https://mohawkgames.com/2021/07/01/old-world-releases-today/"
+      },
+      {
+        "kind": "sales",
+        "detail": "The publisher links to paid editions on Steam, GOG and Epic. Unit sales are undisclosed on this page.",
+        "url": "https://hoodedhorse.com/games/old-world"
+      },
+      {
+        "kind": "staffing",
+        "detail": "Mohawk lists eight team profiles, including art and programming. The page gives no company-wide employee count.",
+        "url": "https://mohawkgames.com/team/"
+      },
+      {
+        "kind": "replay",
+        "detail": "Update 100 addressed lost replay data in cloud games, unit animation errors and duplicate text in team replays.",
+        "url": "https://mohawkgames.com/2022/11/10/old-world-update-100/"
+      },
+      {
+        "kind": "tools",
+        "detail": "The November 2022 update also fixed a Map Editor save bug.",
+        "url": "https://mohawkgames.com/2022/11/10/old-world-update-100/"
+      }
+    ],
+    "links": [
+      {
+        "partner": "Hooded Horse",
+        "kind": "publisher",
+        "detail": "Hooded Horse identifies itself as publisher of Old World and lists the May 2022 release.",
+        "url": "https://hoodedhorse.com/games/old-world"
+      }
+    ]
+  },
+  {
+    "studio": "Unfrozen",
+    "title": "Heroes of Might & Magic: Olden Era",
+    "domain": "unfrozen.studio",
+    "facts": [
+      {
+        "kind": "release",
+        "detail": "The title entered early access on April 30, 2026.",
+        "url": "https://unfrozen.studio/press-kit/"
+      },
+      {
+        "kind": "sales",
+        "detail": "Unfrozen reports over a million copies of Olden Era sold on Steam.",
+        "url": "https://unfrozen.studio/about/"
+      },
+      {
+        "kind": "staffing",
+        "detail": "Unfrozen reports 50+ team members without a breakdown of employees and contractors.",
+        "url": "https://unfrozen.studio/about/"
+      },
+      {
+        "kind": "tools",
+        "detail": "The studio lists custom map tools and a pre-release map editor for players.",
+        "url": "https://unfrozen.studio/press-kit/"
+      },
+      {
+        "kind": "patch",
+        "detail": "The October 29, 2026 update fixed map and battle animation speed settings resetting on match restart.",
+        "url": "https://unfrozen.studio/news/new-damage-formula-updated-matchmaking-smarter-ai-enemies-new-creatures/"
+      }
+    ],
+    "links": [
+      {
+        "partner": "Hooded Horse",
+        "kind": "publisher",
+        "detail": "The developer lists Hooded Horse and Ubisoft as co-publishers of Olden Era.",
+        "url": "https://unfrozen.studio/press-kit/"
+      },
+      {
+        "partner": "Ubisoft",
+        "kind": "publisher",
+        "detail": "Unfrozen names Ubisoft alongside Hooded Horse on the Olden Era press sheet.",
+        "url": "https://unfrozen.studio/press-kit/"
+      },
+      {
+        "partner": "QLOC",
+        "kind": "qa",
+        "detail": "QLOC lists QA and localization work on Olden Era for Hooded Horse and Ubisoft.",
+        "url": "https://q-loc.com/projects/"
+      }
+    ]
+  },
+  {
+    "studio": "Sandfall Interactive",
+    "title": "Clair Obscur: Expedition 33",
+    "domain": "sandfall.co",
+    "facts": [
+      {
+        "kind": "release",
+        "detail": "Sandfall reports that Clair Obscur: Expedition 33 launched in April 2025.",
+        "url": "https://www.expedition33.com/post/thank-you-from-sandfall-interactive"
+      },
+      {
+        "kind": "sales",
+        "detail": "The official first-anniversary update reports eight million copies sold.",
+        "url": "https://www.expedition33.com/post/1st-anniversary-of-clair-obscur-expedition-33"
+      },
+      {
+        "kind": "staffing",
+        "detail": "The production roster includes a QA coordinator, environment artists and gameplay programmers. It does not state total employment.",
+        "url": "https://www.sandfall.co/team"
+      },
+      {
+        "kind": "qa",
+        "detail": "QA observed displaced character models when Photo Mode opened after characters had spent time off screen.",
+        "url": "https://www.expedition33.com/post/expedition-33-dev-blog-photo-mode"
+      },
+      {
+        "kind": "patch",
+        "detail": "Patch 1.3.0 removed placeholder textures near Chromatic Boucheclier and its battle arena.",
+        "url": "https://www.expedition33.com/post/patch-1-3-0-is-now-live"
+      },
+      {
+        "kind": "tickets",
+        "detail": "The patch notes direct players to a Typeform bug form. The page does not identify an internal tracker.",
+        "url": "https://www.expedition33.com/post/patch-1-3-0-is-now-live"
+      }
+    ],
+    "links": [
+      {
+        "partner": "Kepler Interactive",
+        "kind": "publisher",
+        "detail": "Sandfall names Kepler Interactive as publisher of its debut game, Expedition 33.",
+        "url": "https://www.sandfall.co/"
+      },
+      {
+        "partner": "QLOC",
+        "kind": "qa",
+        "detail": "QLOC lists Expedition 33 as a quality assurance project for Sandfall.",
+        "url": "https://q-loc.com/projects/"
+      }
+    ]
+  },
+  {
+    "studio": "Mega Crit",
+    "title": "Slay the Spire 2",
+    "domain": "megacrit.com",
+    "facts": [
+      {
+        "kind": "release",
+        "detail": "Steam lists Mega Crit as developer and publisher, with a March 5, 2026 early access launch.",
+        "url": "https://store.steampowered.com/app/2868840/Slay_the_Spire_2/"
+      },
+      {
+        "kind": "sales",
+        "detail": "The March 2026 studio newsletter reports three million units sold in the first week.",
+        "url": "https://www.megacrit.com/news/2026-3-13-neowsletter-issue-20/"
+      },
+      {
+        "kind": "staffing",
+        "detail": "The public roster includes programmers and an art director. It does not specify employment status.",
+        "url": "https://www.megacrit.com/about/"
+      },
+      {
+        "kind": "qa",
+        "detail": "Mega Crit tests changes on an opt-in beta branch that gets more frequent patches than the main release.",
+        "url": "https://www.megacrit.com/news/2026-4-17-neowsletter-issue-21/"
+      },
+      {
+        "kind": "art",
+        "detail": "The June 2026 update added a Bestiary that displays enemy moves and animations.",
+        "url": "https://www.megacrit.com/news/2026-6-19-neowsletter-issue-23/"
+      },
+      {
+        "kind": "tools",
+        "detail": "The studio describes an integrated mod loader from launch and later Steam Workshop support.",
+        "url": "https://www.megacrit.com/news/2026-6-19-neowsletter-issue-23/"
+      }
+    ],
+    "links": []
+  }
+]
