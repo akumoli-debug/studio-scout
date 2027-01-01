@@ -100,3 +100,14 @@
   #sources .score-label { max-width:85px; }
   .menu-picks.picked .net-item:not(.studio-item) b { font-weight:500; }
 }
+
+@media(max-width:900px) {
+  .bar { flex-wrap:wrap; padding-top:9px; row-gap:0; }
+  .brand { margin-right:auto; }
+  .modes { order:3; width:100%; padding:0; gap:0; justify-content:space-between; }
+  .modes a { flex:0 1 auto; text-align:center; padding:10px 0; }
+}
+@media(max-width:380px) {
+  .modes a { font-size:12px; }
+  .modes a span { display:none; }
+}

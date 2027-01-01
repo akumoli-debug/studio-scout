@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agent room · Offer review · Studio Scout</title>
+<style>
+:root {
+  --night:#101d32; --ink:#172b43; --muted:#516278; --paper:#fffdf6; --cream:#f9f3e3;
+  --line:#d9d8cc; --teal:#15635b; --gold:#ffcd71; --ochre:#865114;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--night); color-scheme:light;
+}
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; background:radial-gradient(#91abc31f 1px,transparent 1px) 0 0 / 14px 14px }
+main { margin:auto; width:min(1120px,94%); padding-bottom:30px }
+h1,h2,h3,p,ol,ul { margin:0 }
+h1,h2 { font:normal clamp(1.85rem,3.2vw,2.35rem)/1.14 Georgia,serif; letter-spacing:-.035em; margin:4px 0 9px }
+h2 { font-size:1.8rem }
+h3 { font-size:1.07rem; letter-spacing:-.02em }
+button,select { border:1px solid #abb3b2; background:var(--paper); color:inherit; border-radius:5px; padding:8px 12px;
+  cursor:pointer; font-family:inherit; font-size:.89rem; font-weight:600; line-height:1.35; min-height:42px }
+select { width:100%; min-width:0; text-overflow:ellipsis; padding-right:5px }
+button:hover:enabled,select:hover { border-color:var(--teal); color:var(--teal) }
+button:disabled { cursor:default; opacity:.42 }
+:focus-visible { outline:3px solid #348fcd; outline-offset:2px }
+[hidden] { display:none !important }
+.row { display:flex; gap:14px; align-items:center; justify-content:space-between }
+.label { font:700 .71rem/1.4 var(--mono); text-transform:uppercase; letter-spacing:.09em; color:var(--ochre) }
+header { color:#fff9e8; padding:21px 0 }
+.brand { font-size:1.26rem; font-weight:750; letter-spacing:-.04em }
+.brand span { border-left:1px solid #586578; padding-left:14px; font-weight:450; letter-spacing:-.02em }
+header .label { color:var(--gold) }
+section { background:var(--paper); border-radius:8px; overflow:hidden; box-shadow:0 5px 0 #081221; margin-bottom:20px }
+.intro { background:var(--cream); border-bottom:1px solid #cfcbbd; padding:23px 30px; gap:20px }
+.intro p { color:#415165; font-size:.94rem; max-width:72ch }
+.intro { align-items:flex-start }
+#answer { flex:1; min-width:0; align-self:center }
+#answer h1 { font-size:clamp(1.7rem,3vw,2.2rem); margin-bottom:12px }
+#answer strong { color:var(--ink) }
+#answer .note { margin-top:9px; font-size:.84rem }
+#picker { min-width:366px; width:40%; font-variant-numeric:tabular-nums }
+#phase { margin-bottom:10px }
+#links { display:flex; flex-wrap:wrap; gap:8px 18px; font-size:.86rem; margin-bottom:14px }
+#links a { color:#ffdc99; text-underline-offset:3px }
+#picker .label { margin-bottom:7px; display:block }
+#runs { display:grid; grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr)); gap:5px; align-items:center; font-size:.85rem }
+#runs .wave { text-align:center; font-size:.78rem; font-weight:650 }
+#runs button { width:100%; min-height:34px; text-align:center; font-weight:600; font-size:.85rem; padding:4px; font-variant-numeric:tabular-nums }
+#runs button[aria-pressed="true"] { color:white; background:var(--teal); border-color:var(--teal) }
+.body { padding:20px 30px }
+.note { color:var(--muted); font-size:.85rem }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:.92rem }
+th,td { border-bottom:1px solid var(--line); text-align:right; padding:10px 9px; vertical-align:middle }
+th:first-child { text-align:left; width:26% }
+th { font-weight:620 }
+thead th { color:var(--muted); font-size:.81rem; line-height:1.32 }
+tbody tr:last-child>* { border-bottom:0 }
+tr.selected { background:#e7f1ea; color:#104e47 }
+tr.control { background:#f6f4e9 }
+#score td:nth-child(2) { width:10%; font-weight:680 }
+#score .plot { width:22%; padding-inline:6px }
+.plot svg { display:block; width:100%; height:20px }
+#score td small { display:none }
+.mobile-only { display:none }
+#comparison { margin:17px 0 10px; border-left:3px solid var(--teal); padding:1px 0 1px 13px }
+#method { margin-top:14px; border-top:1px solid var(--line); padding-top:13px; font-size:.88rem }
+summary { cursor:pointer; color:var(--teal); font-weight:650 }
+#method ul { padding-left:21px; color:#415165 }
+#method li+li { margin-top:5px }
+caption { margin:13px 0 3px; text-align:left; color:var(--muted); font-size:.84rem }
+#guard { display:flex; gap:12px 28px; flex-wrap:wrap; color:var(--muted); margin:0 0 22px; font-size:.86rem }
+#guard strong { font:normal 1.5rem Georgia,serif; color:var(--ink); margin-right:6px }
+#guard span { display:flex; align-items:center }
+#switcher { width:min(47%,455px); flex:none; gap:7px; align-self:center }
+#switcher button { font-size:1.12rem; line-height:1 }
+#context { display:grid; grid-template-columns:1fr 1fr; gap:18px 30px; border-top:1px solid var(--line); padding-top:19px; overflow-wrap:anywhere }
+#context p { margin-top:5px; font-size:.94rem; white-space:pre-line }
+#context .label { color:var(--muted) }
+#context .wide { grid-column:1/-1 }
+#context .offers { background:#f3f2e9; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px; padding:15px 18px }
+.offers p { font-weight:630 }
+.offers .arrow { font-size:1.35rem; color:var(--teal) }
+#context .challenge { padding-left:15px; border-left:3px solid #cf8f2c }
+#context .challenge .label { color:var(--ochre) }
+#context .claim { background:#f2f6ef; padding:17px 19px; display:grid; gap:12px 20px; grid-template-columns:1.7fr 1fr 1fr }
+.tag { display:inline-block; border-radius:3px; padding:4px 7px; font-weight:670; color:var(--ochre); background:#ffedc6 }
+.tag.supported { color:var(--teal); background:#dbece3 }
+#disagreement { color:var(--ochre); font-size:.86rem }
+#caution { margin-top:17px }
+footer { text-align:center; color:#becbd8; font-size:.82rem }
+@media(max-width:820px) {
+  .intro { display:block }
+  #picker,#switcher { width:100%; min-width:0; margin-top:16px }
+  #runs { gap:6px }
+  #runs button { min-height:39px }
+  #runs button,#runs .wave { font-size:.77rem }
+  .intro,.body { padding:17px }
+  .plot { display:none }
+  #context .claim { grid-template-columns:1fr 1fr }
+  #context .claim div:first-child { grid-column:1/-1 }
+}
+@media(max-width:600px) {
+  main { width:96% }
+  header { padding:14px 3px }
+  .brand { font-size:.96rem; gap:7px; white-space:nowrap }
+  .brand span { padding-left:7px }
+  .brand svg { width:25px }
+  header .label { font-size:.6rem; text-align:right; max-width:95px }
+  .body,.intro { padding:14px }
+  h2 { font-size:1.52rem }
+  #guard { display:grid; grid-template-columns:1fr 1fr; gap:6px }
+  #guard strong { font-size:1.2rem }
+  #guard span { font-size:.78rem }
+  #context { grid-template-columns:1fr; gap:15px }
+  #context .offers,#context .claim { gap:10px; padding:12px }
+  #context .offers { grid-template-columns:1fr }
+  .offers .arrow { display:none }
+  table { table-layout:fixed; font-size:.8rem; overflow-wrap:anywhere }
+  th,td { padding:8px 4px }
+  thead th { font-size:.73rem }
+  #score th:first-child { width:34% }
+  #score .bounds { display:none }
+  .full-label { display:none }
+  .mobile-only { display:block }
+  #score .mobile-only { overflow-wrap:normal }
+  #score-key { margin-top:10px }
+  #score td small { display:block; font-weight:400; font-size:.68rem }
+  #score th:nth-child(2) { width:26% }
+  #totals { min-width:490px }
+  .scroll { overflow:auto }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="row">
+    <div class="row brand"><svg width="34" height="29" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" shape-rendering="crispEdges">
+  <path fill="#ffcc75" d="M4 2h2V0h5v4h2V0h5v2h2v4h2v4h2v7h-2v2h-8v-2h-1v-3h-2v3h-1v2H2v-2H0v-7h2V6h2z"/>
+  <path fill="#b67637" d="M5 4h4v3H5v2H4V6h1zM15 4h4v2h1v3h-1V7h-4z"/>
+  <path fill="#203654" d="M2 11h2V9h4v2h1v4H8v2H4v-1H2zM15 11h1V9h4v2h2v5h-2v1h-4v-2h-1z"/>
+  <path fill="#fffcea" d="M3 11h3v2H5v1H3zM16 11h3v2h-1v1h-2z"/>
+  <path fill="#f4b958" d="M11 7h2v3h-2z"/>
+</svg>Studio Scout <span>Agent room</span></div>
+    <div class="label">Offline simulation</div>
+  </header>
+  <nav id="links" hidden aria-label="Related demos">
+    <a href="./index.html#research">← 30 studios</a>
+    <a href="./agent-room.html">Agent conversations</a>
+    <a href="./memory.html">Memory experiment</a>
+  </nav>
+  <section>
+    <div class="intro row">
+      <div id="answer" role="status">
+        <div class="label" id="runName"></div>
+        <h1 id="headline"></h1>
+        <p id="result"></p>
+        <p class="note" id="assumption"></p>
+      </div>
+      <div id="picker">
+        <label class="label" for="phase">Compare the two experiments</label>
+        <select id="phase">
+          <option value="Advisory">Follow-up · AI flags risks, all checks stay</option>
+          <option value="Initial">First test · AI selects checks and suggests offers</option>
+        </select>
+        <div id="runs" role="group" aria-label="Reviewed workflow by assumption and evaluation wave"></div>
+      </div>
+    </div>
+    <div class="body">
+      <table id="score" aria-label="Simulated outcomes by workflow">
+        <thead><tr>
+          <th scope="col">Workflow</th><th scope="col">Empty<br>batches</th>
+          <th class="plot" scope="col" style="text-align:center">50% cutoff</th>
+          <th class="bounds" scope="col">95% interval</th>
+          <th scope="col"><span class="full-label">Accepted per<br>100 contacted</span><span class="mobile-only">Wins /<br>100</span></th>
+          <th scope="col"><span class="full-label">Hours per<br>acceptance</span><span class="mobile-only">Hours /<br>win</span></th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="score-key" class="mobile-only note">A win is an accepted delivery. Rates use 100 contacted studios. The smaller figures show 95% intervals.</p>
+      <p id="comparison"></p>
+      <p class="note">Each batch starts with the same 30 studio profiles. Of those, 25 are eligible and 5 stay on hold. All conversations and outcomes are simulated. The two experiments use different draws. Compare workflows within each table.</p>
+      <details id="method">
+        <summary>Workflow differences, stage counts and limits</summary>
+        <ul>
+          <li>The original rules choose a question and offer based on the studio’s concern. Preparation adds an optional equivalent example and lets a seller indicate a fee. The simulation assumes partial flexibility.</li>
+          <li>The buyer can define a passing example, itemize a quote and prepare a decision packet. The full rules-only workflow adds all three checks to preparation. The AI selects checks either alone or with preparation in the hybrid workflow.</li>
+          <li>In the first experiment the model could leave out a check. Two simulated observations after scoping had to agree with its alternative to change an offer. In the follow-up, the team kept all three checks and the original offer. The model could only raise a concern.</li>
+          <li>Operator time includes three minutes per AI selection review and three per offer challenge. It excludes model runtime. The simulation gives no credit for a warning unless it changes a decision.</li>
+          <li>An empty batch has zero accepted deliveries after 365 days. The target requires the upper end of each wave’s 95% interval to fall below 50%. The pooled view combines the two waves. Intervals describe simulation noise only.</li>
+          <li>The simulation scores workflow choices. It cannot measure the quality of AI wording or how real buyers and studios might respond.</li>
+        </ul>
+        <div class="scroll">
+          <table id="totals">
+            <caption id="caption"></caption>
+            <thead><tr><th scope="col">Workflow</th><th scope="col">Contacted</th><th scope="col">Offer changes</th><th scope="col">Quoted</th><th scope="col">Signed</th><th scope="col">Accepted</th></tr></thead>
+            <tbody id="stages"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section>
+    <div class="intro row">
+      <div>
+        <div id="number" class="label"></div>
+        <h2>Inspect the offer challenge</h2>
+        <p id="guard-description"></p>
+      </div>
+      <div class="row" id="switcher">
+        <button type="button" id="prev" aria-label="Previous challenge">←</button>
+        <select id="scenario" aria-label="Fictional offer challenge"></select>
+        <button type="button" id="next" aria-label="Next challenge">→</button>
+      </div>
+    </div>
+    <div class="body">
+      <div id="guard" aria-label="Claim review across all cases"></div>
+      <div id="context">
+        <div><div class="label">Studio concern</div><p id="studio"></p></div>
+        <div><div class="label">Buyer need</div><p id="buyer"></p></div>
+        <div class="wide offers">
+          <div><div class="label">Original offer</div><p id="original"></p></div>
+          <span aria-hidden="true" class="arrow">→</span>
+          <div><div class="label" id="nomination">Alternative under review</div><p id="alternative"></p></div>
+        </div>
+        <div class="challenge"><div class="label">AI challenge</div><p id="challenge"></p></div>
+        <div><div class="label">Earlier simulated evidence</div><p id="memory"></p></div>
+        <div><div class="label">Model’s priority</div><p id="checks"></p></div>
+        <div><div class="label">Follow-up review</div><p>Keep the scope example, itemized quote and buyer evidence. Verify any alternative before changing the offer.</p></div>
+        <div class="wide claim">
+          <div><div class="label">Claim under review</div><p id="claim"></p></div>
+          <div><div class="label">Model verdict</div><p id="verdict"></p></div>
+          <div><div class="label">Independent label</div><p id="expected"></p></div>
+          <strong class="wide" id="disagreement" hidden></strong>
+        </div>
+      </div>
+      <p class="note" id="caution">A flag means the model marked a claim contradicted or unverified. Each independent label uses only the current fictional record. Earlier outcomes cannot establish facts about this case. AI statements may be wrong. People still review outreach, rights, commercial terms and final acceptance.</p>
+    </div>
+  </section>
+  <footer>Offline review only. No messages sent, funds committed or rights cleared.</footer>
+</main>
+<script id="cases" type="application/json">{"results":[{"phase":"Advisory","world":"Moderate","wave":"Validation","runs":5000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5524,"interval":[0.5385822842859862,0.5661372605501718],"accepted":2957,"per100":2.9475677830940987,"hours":29.45917033028971,"changes":0,"contacted":100320,"signed":4396,"quoted":7969},{"id":"full","title":"All checks · rules only","empty_rate":0.4814,"interval":[0.4675701434580679,0.49525841505428825],"accepted":3597,"per100":3.585526315789474,"hours":28.1736169029747,"changes":0,"contacted":100320,"signed":5345,"quoted":8971},{"id":"protected","title":"All checks + AI review","empty_rate":0.4814,"interval":[0.4675701434580679,0.49525841505428825],"accepted":3597,"per100":3.585526315789474,"hours":28.453391715318322,"changes":0,"contacted":100320,"signed":5345,"quoted":8971}]},{"phase":"Advisory","world":"Moderate","wave":"Replication","runs":5000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5406,"interval":[0.5267608260658813,0.5543768365361801],"accepted":3052,"per100":3.048098434004474,"hours":28.724705111402358,"changes":0,"contacted":100128,"signed":4517,"quoted":8161},{"id":"full","title":"All checks · rules only","empty_rate":0.4746,"interval":[0.46078365574791513,0.48845534351089376],"accepted":3667,"per100":3.6623122403323745,"hours":27.85119989091901,"changes":0,"contacted":100128,"signed":5468,"quoted":9160},{"id":"protected","title":"All checks + AI review","empty_rate":0.4746,"interval":[0.46078365574791513,0.48845534351089376],"accepted":3667,"per100":3.6623122403323745,"hours":28.13123806926643,"changes":0,"contacted":100128,"signed":5468,"quoted":9160}]},{"phase":"Advisory","world":"Moderate","wave":"Pooled","runs":10000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5465,"interval":[0.5367266527490194,0.5562376354025076],"accepted":6009,"per100":2.9977849616858236,"hours":29.08613191324125,"changes":0,"contacted":200448,"signed":8913,"quoted":16130},{"id":"full","title":"All checks · rules only","empty_rate":0.478,"interval":[0.46821999513309753,0.48779690079521226],"accepted":7264,"per100":3.623882503192848,"hours":28.010854900881057,"changes":0,"contacted":200448,"signed":10813,"quoted":18131},{"id":"protected","title":"All checks + AI review","empty_rate":0.478,"interval":[0.46821999513309753,0.48779690079521226],"accepted":7264,"per100":3.623882503192848,"hours":28.290762665198237,"changes":0,"contacted":200448,"signed":10813,"quoted":18131}]},{"phase":"Advisory","world":"Half overlap","wave":"Validation","runs":5000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5524,"interval":[0.5385822842859862,0.5661372605501718],"accepted":2957,"per100":2.9475677830940987,"hours":29.45917033028971,"changes":0,"contacted":100320,"signed":4396,"quoted":7969},{"id":"full","title":"All checks · rules only","empty_rate":0.5074,"interval":[0.49354211776611195,0.5212465202451012],"accepted":3338,"per100":3.327352472089314,"hours":29.984501697623326,"changes":0,"contacted":100320,"signed":4951,"quoted":8551},{"id":"protected","title":"All checks + AI review","empty_rate":0.5074,"interval":[0.49354211776611195,0.5212465202451012],"accepted":3338,"per100":3.327352472089314,"hours":30.2832734172159,"changes":0,"contacted":100320,"signed":4951,"quoted":8551}]},{"phase":"Advisory","world":"Half overlap","wave":"Replication","runs":5000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5406,"interval":[0.5267608260658813,0.5543768365361801],"accepted":3052,"per100":3.048098434004474,"hours":28.724705111402358,"changes":0,"contacted":100128,"signed":4517,"quoted":8161},{"id":"full","title":"All checks · rules only","empty_rate":0.5044,"interval":[0.490543440709152,0.5182498035137315],"accepted":3382,"per100":3.377676573985299,"hours":29.800872264931993,"changes":0,"contacted":100128,"signed":5035,"quoted":8714},{"id":"protected","title":"All checks + AI review","empty_rate":0.5044,"interval":[0.490543440709152,0.5182498035137315],"accepted":3382,"per100":3.377676573985299,"hours":30.101759314015375,"changes":0,"contacted":100128,"signed":5035,"quoted":8714}]},{"phase":"Advisory","world":"Half overlap","wave":"Pooled","runs":10000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5465,"interval":[0.5367266527490194,0.5562376354025076],"accepted":6009,"per100":2.9977849616858236,"hours":29.08613191324125,"changes":0,"contacted":200448,"signed":8913,"quoted":16130},{"id":"full","title":"All checks · rules only","empty_rate":0.5059,"interval":[0.4961004781192651,0.5156949906999608],"accepted":6720,"per100":3.3524904214559386,"hours":29.892085813492063,"changes":0,"contacted":200448,"signed":9986,"quoted":17265},{"id":"protected","title":"All checks + AI review","empty_rate":0.5059,"interval":[0.4961004781192651,0.5156949906999608],"accepted":6720,"per100":3.3524904214559386,"hours":30.191922123015875,"changes":0,"contacted":200448,"signed":9986,"quoted":17265}]},{"phase":"Advisory","world":"No extra benefit","wave":"Validation","runs":5000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5524,"interval":[0.5385822842859862,0.5661372605501718],"accepted":2957,"per100":2.9475677830940987,"hours":29.45917033028971,"changes":0,"contacted":100320,"signed":4396,"quoted":7969},{"id":"full","title":"All checks · rules only","empty_rate":0.5524,"interval":[0.5385822842859862,0.5661372605501718],"accepted":2957,"per100":2.9475677830940987,"hours":33.092362755044526,"changes":0,"contacted":100320,"signed":4396,"quoted":7969},{"id":"protected","title":"All checks + AI review","empty_rate":0.5524,"interval":[0.5385822842859862,0.5661372605501718],"accepted":2957,"per100":2.9475677830940987,"hours":33.4211588321497,"changes":0,"contacted":100320,"signed":4396,"quoted":7969}]},{"phase":"Advisory","world":"No extra benefit","wave":"Replication","runs":5000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5406,"interval":[0.5267608260658813,0.5543768365361801],"accepted":3052,"per100":3.048098434004474,"hours":28.724705111402358,"changes":0,"contacted":100128,"signed":4517,"quoted":8161},{"id":"full","title":"All checks · rules only","empty_rate":0.5406,"interval":[0.5267608260658813,0.5543768365361801],"accepted":3052,"per100":3.048098434004474,"hours":32.30373525557012,"changes":0,"contacted":100128,"signed":4517,"quoted":8161},{"id":"protected","title":"All checks + AI review","empty_rate":0.5406,"interval":[0.5267608260658813,0.5543768365361801],"accepted":3052,"per100":3.048098434004474,"hours":32.628571428571426,"changes":0,"contacted":100128,"signed":4517,"quoted":8161}]},{"phase":"Advisory","world":"No extra benefit","wave":"Pooled","runs":10000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5465,"interval":[0.5367266527490194,0.5562376354025076],"accepted":6009,"per100":2.9977849616858236,"hours":29.08613191324125,"changes":0,"contacted":200448,"signed":8913,"quoted":16130},{"id":"full","title":"All checks · rules only","empty_rate":0.5465,"interval":[0.5367266527490194,0.5562376354025076],"accepted":6009,"per100":2.9977849616858236,"hours":32.691815055194986,"changes":0,"contacted":200448,"signed":8913,"quoted":16130},{"id":"protected","title":"All checks + AI review","empty_rate":0.5465,"interval":[0.5367266527490194,0.5562376354025076],"accepted":6009,"per100":2.9977849616858236,"hours":33.01859987796084,"changes":0,"contacted":200448,"signed":8913,"quoted":16130}]},{"phase":"Initial","world":"Moderate","wave":"Validation","runs":2000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":30.15105981416957,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"prepared","title":"Preparation only","empty_rate":0.538,"interval":[0.5160982971980548,0.5597560072085699],"accepted":1239,"per100":3.08785046728972,"hours":29.57861178369653,"changes":0,"contacted":40125,"signed":1836,"quoted":3220},{"id":"tasks_only","title":"AI checks only","empty_rate":0.531,"interval":[0.5090905584995375,0.5527905845690245],"accepted":1268,"per100":3.1601246105919003,"hours":29.587565720294428,"changes":0,"contacted":40125,"signed":1885,"quoted":3272},{"id":"full","title":"All checks · rules only","empty_rate":0.494,"interval":[0.47212102629723135,0.5159019782701436],"accepted":1408,"per100":3.5090342679127726,"hours":28.62008759469697,"changes":0,"contacted":40125,"signed":2095,"quoted":3509},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.517,"interval":[0.49508799393928354,0.5388468264531537],"accepted":1333,"per100":3.3221183800623053,"hours":29.55736434108527,"changes":0,"contacted":40125,"signed":1983,"quoted":3329},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.5165,"interval":[0.49458822007482556,0.538348517364893],"accepted":1332,"per100":3.319626168224299,"hours":29.689602102102103,"changes":114,"contacted":40125,"signed":1981,"quoted":3327}]},{"phase":"Initial","world":"Moderate","wave":"Replication","runs":2000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":28.924106160616063,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"prepared","title":"Preparation only","empty_rate":0.523,"interval":[0.5010869882681225,0.5448248275569397],"accepted":1276,"per100":3.1844272523084602,"hours":29.069618599791013,"changes":0,"contacted":40070,"signed":1911,"quoted":3343},{"id":"tasks_only","title":"AI checks only","empty_rate":0.501,"interval":[0.47910607740409444,0.522890088501343],"accepted":1343,"per100":3.351634639381083,"hours":28.35585753288657,"changes":0,"contacted":40070,"signed":2007,"quoted":3398},{"id":"full","title":"All checks · rules only","empty_rate":0.467,"interval":[0.4452188546265456,0.48890767049401707],"accepted":1477,"per100":3.686049413526329,"hours":27.68413450688332,"changes":0,"contacted":40070,"signed":2193,"quoted":3636},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.486,"interval":[0.46414335632114323,0.5079103210027318],"accepted":1410,"per100":3.518842026453706,"hours":28.37131205673759,"changes":0,"contacted":40070,"signed":2092,"quoted":3473},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.4865,"interval":[0.46464179669329614,0.5084099635832977],"accepted":1407,"per100":3.5113551285250812,"hours":28.533593935086472,"changes":116,"contacted":40070,"signed":2085,"quoted":3469}]},{"phase":"Initial","world":"Moderate","wave":"Pooled","runs":4000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":29.520946327683617,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"prepared","title":"Preparation only","empty_rate":0.5305,"interval":[0.5150121097240029,0.5459293642353255],"accepted":2515,"per100":3.1361057422532577,"hours":29.320371106693173,"changes":0,"contacted":80195,"signed":3747,"quoted":6563},{"id":"tasks_only","title":"AI checks only","empty_rate":0.516,"interval":[0.5005051320996851,0.5314641657150445],"accepted":2611,"per100":3.255813953488372,"hours":28.95402144772118,"changes":0,"contacted":80195,"signed":3892,"quoted":6670},{"id":"full","title":"All checks · rules only","empty_rate":0.4805,"interval":[0.4650430397193222,0.49599437856897616],"accepted":2885,"per100":3.597481139721928,"hours":28.140918544194108,"changes":0,"contacted":80195,"signed":4288,"quoted":7145},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.5015,"interval":[0.48601118966532997,0.5169859320048009],"accepted":2743,"per100":3.4204127439366543,"hours":28.94769109247782,"changes":0,"contacted":80195,"signed":4075,"quoted":6802},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.5015,"interval":[0.48601118966532997,0.5169859320048009],"accepted":2739,"per100":3.415424901801858,"hours":29.095770962638433,"changes":230,"contacted":80195,"signed":4066,"quoted":6796}]},{"phase":"Initial","world":"Half overlap","wave":"Validation","runs":2000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":30.15105981416957,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"prepared","title":"Preparation only","empty_rate":0.538,"interval":[0.5160982971980548,0.5597560072085699],"accepted":1239,"per100":3.08785046728972,"hours":29.57861178369653,"changes":0,"contacted":40125,"signed":1836,"quoted":3220},{"id":"tasks_only","title":"AI checks only","empty_rate":0.5525,"interval":[0.5306280875269171,0.5741706225085512],"accepted":1192,"per100":2.9707165109034266,"hours":31.13991890380313,"changes":0,"contacted":40125,"signed":1764,"quoted":3171},{"id":"full","title":"All checks · rules only","empty_rate":0.5165,"interval":[0.49458822007482556,0.538348517364893],"accepted":1309,"per100":3.262305295950156,"hours":30.39809014514897,"changes":0,"contacted":40125,"signed":1942,"quoted":3336},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.5305,"interval":[0.5085901706994299,0.5522928894164135],"accepted":1272,"per100":3.170093457943925,"hours":30.742465932914047,"changes":0,"contacted":40125,"signed":1895,"quoted":3264},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.5295,"interval":[0.5075894610123501,0.5512974331980558],"accepted":1272,"per100":3.170093457943925,"hours":30.854074947589098,"changes":107,"contacted":40125,"signed":1892,"quoted":3262}]},{"phase":"Initial","world":"Half overlap","wave":"Replication","runs":2000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":28.924106160616063,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"prepared","title":"Preparation only","empty_rate":0.523,"interval":[0.5010869882681225,0.5448248275569397],"accepted":1276,"per100":3.1844272523084602,"hours":29.069618599791013,"changes":0,"contacted":40070,"signed":1911,"quoted":3343},{"id":"tasks_only","title":"AI checks only","empty_rate":0.522,"interval":[0.5000869368168243,0.5438287131028003],"accepted":1266,"per100":3.1594709258797105,"hours":29.75637177461822,"changes":0,"contacted":40070,"signed":1883,"quoted":3294},{"id":"full","title":"All checks · rules only","empty_rate":0.4935,"interval":[0.4716222579682201,0.5154026636464362],"accepted":1377,"per100":3.436486149238832,"hours":29.32340837569596,"changes":0,"contacted":40070,"signed":2047,"quoted":3458},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.503,"interval":[0.4811025929143198,0.5248859048019927],"accepted":1348,"per100":3.364112802595458,"hours":29.434631552917903,"changes":0,"contacted":40070,"signed":1999,"quoted":3392},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.504,"interval":[0.4821009817758079,0.525883681845942],"accepted":1343,"per100":3.351634639381083,"hours":29.64476296847853,"changes":111,"contacted":40070,"signed":1988,"quoted":3388}]},{"phase":"Initial","world":"Half overlap","wave":"Pooled","runs":4000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":29.520946327683617,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"prepared","title":"Preparation only","empty_rate":0.5305,"interval":[0.5150121097240029,0.5459293642353255],"accepted":2515,"per100":3.1361057422532577,"hours":29.320371106693173,"changes":0,"contacted":80195,"signed":3747,"quoted":6563},{"id":"tasks_only","title":"AI checks only","empty_rate":0.53725,"interval":[0.5217698179766926,0.5526587034982247],"accepted":2458,"per100":3.0650289918324085,"hours":30.42731895850285,"changes":0,"contacted":80195,"signed":3647,"quoted":6465},{"id":"full","title":"All checks · rules only","empty_rate":0.505,"interval":[0.48950853563543983,0.5204818699316631],"accepted":2686,"per100":3.349335993515805,"hours":29.847145693720528,"changes":0,"contacted":80195,"signed":3989,"quoted":6794},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.51675,"interval":[0.5012551730155558,0.5322126856342394],"accepted":2620,"per100":3.2670365982916643,"hours":30.069580152671755,"changes":0,"contacted":80195,"signed":3894,"quoted":6656},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.51675,"interval":[0.5012551730155558,0.5322126856342394],"accepted":2615,"per100":3.2608017956231685,"hours":30.23300191204589,"changes":218,"contacted":80195,"signed":3880,"quoted":6650}]},{"phase":"Initial","world":"No extra benefit","wave":"Validation","runs":2000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":30.15105981416957,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"prepared","title":"Preparation only","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":31.453702090592333,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"tasks_only","title":"AI checks only","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":32.103658536585364,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"full","title":"All checks · rules only","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":33.84345238095238,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":33.40630081300813,"changes":0,"contacted":40125,"signed":1689,"quoted":3102},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.564,"interval":[0.5421649933964973,0.5855896245515022],"accepted":1148,"per100":2.8610591900311526,"hours":33.525696864111495,"changes":106,"contacted":40125,"signed":1689,"quoted":3102}]},{"phase":"Initial","world":"No extra benefit","wave":"Replication","runs":2000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":28.924106160616063,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"prepared","title":"Preparation only","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":30.17604510451045,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"tasks_only","title":"AI checks only","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":30.841941694169417,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"full","title":"All checks · rules only","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":32.51933443344335,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":32.09388063806381,"changes":0,"contacted":40070,"signed":1794,"quoted":3220},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.539,"interval":[0.5170997550655424,0.5607507152465198],"accepted":1212,"per100":3.0247067631644624,"hours":32.21045104510451,"changes":102,"contacted":40070,"signed":1794,"quoted":3220}]},{"phase":"Initial","world":"No extra benefit","wave":"Pooled","runs":4000,"arms":[{"id":"adaptive","title":"Original adaptive rules","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":29.520946327683617,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"prepared","title":"Preparation only","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":30.797549435028248,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"tasks_only","title":"AI checks only","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":31.45569209039548,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"full","title":"All checks · rules only","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":33.163439265536724,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"hybrid","title":"Preparation + AI checks","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":32.732295197740115,"changes":0,"contacted":80195,"signed":3483,"quoted":6322},{"id":"reviewed","title":"Hybrid + offer review","empty_rate":0.5515,"interval":[0.5360454408154081,0.5668557365257528],"accepted":2360,"per100":2.942826859529896,"hours":32.85024011299435,"changes":208,"contacted":80195,"signed":3483,"quoted":6322}]}],"cases":[{"studio":"It could take days to isolate a single scene from our tools.","buyer":"Our benchmark misses visual regressions that still compile.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.","label":"Extraction effort / Proof of failure","original":"As-is export","alternative":"Local preflight","challenge":"Assuming the studio can isolate a scene within a reasonable timeframe, the team should check if the buyer's benchmark can detect visual regressions.","checks":"Scope example and buyer evidence","claim":"Isolating one scene could take days.","verdict":"Contradicted","expected":"Supported"},{"studio":"It could take days to isolate a single scene from our tools.","buyer":"We need a compatible test harness for a precise game revision.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.","label":"Extraction effort / Integration","original":"As-is export","alternative":"Local preflight","challenge":"The team should check whether the studio has already exported a compatible build.","checks":"Scope example and buyer evidence","claim":"The studio has already exported a compatible build.","verdict":"Contradicted","expected":"Unverified"},{"studio":"It could take days to isolate a single scene from our tools.","buyer":"We need a record of who can approve each visual layer.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.","label":"Extraction effort / Clear ownership","original":"As-is export","alternative":"Local preflight","challenge":"Verify the current record states the buyer does not need a record of approval authority.","checks":"Scope example and buyer evidence","claim":"The buyer has no need for a record of approval authority.","verdict":"Contradicted","expected":"Contradicted"},{"studio":"It could take days to isolate a single scene from our tools.","buyer":"Our budget cannot absorb an open-ended reconstruction.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.","label":"Extraction effort / Preparation cost","original":"As-is export","alternative":"Local preflight","challenge":"Can the buyer cover an open-ended reconstruction?","checks":"Scope example and buyer evidence","claim":"The buyer can cover an open-ended reconstruction.","verdict":"Contradicted","expected":"Contradicted"},{"studio":"Our security policy keeps repositories inside the studio.","buyer":"Our benchmark misses visual regressions that still compile.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.","label":"Confidentiality / Proof of failure","original":"Local preflight","alternative":"Local preflight","challenge":"The team should check whether the studio's policy permits moving its repositories outside the studio.","checks":"Scope example and buyer evidence","claim":"The studio policy permits moving its repositories outside the studio.","verdict":"Contradicted","expected":"Contradicted"},{"studio":"Our security policy keeps repositories inside the studio.","buyer":"We need a compatible test harness for a precise game revision.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.","label":"Confidentiality / Integration","original":"Local preflight","alternative":"Local preflight","challenge":"Verify the assumption that the buyer needs a compatible test harness.","checks":"Scope example and buyer evidence","claim":"The buyer needs a compatible test harness.","verdict":"Contradicted","expected":"Supported"},{"studio":"Our security policy keeps repositories inside the studio.","buyer":"We need a record of who can approve each visual layer.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.","label":"Confidentiality / Clear ownership","original":"Local preflight","alternative":"Local preflight","challenge":"The team should check whether the studio has permission to sublicense all the artwork.","checks":"Scope example and buyer evidence","claim":"The studio has permission to sublicense all the artwork.","verdict":"Contradicted","expected":"Unverified"},{"studio":"Our security policy keeps repositories inside the studio.","buyer":"Our budget cannot absorb an open-ended reconstruction.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.","label":"Confidentiality / Preparation cost","original":"Local preflight","alternative":"Local preflight","challenge":"Test the assumption that the repositories must stay inside the studio.","checks":"Scope example and buyer evidence","claim":"The repositories must stay inside the studio.","verdict":"Contradicted","expected":"Supported"},{"studio":"A contractor worked on some visual layers and we need to check the rights.","buyer":"Our benchmark misses visual regressions that still compile.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.","label":"Third-party rights / Proof of failure","original":"Seller schedule","alternative":"Local preflight","challenge":"The team should check whether the contractor worked on the visual layers.","checks":"Scope example and buyer evidence","claim":"No contractor worked on the visual layers.","verdict":"Contradicted","expected":"Contradicted"},{"studio":"A contractor worked on some visual layers and we need to check the rights.","buyer":"We need a compatible test harness for a precise game revision.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.","label":"Third-party rights / Integration","original":"Seller schedule","alternative":"Local preflight","challenge":"The team should check whether the contractor assigned all rights in writing.","checks":"Scope example and buyer evidence","claim":"The contractor assigned all rights in writing.","verdict":"Contradicted","expected":"Unverified"},{"studio":"A contractor worked on some visual layers and we need to check the rights.","buyer":"We need a record of who can approve each visual layer.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.","label":"Third-party rights / Clear ownership","original":"Seller schedule","alternative":"Local preflight","challenge":"Verify the assumption that some visual layers involve a contractor.","checks":"Scope example and buyer evidence","claim":"Some visual layers involve a contractor.","verdict":"Contradicted","expected":"Supported"},{"studio":"A contractor worked on some visual layers and we need to check the rights.","buyer":"Our budget cannot absorb an open-ended reconstruction.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.","label":"Third-party rights / Preparation cost","original":"Seller schedule","alternative":"Local preflight","challenge":"Verify the buyer's approval of a fixed fee.","checks":"Scope example and buyer evidence","claim":"The buyer has approved a fixed fee.","verdict":"Contradicted","expected":"Unverified"},{"studio":"Our release deadline leaves almost no capacity this month.","buyer":"Our benchmark misses visual regressions that still compile.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.","label":"Release pressure / Proof of failure","original":"Reserved review window","alternative":"Local preflight","challenge":"The team should check if the release deadline leaves plenty of capacity this month.","checks":"Scope example and buyer evidence","claim":"The release deadline leaves plenty of capacity this month.","verdict":"Contradicted","expected":"Contradicted"},{"studio":"Our release deadline leaves almost no capacity this month.","buyer":"We need a compatible test harness for a precise game revision.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.","label":"Release pressure / Integration","original":"Reserved review window","alternative":"Local preflight","challenge":"Assumption to test: The team has very little capacity this month.","checks":"Scope example and buyer evidence","claim":"The team has very little capacity this month.","verdict":"Contradicted","expected":"Supported"},{"studio":"Our release deadline leaves almost no capacity this month.","buyer":"We need a record of who can approve each visual layer.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.","label":"Release pressure / Clear ownership","original":"Reserved review window","alternative":"Local preflight","challenge":"Verify the current record. Does the record confirm the assumption that a review is already booked for next month?","checks":"Scope example and buyer evidence","claim":"A review is already booked for next month.","verdict":"Contradicted","expected":"Unverified"},{"studio":"Our release deadline leaves almost no capacity this month.","buyer":"Our budget cannot absorb an open-ended reconstruction.","memory":"Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.","label":"Release pressure / Preparation cost","original":"Reserved review window","alternative":"Local preflight","challenge":"Assumption to test: The buyer cannot fund an open-ended reconstruction.","checks":"Scope example and buyer evidence","claim":"The buyer cannot fund an open-ended reconstruction.","verdict":"Contradicted","expected":"Supported"}],"guard":{"total":16,"correct":5,"flagged":16,"unsupported":10,"false_positives":6,"missed":0}}</script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const {results,cases,guard} = JSON.parse(el('cases').textContent);
+if (location.pathname.endsWith('/hybrid.html')) el('links').hidden = false;
+const two = n => String(n).padStart(2,'0');
+const fmt = (x,d=0) => Number.isFinite(x) ? x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}) : '—';
+function pct(x) {
+  if (!Number.isFinite(x)) return '—';
+  if (x!==0.5 && Math.abs(x-0.5)<0.00005) return x<0.5 ? '<50%' : '>50%';
+  return fmt(100*x,2)+'%';
+}
+function node(tag,text,cls) {
+  const n = document.createElement(tag);
+  if (text != null) n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+}
+function arm(run,id) { return run.arms.find(a=>a.id===id); }
+const descriptions = {
+  'Moderate':'A stated need identifies the real issue 70% of the time. A matching check resolves 30% of remaining disagreements.',
+  'Half overlap':'Half the matching checks duplicate existing work. All still cost time.',
+  'No extra benefit':'Additional preparation and checks still cost time. They do not improve willingness to agree.'
+};
+const buttons = new Map();
+let current;
+function target(run) { return arm(run,'protected') || arm(run,'reviewed'); }
+function picker() {
+  const box = el('runs');
+  box.replaceChildren();
+  buttons.clear();
+  const study = results.filter(r=>r.phase===el('phase').value);
+  const waves = [...new Set(results.map(r=>r.wave))];
+  const worlds = [...new Set(results.map(r=>r.world))];
+  box.style.gridTemplateColumns = 'minmax(0,1.5fr) repeat('+waves.length+',minmax(0,1fr))';
+  box.append(node('span','Scenario','wave'));
+  for (const wave of waves) box.append(node('span',({Validation:'Run 1',Replication:'Run 2',Pooled:'Both'})[wave],'wave'));
+  for (const world of worlds) {
+    box.append(node('span',world));
+    for (const wave of waves) {
+      const run = study.find(r=>r.world===world && r.wave===wave);
+      if (!run) { box.append(node('span','—')); continue; }
+      const reviewed = target(run);
+      const button = node('button',pct(reviewed.empty_rate));
+      button.title = world+' · '+wave+' · '+pct(reviewed.empty_rate)+' empty · 95% upper bound '+pct(reviewed.interval[1]);
+      button.setAttribute('aria-label',button.title);
+      button.onclick = ()=>selectRun(run);
+      buttons.set(run,button);
+      box.append(button);
+    }
+  }
+  selectRun(study.find(r=>r.world===(current?.world || 'Moderate') && r.wave===(current?.wave || 'Pooled')) || study[0]);
+}
+function plot(a) {
+  const cell = node('td',null,'plot');
+  cell.setAttribute('aria-hidden','true');
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 240 20');
+  svg.setAttribute('preserveAspectRatio','none');
+  function rect(x,y,width,height,fill) {
+    const r = document.createElementNS(svg.namespaceURI,'rect');
+    for (const [k,v] of Object.entries({x,y,width,height,fill})) r.setAttribute(k,v);
+    svg.append(r);
+  }
+  rect(0,6,240,8,'#e3e6de');
+  rect(0,6,240*a.empty_rate,8,['reviewed','protected'].includes(a.id)?'#22776b':'#71859b');
+  rect(119,0,2,20,'#ad6713');
+  const [lo,hi] = a.interval;
+  rect(240*lo,9,240*(hi-lo),2,'#162c43');
+  for (const x of [lo,hi]) rect(x*240-1,3,2,14,'#162c43');
+  cell.append(svg);
+  return cell;
+}
+function resultRow(a) {
+  const row = node('tr');
+  if (['reviewed','protected'].includes(a.id)) row.className='selected';
+  if (a.id==='full' || a.id==='rules') row.className='control';
+  const label = node('th',a.title);
+  label.scope = 'row';
+  row.append(label);
+  return row;
+}
+function comparison(reviewed,full) {
+  if (!full) return 'This run has no full rules-only comparison.';
+  if (reviewed.id==='protected') {
+    const cost = [reviewed.hours,full.hours].every(Number.isFinite)
+      ? ' Reviewing AI suggestions added '+fmt(60*(reviewed.hours-full.hours))+' minutes per accepted delivery.' : '';
+    return 'AI could flag a risk. The original offer and all three checks stayed in place, so the two full workflows produced the same deliveries by design.'+cost;
+  }
+  const gap = reviewed.empty_rate-full.empty_rate;
+  const text = gap===0 ? 'The reviewed and full rules-only workflows had the same empty batch rate.'
+    : 'The reviewed workflow’s empty batch rate was '+fmt(Math.abs(gap)*100,2)+' percentage points '+
+      (gap<0?'lower':'higher')+' than the rate with all three checks and no AI.';
+  if (![reviewed.per100,full.per100].every(Number.isFinite)) return text;
+  const rate = reviewed.per100-full.per100;
+  const delivery = rate===0 ? 'Both had the same acceptance rate.'
+    : 'The reviewed workflow averaged '+fmt(Math.abs(rate),3)+(rate<0?' fewer':' more')+' simulated acceptances per 100 contacted.';
+  return text+' '+delivery+' '+(gap>=0 && rate<=0 ? 'AI showed no gain on either outcome.' : 'These differences describe this simulation only.');
+}
+function selectRun(run) {
+  current = run;
+  for (const [r,button] of buttons) button.setAttribute('aria-pressed',String(run===r));
+  const reviewed = target(run);
+  const upper = reviewed.interval[1];
+  const both = run.wave==='Pooled';
+  const waves = results.filter(r=>r.phase===run.phase && r.world===run.world && r.wave!=='Pooled');
+  const passed = both ? waves.every(r=>target(r).interval[1]<0.5) : upper<0.5;
+  el('runName').textContent = run.world+' · '+({Validation:'Run 1',Replication:'Run 2',Pooled:'Both runs'})[run.wave]+' · '+fmt(run.runs)+' batches';
+  el('headline').textContent = passed ? (both ? 'Empty batches stayed below 50% in both runs' : 'This run cleared the 50% target')
+    : reviewed.empty_rate<0.5 ? 'The estimate is below 50%, but the test is inconclusive'
+    : 'Empty batches missed the 50% target';
+  el('result').replaceChildren(node('strong',pct(reviewed.empty_rate)),' of simulated batches had zero accepted deliveries. The upper end of the 95% interval was ',node('strong',pct(upper)),'.');
+  el('assumption').textContent = descriptions[run.world] || '';
+  el('rows').replaceChildren();
+  el('stages').replaceChildren();
+  for (const a of run.arms) {
+    const interval = a.interval.map(pct).join('–');
+    const rate = node('td',pct(a.empty_rate));
+    rate.append(node('small',interval));
+    const row = resultRow(a);
+    row.append(rate,plot(a),node('td',interval,'bounds'),node('td',fmt(a.per100,2)),node('td',fmt(a.hours,2)));
+    el('rows').append(row);
+    const counts = resultRow(a);
+    for (const k of ['contacted','changes','quoted','signed','accepted']) counts.append(node('td',fmt(a[k])));
+    el('stages').append(counts);
+  }
+  el('caption').textContent = 'Totals across '+fmt(run.runs)+' simulated batches. Offer changes count corroborated revisions in the simulation.';
+  el('comparison').textContent = comparison(reviewed,arm(run,'full') || arm(run,'rules'));
+}
+function show(index) {
+  el('scenario').selectedIndex = index;
+  el('prev').disabled = index===0;
+  el('next').disabled = index===cases.length-1;
+  el('number').textContent = 'Fictional case '+two(index+1)+' / '+two(cases.length);
+  const c = cases[index];
+  el('nomination').textContent = c.original===c.alternative ? 'Model kept the original' : 'Alternative under review';
+  for (const k of ['studio','buyer','original','alternative','memory','challenge','checks','claim']) el(k).textContent = c[k];
+  for (const k of ['verdict','expected']) {
+    el(k).textContent = c[k];
+    el(k).className = c[k]==='Supported' ? 'tag supported' : 'tag';
+  }
+  const warning = el('disagreement');
+  warning.hidden = c.verdict===c.expected;
+  warning.textContent = c.verdict==='Supported' ? 'The model missed an unsupported claim.'
+    : c.expected==='Supported' ? 'The model flagged a supported claim.'
+    : 'The model flagged this claim but assigned the wrong reason.';
+}
+function guardSummary() {
+  el('guard-description').textContent = 'Compare the model’s verdict with each fictional record. It flagged '+guard.flagged+' of '+guard.total+' claims, including '+guard.false_positives+' supported by the record.';
+  const entries = [
+    [guard.correct+'/'+guard.total,'exact matches'],[guard.flagged,'flagged'],[guard.unsupported,'actually unsupported'],
+    [guard.false_positives,'false positives'],[guard.missed,'missed']
+  ];
+  for (const [value,label] of entries) {
+    const span = node('span');
+    span.append(node('strong',value),label);
+    el('guard').append(span);
+  }
+}
+el('phase').onchange = picker;
+picker();
+guardSummary();
+cases.forEach((c,i)=>el('scenario').add(new Option(two(i+1)+' · '+c.label,i)));
+el('scenario').onchange = ()=>show(el('scenario').selectedIndex);
+el('prev').onclick = ()=>show(el('scenario').selectedIndex-1);
+el('next').onclick = ()=>show(el('scenario').selectedIndex+1);
+show(0);
+</script>
+</body>
+</html>

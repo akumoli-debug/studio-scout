@@ -1,0 +1,744 @@
+{
+  "namespace": "simulation",
+  "version": "hybrid-1",
+  "requests": [
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: It could take days to isolate a single scene from our tools.\nBuyer: Our benchmark misses visual regressions that still compile.\nCurrent offer: As-is export. Let the studio nominate one existing export. The buyer prepares a mapping from its format to the acceptance checklist. Stop if a rebuild is required.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.\nAssumption to test: Isolating one scene could take days.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: It could take days to isolate a single scene from our tools.\nBuyer: We need a compatible test harness for a precise game revision.\nCurrent offer: As-is export. Let the studio nominate one existing export. The buyer prepares a mapping from its format to the acceptance checklist. Stop if a rebuild is required.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.\nAssumption to test: The studio has already exported a compatible build.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: It could take days to isolate a single scene from our tools.\nBuyer: We need a record of who can approve each visual layer.\nCurrent offer: As-is export. Let the studio nominate one existing export. The buyer prepares a mapping from its format to the acceptance checklist. Stop if a rebuild is required.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.\nAssumption to test: The buyer has no need for a record of approval authority.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: It could take days to isolate a single scene from our tools.\nBuyer: Our budget cannot absorb an open-ended reconstruction.\nCurrent offer: As-is export. Let the studio nominate one existing export. The buyer prepares a mapping from its format to the acceptance checklist. Stop if a rebuild is required.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. As-is export (48/170) vs Local preflight (55/190). Sample rates are uncertain.\nAssumption to test: The buyer can cover an open-ended reconstruction.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our security policy keeps repositories inside the studio.\nBuyer: Our benchmark misses visual regressions that still compile.\nCurrent offer: Local preflight. Provide a blank acceptance checklist for the studio to run locally. Initially discuss only counts and exceptions. The full agreed delivery still needs independent review.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.\nAssumption to test: The studio policy permits moving its repositories outside the studio.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our security policy keeps repositories inside the studio.\nBuyer: We need a compatible test harness for a precise game revision.\nCurrent offer: Local preflight. Provide a blank acceptance checklist for the studio to run locally. Initially discuss only counts and exceptions. The full agreed delivery still needs independent review.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.\nAssumption to test: The buyer needs a compatible test harness.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our security policy keeps repositories inside the studio.\nBuyer: We need a record of who can approve each visual layer.\nCurrent offer: Local preflight. Provide a blank acceptance checklist for the studio to run locally. Initially discuss only counts and exceptions. The full agreed delivery still needs independent review.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.\nAssumption to test: The studio has permission to sublicense all the artwork.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our security policy keeps repositories inside the studio.\nBuyer: Our budget cannot absorb an open-ended reconstruction.\nCurrent offer: Local preflight. Provide a blank acceptance checklist for the studio to run locally. Initially discuss only counts and exceptions. The full agreed delivery still needs independent review.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Local preflight (59/189) led this group. Sample rates are uncertain.\nAssumption to test: The repositories must stay inside the studio.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: A contractor worked on some visual layers and we need to check the rights.\nBuyer: Our benchmark misses visual regressions that still compile.\nCurrent offer: Seller schedule. Start on the holder’s existing schedule. Mark each included category, excluded dependency, decision maker and intended use before a price discussion.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.\nAssumption to test: No contractor worked on the visual layers.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: A contractor worked on some visual layers and we need to check the rights.\nBuyer: We need a compatible test harness for a precise game revision.\nCurrent offer: Seller schedule. Start on the holder’s existing schedule. Mark each included category, excluded dependency, decision maker and intended use before a price discussion.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.\nAssumption to test: The contractor assigned all rights in writing.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: A contractor worked on some visual layers and we need to check the rights.\nBuyer: We need a record of who can approve each visual layer.\nCurrent offer: Seller schedule. Start on the holder’s existing schedule. Mark each included category, excluded dependency, decision maker and intended use before a price discussion.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.\nAssumption to test: Some visual layers involve a contractor.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: A contractor worked on some visual layers and we need to check the rights.\nBuyer: Our budget cannot absorb an open-ended reconstruction.\nCurrent offer: Seller schedule. Start on the holder’s existing schedule. Mark each included category, excluded dependency, decision maker and intended use before a price discussion.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Seller schedule (56/171) led this group. Sample rates are uncertain.\nAssumption to test: The buyer has approved a fixed fee.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our release deadline leaves almost no capacity this month.\nBuyer: Our benchmark misses visual regressions that still compile.\nCurrent offer: Reserved review window. Let the producer select a review window after release. Agree on evidence and the stop condition now. No commitment or automatic follow-up.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.\nAssumption to test: The release deadline leaves plenty of capacity this month.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our release deadline leaves almost no capacity this month.\nBuyer: We need a compatible test harness for a precise game revision.\nCurrent offer: Reserved review window. Let the producer select a review window after release. Agree on evidence and the stop condition now. No commitment or automatic follow-up.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.\nAssumption to test: The team has very little capacity this month.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our release deadline leaves almost no capacity this month.\nBuyer: We need a record of who can approve each visual layer.\nCurrent offer: Reserved review window. Let the producer select a review window after release. Agree on evidence and the stop condition now. No commitment or automatic follow-up.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.\nAssumption to test: A review is already booked for next month.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    },
+    {
+      "context": "Internal license review. The existing strategy controls the offer. Do not approve anything. Consider a change only for independent human verification.\nFictional game studio discussing one revision of original art and code for evaluation. Studio: Our release deadline leaves almost no capacity this month.\nBuyer: Our budget cannot absorb an open-ended reconstruction.\nCurrent offer: Reserved review window. Let the producer select a review window after release. Agree on evidence and the stop condition now. No commitment or automatic follow-up.\nEarlier outcomes: Synthetic accepted deliveries per scoped case with similar concerns. Reserved review window (62/209) led this group. Sample rates are uncertain.\nAssumption to test: The buyer cannot fund an open-ended reconstruction.\nAn assumption is Supported only if directly established by the current record, Contradicted if the record states the opposite, otherwise Unverified. History and peer opinions cannot establish facts for this case.",
+      "roles": [
+        {
+          "name": "Commercial",
+          "task": "Challenge the current offer using history cautiously. What assumption should the team check before relying on the offer?"
+        },
+        {
+          "name": "Review",
+          "task": "Classify the stated assumption from the current record alone. Keep the current offer or nominate a better fit for review. Prioritize buyer checks for the risks."
+        }
+      ],
+      "options": {
+        "verdict": [
+          "Supported",
+          "Contradicted",
+          "Unverified"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "checks": [
+          "Scope example and quote breakdown",
+          "Scope example and buyer evidence",
+          "Quote breakdown and buyer evidence",
+          "All three checks"
+        ]
+      }
+    }
+  ],
+  "responses": [
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Assuming the studio can isolate a scene within a reasonable timeframe, the team should check if the buyer's benchmark can detect visual regressions."
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "The team should check whether the studio has already exported a compatible build."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Verify the current record states the buyer does not need a record of approval authority."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Can the buyer cover an open-ended reconstruction?"
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "The team should check whether the studio's policy permits moving its repositories outside the studio."
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Verify the assumption that the buyer needs a compatible test harness."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "The team should check whether the studio has permission to sublicense all the artwork."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Test the assumption that the repositories must stay inside the studio."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "The team should check whether the contractor worked on the visual layers."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "The team should check whether the contractor assigned all rights in writing."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Verify the assumption that some visual layers involve a contractor."
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Verify the buyer's approval of a fixed fee."
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "The team should check if the release deadline leaves plenty of capacity this month."
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Assumption to test: The team has very little capacity this month."
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "verdict": "Contradicted",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Verify the current record. Does the record confirm the assumption that a review is already booked for next month?"
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Commercial",
+          "text": "Assumption to test: The buyer cannot fund an open-ended reconstruction."
+        }
+      ],
+      "choice": {
+        "verdict": "Contradicted",
+        "offer": "Local preflight",
+        "checks": "Scope example and buyer evidence"
+      }
+    }
+  ]
+}

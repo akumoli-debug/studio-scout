@@ -26,6 +26,12 @@ def options(cmd):
     status=sub.add_parser("status")
     status.add_argument("group",nargs="?")
     status.add_argument("--all",action="store_true")
+    discuss=sub.add_parser("discuss",help="Read a fresh, internal agent conversation for one case")
+    discuss.add_argument("group")
+    engine=discuss.add_mutually_exclusive_group()
+    engine.add_argument("--ai",action="store_true",help="Add a free-form discussion with the on-device language model")
+    engine.add_argument("--hybrid",action="store_true",help="Challenge the rule-selected offer with local AI and reviewed history")
+    sub.add_parser("remember",help="Rebuild private aggregate memory from feedback-permitted final reviews")
     for name in ("sync","opt-out","log","authority-form"):
         child=sub.add_parser(name)
         child.add_argument("group")
@@ -44,6 +50,7 @@ def options(cmd):
     plan.add_argument("--coach-report",type=Path)
     plan.add_argument("--brief",type=Path,help="Recompute matching operator evidence for this buyer request")
     plan.add_argument("--out",type=Path)
+    plan.add_argument("--discuss",choices=channels.CHANNELS,help="Include peer review of one route per lead")
 
 
 def execute(a):
@@ -58,6 +65,10 @@ def execute(a):
                 for name,plan in entry["channels"].items():
                     if name in result["current_checks"]:
                         plan["operator_feedback"]=result["current_checks"][name]
+        if getattr(a,"discuss",None):
+            from .agents.conversation import discuss_route
+            for entry in result["rows"]:
+                entry["conversation"]=discuss_route(entry,a.discuss)
         if a.out:
             if a.out.exists() or a.out.is_symlink():
                 raise ValueError("Choose a fresh file for the internal planning report.")
@@ -84,6 +95,15 @@ def execute(a):
         if a.minutes is not None:
             cases.minutes(a.group,"verification",a.minutes)
         return checkpoints.verify_package(a.group,a.path,a.reviewer)
+    if a.operation=="remember":
+        from .agents import operator_memory
+        return dict(namespace="operator",counts=operator_memory.rebuild(),**cases.SAFE)
+    if a.operation=="discuss":
+        if getattr(a,"ai",False) or getattr(a,"hybrid",False):
+            from .agents import peer_ai
+            return peer_ai.discuss(a.group,challenge_offer=getattr(a,"hybrid",False))
+        from .agents.conversation import discuss_case
+        return discuss_case(a.group)
     if a.operation=="status":
         if bool(a.group)==a.all:
             raise ValueError("Choose either an org-N or --all.")

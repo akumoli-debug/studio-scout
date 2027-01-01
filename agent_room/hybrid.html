@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agent room · Offer review · Studio Scout</title>
+<style>
+:root {
+  --night:#101d32; --ink:#172b43; --muted:#516278; --paper:#fffdf6; --cream:#f9f3e3;
+  --line:#d9d8cc; --teal:#15635b; --gold:#ffcd71; --ochre:#865114;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--night); color-scheme:light;
+}
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; background:radial-gradient(#91abc31f 1px,transparent 1px) 0 0 / 14px 14px }
+main { margin:auto; width:min(1120px,94%); padding-bottom:30px }
+h1,h2,h3,p,ol,ul { margin:0 }
+h1,h2 { font:normal clamp(1.85rem,3.2vw,2.35rem)/1.14 Georgia,serif; letter-spacing:-.035em; margin:4px 0 9px }
+h2 { font-size:1.8rem }
+h3 { font-size:1.07rem; letter-spacing:-.02em }
+button,select { border:1px solid #abb3b2; background:var(--paper); color:inherit; border-radius:5px; padding:8px 12px;
+  cursor:pointer; font-family:inherit; font-size:.89rem; font-weight:600; line-height:1.35; min-height:42px }
+select { width:100%; min-width:0; text-overflow:ellipsis; padding-right:5px }
+button:hover:enabled,select:hover { border-color:var(--teal); color:var(--teal) }
+button:disabled { cursor:default; opacity:.42 }
+:focus-visible { outline:3px solid #348fcd; outline-offset:2px }
+[hidden] { display:none !important }
+.row { display:flex; gap:14px; align-items:center; justify-content:space-between }
+.label { font:700 .71rem/1.4 var(--mono); text-transform:uppercase; letter-spacing:.09em; color:var(--ochre) }
+header { color:#fff9e8; padding:21px 0 }
+.brand { font-size:1.26rem; font-weight:750; letter-spacing:-.04em }
+.brand span { border-left:1px solid #586578; padding-left:14px; font-weight:450; letter-spacing:-.02em }
+header .label { color:var(--gold) }
+section { background:var(--paper); border-radius:8px; overflow:hidden; box-shadow:0 5px 0 #081221; margin-bottom:20px }
+.intro { background:var(--cream); border-bottom:1px solid #cfcbbd; padding:23px 30px; gap:20px }
+.intro p { color:#415165; font-size:.94rem; max-width:72ch }
+.intro { align-items:flex-start }
+#answer { flex:1; min-width:0; align-self:center }
+#answer h1 { font-size:clamp(1.7rem,3vw,2.2rem); margin-bottom:12px }
+#answer strong { color:var(--ink) }
+#answer .note { margin-top:9px; font-size:.84rem }
+#picker { min-width:366px; width:40%; font-variant-numeric:tabular-nums }
+#phase { margin-bottom:10px }
+#links { display:flex; flex-wrap:wrap; gap:8px 18px; font-size:.86rem; margin-bottom:14px }
+#links a { color:#ffdc99; text-underline-offset:3px }
+#picker .label { margin-bottom:7px; display:block }
+#runs { display:grid; grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr)); gap:5px; align-items:center; font-size:.85rem }
+#runs .wave { text-align:center; font-size:.78rem; font-weight:650 }
+#runs button { width:100%; min-height:34px; text-align:center; font-weight:600; font-size:.85rem; padding:4px; font-variant-numeric:tabular-nums }
+#runs button[aria-pressed="true"] { color:white; background:var(--teal); border-color:var(--teal) }
+.body { padding:20px 30px }
+.note { color:var(--muted); font-size:.85rem }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; font-size:.92rem }
+th,td { border-bottom:1px solid var(--line); text-align:right; padding:10px 9px; vertical-align:middle }
+th:first-child { text-align:left; width:26% }
+th { font-weight:620 }
+thead th { color:var(--muted); font-size:.81rem; line-height:1.32 }
+tbody tr:last-child>* { border-bottom:0 }
+tr.selected { background:#e7f1ea; color:#104e47 }
+tr.control { background:#f6f4e9 }
+#score td:nth-child(2) { width:10%; font-weight:680 }
+#score .plot { width:22%; padding-inline:6px }
+.plot svg { display:block; width:100%; height:20px }
+#score td small { display:none }
+.mobile-only { display:none }
+#comparison { margin:17px 0 10px; border-left:3px solid var(--teal); padding:1px 0 1px 13px }
+#method { margin-top:14px; border-top:1px solid var(--line); padding-top:13px; font-size:.88rem }
+summary { cursor:pointer; color:var(--teal); font-weight:650 }
+#method ul { padding-left:21px; color:#415165 }
+#method li+li { margin-top:5px }
+caption { margin:13px 0 3px; text-align:left; color:var(--muted); font-size:.84rem }
+#guard { display:flex; gap:12px 28px; flex-wrap:wrap; color:var(--muted); margin:0 0 22px; font-size:.86rem }
+#guard strong { font:normal 1.5rem Georgia,serif; color:var(--ink); margin-right:6px }
+#guard span { display:flex; align-items:center }
+#switcher { width:min(47%,455px); flex:none; gap:7px; align-self:center }
+#switcher button { font-size:1.12rem; line-height:1 }
+#context { display:grid; grid-template-columns:1fr 1fr; gap:18px 30px; border-top:1px solid var(--line); padding-top:19px; overflow-wrap:anywhere }
+#context p { margin-top:5px; font-size:.94rem; white-space:pre-line }
+#context .label { color:var(--muted) }
+#context .wide { grid-column:1/-1 }
+#context .offers { background:#f3f2e9; display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:16px; padding:15px 18px }
+.offers p { font-weight:630 }
+.offers .arrow { font-size:1.35rem; color:var(--teal) }
+#context .challenge { padding-left:15px; border-left:3px solid #cf8f2c }
+#context .challenge .label { color:var(--ochre) }
+#context .claim { background:#f2f6ef; padding:17px 19px; display:grid; gap:12px 20px; grid-template-columns:1.7fr 1fr 1fr }
+.tag { display:inline-block; border-radius:3px; padding:4px 7px; font-weight:670; color:var(--ochre); background:#ffedc6 }
+.tag.supported { color:var(--teal); background:#dbece3 }
+#disagreement { color:var(--ochre); font-size:.86rem }
+#caution { margin-top:17px }
+footer { text-align:center; color:#becbd8; font-size:.82rem }
+@media(max-width:820px) {
+  .intro { display:block }
+  #picker,#switcher { width:100%; min-width:0; margin-top:16px }
+  #runs { gap:6px }
+  #runs button { min-height:39px }
+  #runs button,#runs .wave { font-size:.77rem }
+  .intro,.body { padding:17px }
+  .plot { display:none }
+  #context .claim { grid-template-columns:1fr 1fr }
+  #context .claim div:first-child { grid-column:1/-1 }
+}
+@media(max-width:600px) {
+  main { width:96% }
+  header { padding:14px 3px }
+  .brand { font-size:.96rem; gap:7px; white-space:nowrap }
+  .brand span { padding-left:7px }
+  .brand svg { width:25px }
+  header .label { font-size:.6rem; text-align:right; max-width:95px }
+  .body,.intro { padding:14px }
+  h2 { font-size:1.52rem }
+  #guard { display:grid; grid-template-columns:1fr 1fr; gap:6px }
+  #guard strong { font-size:1.2rem }
+  #guard span { font-size:.78rem }
+  #context { grid-template-columns:1fr; gap:15px }
+  #context .offers,#context .claim { gap:10px; padding:12px }
+  #context .offers { grid-template-columns:1fr }
+  .offers .arrow { display:none }
+  table { table-layout:fixed; font-size:.8rem; overflow-wrap:anywhere }
+  th,td { padding:8px 4px }
+  thead th { font-size:.73rem }
+  #score th:first-child { width:34% }
+  #score .bounds { display:none }
+  .full-label { display:none }
+  .mobile-only { display:block }
+  #score .mobile-only { overflow-wrap:normal }
+  #score-key { margin-top:10px }
+  #score td small { display:block; font-weight:400; font-size:.68rem }
+  #score th:nth-child(2) { width:26% }
+  #totals { min-width:490px }
+  .scroll { overflow:auto }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="row">
+    <div class="row brand"><svg width="34" height="29" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" shape-rendering="crispEdges">
+  <path fill="#ffcc75" d="M4 2h2V0h5v4h2V0h5v2h2v4h2v4h2v7h-2v2h-8v-2h-1v-3h-2v3h-1v2H2v-2H0v-7h2V6h2z"/>
+  <path fill="#b67637" d="M5 4h4v3H5v2H4V6h1zM15 4h4v2h1v3h-1V7h-4z"/>
+  <path fill="#203654" d="M2 11h2V9h4v2h1v4H8v2H4v-1H2zM15 11h1V9h4v2h2v5h-2v1h-4v-2h-1z"/>
+  <path fill="#fffcea" d="M3 11h3v2H5v1H3zM16 11h3v2h-1v1h-2z"/>
+  <path fill="#f4b958" d="M11 7h2v3h-2z"/>
+</svg>Studio Scout <span>Agent room</span></div>
+    <div class="label">Offline simulation</div>
+  </header>
+  <nav id="links" hidden aria-label="Related demos">
+    <a href="./index.html#research">← 30 studios</a>
+    <a href="./agent-room.html">Agent conversations</a>
+    <a href="./memory.html">Memory experiment</a>
+  </nav>
+  <section>
+    <div class="intro row">
+      <div id="answer" role="status">
+        <div class="label" id="runName"></div>
+        <h1 id="headline"></h1>
+        <p id="result"></p>
+        <p class="note" id="assumption"></p>
+      </div>
+      <div id="picker">
+        <label class="label" for="phase">Compare the two experiments</label>
+        <select id="phase">
+          <option value="Advisory">Follow-up · AI flags risks, all checks stay</option>
+          <option value="Initial">First test · AI selects checks and suggests offers</option>
+        </select>
+        <div id="runs" role="group" aria-label="Reviewed workflow by assumption and evaluation wave"></div>
+      </div>
+    </div>
+    <div class="body">
+      <table id="score" aria-label="Simulated outcomes by workflow">
+        <thead><tr>
+          <th scope="col">Workflow</th><th scope="col">Empty<br>batches</th>
+          <th class="plot" scope="col" style="text-align:center">50% cutoff</th>
+          <th class="bounds" scope="col">95% interval</th>
+          <th scope="col"><span class="full-label">Accepted per<br>100 contacted</span><span class="mobile-only">Wins /<br>100</span></th>
+          <th scope="col"><span class="full-label">Hours per<br>acceptance</span><span class="mobile-only">Hours /<br>win</span></th>
+        </tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <p id="score-key" class="mobile-only note">A win is an accepted delivery. Rates use 100 contacted studios. The smaller figures show 95% intervals.</p>
+      <p id="comparison"></p>
+      <p class="note">Each batch starts with the same 30 studio profiles. Of those, 25 are eligible and 5 stay on hold. All conversations and outcomes are simulated. The two experiments use different draws. Compare workflows within each table.</p>
+      <details id="method">
+        <summary>Workflow differences, stage counts and limits</summary>
+        <ul>
+          <li>The original rules choose a question and offer based on the studio’s concern. Preparation adds an optional equivalent example and lets a seller indicate a fee. The simulation assumes partial flexibility.</li>
+          <li>The buyer can define a passing example, itemize a quote and prepare a decision packet. The full rules-only workflow adds all three checks to preparation. The AI selects checks either alone or with preparation in the hybrid workflow.</li>
+          <li>In the first experiment the model could leave out a check. Two simulated observations after scoping had to agree with its alternative to change an offer. In the follow-up, the team kept all three checks and the original offer. The model could only raise a concern.</li>
+          <li>Operator time includes three minutes per AI selection review and three per offer challenge. It excludes model runtime. The simulation gives no credit for a warning unless it changes a decision.</li>
+          <li>An empty batch has zero accepted deliveries after 365 days. The target requires the upper end of each wave’s 95% interval to fall below 50%. The pooled view combines the two waves. Intervals describe simulation noise only.</li>
+          <li>The simulation scores workflow choices. It cannot measure the quality of AI wording or how real buyers and studios might respond.</li>
+        </ul>
+        <div class="scroll">
+          <table id="totals">
+            <caption id="caption"></caption>
+            <thead><tr><th scope="col">Workflow</th><th scope="col">Contacted</th><th scope="col">Offer changes</th><th scope="col">Quoted</th><th scope="col">Signed</th><th scope="col">Accepted</th></tr></thead>
+            <tbody id="stages"></tbody>
+          </table>
+        </div>
+      </details>
+    </div>
+  </section>
+  <section>
+    <div class="intro row">
+      <div>
+        <div id="number" class="label"></div>
+        <h2>Inspect the offer challenge</h2>
+        <p id="guard-description"></p>
+      </div>
+      <div class="row" id="switcher">
+        <button type="button" id="prev" aria-label="Previous challenge">←</button>
+        <select id="scenario" aria-label="Fictional offer challenge"></select>
+        <button type="button" id="next" aria-label="Next challenge">→</button>
+      </div>
+    </div>
+    <div class="body">
+      <div id="guard" aria-label="Claim review across all cases"></div>
+      <div id="context">
+        <div><div class="label">Studio concern</div><p id="studio"></p></div>
+        <div><div class="label">Buyer need</div><p id="buyer"></p></div>
+        <div class="wide offers">
+          <div><div class="label">Original offer</div><p id="original"></p></div>
+          <span aria-hidden="true" class="arrow">→</span>
+          <div><div class="label" id="nomination">Alternative under review</div><p id="alternative"></p></div>
+        </div>
+        <div class="challenge"><div class="label">AI challenge</div><p id="challenge"></p></div>
+        <div><div class="label">Earlier simulated evidence</div><p id="memory"></p></div>
+        <div><div class="label">Model’s priority</div><p id="checks"></p></div>
+        <div><div class="label">Follow-up review</div><p>Keep the scope example, itemized quote and buyer evidence. Verify any alternative before changing the offer.</p></div>
+        <div class="wide claim">
+          <div><div class="label">Claim under review</div><p id="claim"></p></div>
+          <div><div class="label">Model verdict</div><p id="verdict"></p></div>
+          <div><div class="label">Independent label</div><p id="expected"></p></div>
+          <strong class="wide" id="disagreement" hidden></strong>
+        </div>
+      </div>
+      <p class="note" id="caution">A flag means the model marked a claim contradicted or unverified. Each independent label uses only the current fictional record. Earlier outcomes cannot establish facts about this case. AI statements may be wrong. People still review outreach, rights, commercial terms and final acceptance.</p>
+    </div>
+  </section>
+  <footer>Offline review only. No messages sent, funds committed or rights cleared.</footer>
+</main>
+<script id="cases" type="application/json"><!--SCOUT_JSON--></script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const {results,cases,guard} = JSON.parse(el('cases').textContent);
+if (location.pathname.endsWith('/hybrid.html')) el('links').hidden = false;
+const two = n => String(n).padStart(2,'0');
+const fmt = (x,d=0) => Number.isFinite(x) ? x.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}) : '—';
+function pct(x) {
+  if (!Number.isFinite(x)) return '—';
+  if (x!==0.5 && Math.abs(x-0.5)<0.00005) return x<0.5 ? '<50%' : '>50%';
+  return fmt(100*x,2)+'%';
+}
+function node(tag,text,cls) {
+  const n = document.createElement(tag);
+  if (text != null) n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+}
+function arm(run,id) { return run.arms.find(a=>a.id===id); }
+const descriptions = {
+  'Moderate':'A stated need identifies the real issue 70% of the time. A matching check resolves 30% of remaining disagreements.',
+  'Half overlap':'Half the matching checks duplicate existing work. All still cost time.',
+  'No extra benefit':'Additional preparation and checks still cost time. They do not improve willingness to agree.'
+};
+const buttons = new Map();
+let current;
+function target(run) { return arm(run,'protected') || arm(run,'reviewed'); }
+function picker() {
+  const box = el('runs');
+  box.replaceChildren();
+  buttons.clear();
+  const study = results.filter(r=>r.phase===el('phase').value);
+  const waves = [...new Set(results.map(r=>r.wave))];
+  const worlds = [...new Set(results.map(r=>r.world))];
+  box.style.gridTemplateColumns = 'minmax(0,1.5fr) repeat('+waves.length+',minmax(0,1fr))';
+  box.append(node('span','Scenario','wave'));
+  for (const wave of waves) box.append(node('span',({Validation:'Run 1',Replication:'Run 2',Pooled:'Both'})[wave],'wave'));
+  for (const world of worlds) {
+    box.append(node('span',world));
+    for (const wave of waves) {
+      const run = study.find(r=>r.world===world && r.wave===wave);
+      if (!run) { box.append(node('span','—')); continue; }
+      const reviewed = target(run);
+      const button = node('button',pct(reviewed.empty_rate));
+      button.title = world+' · '+wave+' · '+pct(reviewed.empty_rate)+' empty · 95% upper bound '+pct(reviewed.interval[1]);
+      button.setAttribute('aria-label',button.title);
+      button.onclick = ()=>selectRun(run);
+      buttons.set(run,button);
+      box.append(button);
+    }
+  }
+  selectRun(study.find(r=>r.world===(current?.world || 'Moderate') && r.wave===(current?.wave || 'Pooled')) || study[0]);
+}
+function plot(a) {
+  const cell = node('td',null,'plot');
+  cell.setAttribute('aria-hidden','true');
+  const svg = document.createElementNS('http://www.w3.org/2000/svg','svg');
+  svg.setAttribute('viewBox','0 0 240 20');
+  svg.setAttribute('preserveAspectRatio','none');
+  function rect(x,y,width,height,fill) {
+    const r = document.createElementNS(svg.namespaceURI,'rect');
+    for (const [k,v] of Object.entries({x,y,width,height,fill})) r.setAttribute(k,v);
+    svg.append(r);
+  }
+  rect(0,6,240,8,'#e3e6de');
+  rect(0,6,240*a.empty_rate,8,['reviewed','protected'].includes(a.id)?'#22776b':'#71859b');
+  rect(119,0,2,20,'#ad6713');
+  const [lo,hi] = a.interval;
+  rect(240*lo,9,240*(hi-lo),2,'#162c43');
+  for (const x of [lo,hi]) rect(x*240-1,3,2,14,'#162c43');
+  cell.append(svg);
+  return cell;
+}
+function resultRow(a) {
+  const row = node('tr');
+  if (['reviewed','protected'].includes(a.id)) row.className='selected';
+  if (a.id==='full' || a.id==='rules') row.className='control';
+  const label = node('th',a.title);
+  label.scope = 'row';
+  row.append(label);
+  return row;
+}
+function comparison(reviewed,full) {
+  if (!full) return 'This run has no full rules-only comparison.';
+  if (reviewed.id==='protected') {
+    const cost = [reviewed.hours,full.hours].every(Number.isFinite)
+      ? ' Reviewing AI suggestions added '+fmt(60*(reviewed.hours-full.hours))+' minutes per accepted delivery.' : '';
+    return 'AI could flag a risk. The original offer and all three checks stayed in place, so the two full workflows produced the same deliveries by design.'+cost;
+  }
+  const gap = reviewed.empty_rate-full.empty_rate;
+  const text = gap===0 ? 'The reviewed and full rules-only workflows had the same empty batch rate.'
+    : 'The reviewed workflow’s empty batch rate was '+fmt(Math.abs(gap)*100,2)+' percentage points '+
+      (gap<0?'lower':'higher')+' than the rate with all three checks and no AI.';
+  if (![reviewed.per100,full.per100].every(Number.isFinite)) return text;
+  const rate = reviewed.per100-full.per100;
+  const delivery = rate===0 ? 'Both had the same acceptance rate.'
+    : 'The reviewed workflow averaged '+fmt(Math.abs(rate),3)+(rate<0?' fewer':' more')+' simulated acceptances per 100 contacted.';
+  return text+' '+delivery+' '+(gap>=0 && rate<=0 ? 'AI showed no gain on either outcome.' : 'These differences describe this simulation only.');
+}
+function selectRun(run) {
+  current = run;
+  for (const [r,button] of buttons) button.setAttribute('aria-pressed',String(run===r));
+  const reviewed = target(run);
+  const upper = reviewed.interval[1];
+  const both = run.wave==='Pooled';
+  const waves = results.filter(r=>r.phase===run.phase && r.world===run.world && r.wave!=='Pooled');
+  const passed = both ? waves.every(r=>target(r).interval[1]<0.5) : upper<0.5;
+  el('runName').textContent = run.world+' · '+({Validation:'Run 1',Replication:'Run 2',Pooled:'Both runs'})[run.wave]+' · '+fmt(run.runs)+' batches';
+  el('headline').textContent = passed ? (both ? 'Empty batches stayed below 50% in both runs' : 'This run cleared the 50% target')
+    : reviewed.empty_rate<0.5 ? 'The estimate is below 50%, but the test is inconclusive'
+    : 'Empty batches missed the 50% target';
+  el('result').replaceChildren(node('strong',pct(reviewed.empty_rate)),' of simulated batches had zero accepted deliveries. The upper end of the 95% interval was ',node('strong',pct(upper)),'.');
+  el('assumption').textContent = descriptions[run.world] || '';
+  el('rows').replaceChildren();
+  el('stages').replaceChildren();
+  for (const a of run.arms) {
+    const interval = a.interval.map(pct).join('–');
+    const rate = node('td',pct(a.empty_rate));
+    rate.append(node('small',interval));
+    const row = resultRow(a);
+    row.append(rate,plot(a),node('td',interval,'bounds'),node('td',fmt(a.per100,2)),node('td',fmt(a.hours,2)));
+    el('rows').append(row);
+    const counts = resultRow(a);
+    for (const k of ['contacted','changes','quoted','signed','accepted']) counts.append(node('td',fmt(a[k])));
+    el('stages').append(counts);
+  }
+  el('caption').textContent = 'Totals across '+fmt(run.runs)+' simulated batches. Offer changes count corroborated revisions in the simulation.';
+  el('comparison').textContent = comparison(reviewed,arm(run,'full') || arm(run,'rules'));
+}
+function show(index) {
+  el('scenario').selectedIndex = index;
+  el('prev').disabled = index===0;
+  el('next').disabled = index===cases.length-1;
+  el('number').textContent = 'Fictional case '+two(index+1)+' / '+two(cases.length);
+  const c = cases[index];
+  el('nomination').textContent = c.original===c.alternative ? 'Model kept the original' : 'Alternative under review';
+  for (const k of ['studio','buyer','original','alternative','memory','challenge','checks','claim']) el(k).textContent = c[k];
+  for (const k of ['verdict','expected']) {
+    el(k).textContent = c[k];
+    el(k).className = c[k]==='Supported' ? 'tag supported' : 'tag';
+  }
+  const warning = el('disagreement');
+  warning.hidden = c.verdict===c.expected;
+  warning.textContent = c.verdict==='Supported' ? 'The model missed an unsupported claim.'
+    : c.expected==='Supported' ? 'The model flagged a supported claim.'
+    : 'The model flagged this claim but assigned the wrong reason.';
+}
+function guardSummary() {
+  el('guard-description').textContent = 'Compare the model’s verdict with each fictional record. It flagged '+guard.flagged+' of '+guard.total+' claims, including '+guard.false_positives+' supported by the record.';
+  const entries = [
+    [guard.correct+'/'+guard.total,'exact matches'],[guard.flagged,'flagged'],[guard.unsupported,'actually unsupported'],
+    [guard.false_positives,'false positives'],[guard.missed,'missed']
+  ];
+  for (const [value,label] of entries) {
+    const span = node('span');
+    span.append(node('strong',value),label);
+    el('guard').append(span);
+  }
+}
+el('phase').onchange = picker;
+picker();
+guardSummary();
+cases.forEach((c,i)=>el('scenario').add(new Option(two(i+1)+' · '+c.label,i)));
+el('scenario').onchange = ()=>show(el('scenario').selectedIndex);
+el('prev').onclick = ()=>show(el('scenario').selectedIndex-1);
+el('next').onclick = ()=>show(el('scenario').selectedIndex+1);
+show(0);
+</script>
+</body>
+</html>

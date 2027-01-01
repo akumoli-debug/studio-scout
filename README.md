@@ -2,7 +2,7 @@
 
 Studio Scout helps a data acquisition team decide **which game studios to pursue, who might introduce them and when to stop**. It turns public evidence into questions about licensing game code, original artwork and production records for AI evaluation.
 
-**[Open the partner map →](https://akumoli-debug.github.io/studio-scout/#partners)**
+**[Open the partner map →](https://akumoli-debug.github.io/studio-scout/#partners)** · **[Test the AI offer review →](https://akumoli-debug.github.io/studio-scout/hybrid.html)**
 
 Try declining Hooded Horse. Mohawk Games loses its only documented partner route in this sample. Unfrozen still has two. That distinction tells a researcher where to look for a direct business contact and where another introduction might work.
 
@@ -23,10 +23,22 @@ These are research leads. No partner has agreed to introduce anyone, no studio h
 
 ## How the agents work together
 
+[Compare the AI discussions with and without memory](https://akumoli-debug.github.io/studio-scout/memory.html). In the offline experiment, two agents discuss each fictional brief and a third picks a question, an offer and a fee structure. The reader can see which suggestions were unsupported and how the choices fared against the original commercial rules.
+
+[Follow a conversation between agents](https://akumoli-debug.github.io/studio-scout/agent-room.html) in eight offline examples. In the first case, the call coach flags a security concern. The approach agent revises its pricing question so the studio can respond without transferring files. In another, the rights check stops a referral before anyone drafts a question.
+
 1. **Scout** checks evidence, title, staffing and exclusions. A score ranks research priority only.
 2. **Referral planner** counts each studio once, flags overlap and proposes the next person to verify. Existing accounts, previous referrals and declined partners can be removed locally.
 3. **Call coach and scope reviewer** use approved feedback to suggest what to ask. The studio confirms tools, years, volume, ownership and permitted uses. A person reviews each introduction and commercial offer.
 4. **Delivery reviewer** checks the signed inventory against local files. Separate human reviews decide acceptance. Studio Scout cannot email, sign contracts or pay anyone.
+
+## Does a second opinion improve the offer?
+
+[Inspect the 16 challenges and compare workflows](https://akumoli-debug.github.io/studio-scout/hybrid.html). The commercial agent checks the proposed offer against earlier outcomes. A second agent challenges a claim, such as whether the studio can license the artwork. A person checks the evidence and decides what to do.
+
+The model disputed all 16 claims, including six that the record supported. It also left the itemized quote out of every recommendation. The first hybrid missed the target with **50.15%** of simulated batches ending without an accepted delivery.
+
+In a follow-up on the same 30 profiles, the team kept all three buyer checks and made AI optional. Under moderate assumptions, empty batches fell from **54.65% to 47.80%**. The same checks without AI matched that result and saved 17 minutes per accepted delivery. When half the work overlapped, the empty rate was **50.59%**. [Read the test design and limitations](RUN_REPORT.md#hybrid-offer-review) or [replay it offline](agent_room/README.md#repeat-the-hybrid-experiment).
 
 ## Try a licensing deal
 

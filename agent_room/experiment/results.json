@@ -1,0 +1,460 @@
+{
+  "namespace": "simulation",
+  "synthetic": true,
+  "human_review_only": true,
+  "sending_enabled": false,
+  "purchase_enabled": false,
+  "approved_for_contact": false,
+  "clearance_granted": false,
+  "automatic_activation": false,
+  "runs": 1000,
+  "seed": 5042,
+  "horizon_days": 365,
+  "studios": 30,
+  "eligible": 25,
+  "held": 5,
+  "baseline": "adaptive",
+  "worlds": {
+    "base": {
+      "adaptive": {
+        "called": 4757,
+        "scoped": 2057,
+        "quoted": 1549,
+        "signed": 855,
+        "delivered": 791,
+        "accepted": 578,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 561,
+        "empty_rate": 0.561,
+        "per100_contacted": 2.861952861952862,
+        "operator_hours_per_batch": 17.400216666666665,
+        "operator_hours_per_acceptance": 30.104181084198384,
+        "units_per_acceptance": 118.33910034602076,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 30.241349480968857
+      },
+      "control": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.341566666666665,
+        "operator_hours_per_acceptance": 34.331022408963584,
+        "units_per_acceptance": 118.31932773109244,
+        "paired_delta_per100": -0.5050505050505051,
+        "paired_mc95_per100": [
+          -0.6120085057566563,
+          -0.39809250434435384
+        ],
+        "paired_empty_delta": 0.064,
+        "paired_empty_mc95": [
+          0.04691536681426578,
+          0.08108463318573422
+        ],
+        "hours_if_one_extra_minute_per_call": 34.49758403361344
+      },
+      "cold": {
+        "called": 4757,
+        "scoped": 1946,
+        "quoted": 1289,
+        "signed": 701,
+        "delivered": 642,
+        "accepted": 468,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.3172905525846703,
+        "operator_hours_per_batch": 16.604833333333332,
+        "operator_hours_per_acceptance": 35.480413105413106,
+        "units_per_acceptance": 102.86324786324786,
+        "paired_delta_per100": -0.5446623093681917,
+        "paired_mc95_per100": [
+          -0.6719197515702234,
+          -0.4174048671661601
+        ],
+        "paired_empty_delta": 0.064,
+        "paired_empty_mc95": [
+          0.044596791737166484,
+          0.08340320826283351
+        ],
+        "hours_if_one_extra_minute_per_call": 35.64982193732194
+      },
+      "memory": {
+        "called": 4757,
+        "scoped": 1982,
+        "quoted": 1330,
+        "signed": 751,
+        "delivered": 694,
+        "accepted": 504,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 607,
+        "empty_rate": 0.607,
+        "per100_contacted": 2.4955436720142603,
+        "operator_hours_per_batch": 16.8927,
+        "operator_hours_per_acceptance": 33.5172619047619,
+        "units_per_acceptance": 102.3015873015873,
+        "paired_delta_per100": -0.3664091899386017,
+        "paired_mc95_per100": [
+          -0.4764577245135692,
+          -0.2563606553636342
+        ],
+        "paired_empty_delta": 0.046,
+        "paired_empty_mc95": [
+          0.029606857851238233,
+          0.062393142148761765
+        ],
+        "hours_if_one_extra_minute_per_call": 33.67457010582011
+      },
+      "lookup": {
+        "called": 4757,
+        "scoped": 1979,
+        "quoted": 1437,
+        "signed": 809,
+        "delivered": 748,
+        "accepted": 537,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 586,
+        "empty_rate": 0.586,
+        "per100_contacted": 2.6589423648247177,
+        "operator_hours_per_batch": 17.0854,
+        "operator_hours_per_acceptance": 31.816387337057726,
+        "units_per_acceptance": 111.57355679702049,
+        "paired_delta_per100": -0.2030104971281442,
+        "paired_mc95_per100": [
+          -0.28831996543074484,
+          -0.11770102882554356
+        ],
+        "paired_empty_delta": 0.025,
+        "paired_empty_mc95": [
+          0.011360959585681132,
+          0.03863904041431887
+        ],
+        "hours_if_one_extra_minute_per_call": 31.964028553693357
+      }
+    },
+    "flat": {
+      "adaptive": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.928433333333334,
+        "operator_hours_per_acceptance": 35.56393557422969,
+        "units_per_acceptance": 118.31932773109244,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 35.730497198879554
+      },
+      "control": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.341566666666665,
+        "operator_hours_per_acceptance": 34.331022408963584,
+        "units_per_acceptance": 118.31932773109244,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 34.49758403361344
+      },
+      "cold": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.659583333333334,
+        "operator_hours_per_acceptance": 34.999124649859944,
+        "units_per_acceptance": 102.89915966386555,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 35.1656862745098
+      },
+      "memory": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.818933333333334,
+        "operator_hours_per_acceptance": 35.33389355742297,
+        "units_per_acceptance": 99.87394957983193,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 35.50045518207283
+      },
+      "lookup": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.845233333333333,
+        "operator_hours_per_acceptance": 35.3891456582633,
+        "units_per_acceptance": 109.59033613445378,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 35.55570728291317
+      }
+    },
+    "scrambled": {
+      "adaptive": {
+        "called": 4757,
+        "scoped": 1937,
+        "quoted": 1408,
+        "signed": 730,
+        "delivered": 674,
+        "accepted": 494,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 611,
+        "empty_rate": 0.611,
+        "per100_contacted": 2.446028916617152,
+        "operator_hours_per_batch": 16.998883333333332,
+        "operator_hours_per_acceptance": 34.41069500674764,
+        "units_per_acceptance": 118.21862348178138,
+        "paired_delta_per100": 0.0,
+        "paired_mc95_per100": [
+          0.0,
+          0.0
+        ],
+        "paired_empty_delta": 0.0,
+        "paired_empty_mc95": [
+          0.0,
+          0.0
+        ],
+        "hours_if_one_extra_minute_per_call": 34.57118758434548
+      },
+      "control": {
+        "called": 4757,
+        "scoped": 1914,
+        "quoted": 1387,
+        "signed": 704,
+        "delivered": 650,
+        "accepted": 476,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 625,
+        "empty_rate": 0.625,
+        "per100_contacted": 2.356902356902357,
+        "operator_hours_per_batch": 16.341566666666665,
+        "operator_hours_per_acceptance": 34.331022408963584,
+        "units_per_acceptance": 118.31932773109244,
+        "paired_delta_per100": -0.08912655971479501,
+        "paired_mc95_per100": [
+          -0.16659494626692015,
+          -0.011658173162669861
+        ],
+        "paired_empty_delta": 0.014,
+        "paired_empty_mc95": [
+          0.0010213293326206824,
+          0.026978670667379318
+        ],
+        "hours_if_one_extra_minute_per_call": 34.49758403361344
+      },
+      "cold": {
+        "called": 4757,
+        "scoped": 1931,
+        "quoted": 1281,
+        "signed": 697,
+        "delivered": 640,
+        "accepted": 463,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 628,
+        "empty_rate": 0.628,
+        "per100_contacted": 2.292533174886116,
+        "operator_hours_per_batch": 16.579166666666666,
+        "operator_hours_per_acceptance": 35.80813534917207,
+        "units_per_acceptance": 103.75809935205183,
+        "paired_delta_per100": -0.15349574173103586,
+        "paired_mc95_per100": [
+          -0.2675769281534876,
+          -0.03941455530858413
+        ],
+        "paired_empty_delta": 0.017,
+        "paired_empty_mc95": [
+          -0.0010485880092911716,
+          0.03504858800929117
+        ],
+        "hours_if_one_extra_minute_per_call": 35.979373650107995
+      },
+      "memory": {
+        "called": 4757,
+        "scoped": 1940,
+        "quoted": 1281,
+        "signed": 706,
+        "delivered": 652,
+        "accepted": 477,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 624,
+        "empty_rate": 0.624,
+        "per100_contacted": 2.3618538324420677,
+        "operator_hours_per_batch": 16.75945,
+        "operator_hours_per_acceptance": 35.13511530398323,
+        "units_per_acceptance": 101.38364779874213,
+        "paired_delta_per100": -0.08417508417508417,
+        "paired_mc95_per100": [
+          -0.17966242543161465,
+          0.011312257081446309
+        ],
+        "paired_empty_delta": 0.013,
+        "paired_empty_mc95": [
+          -0.0022945183608995,
+          0.0282945183608995
+        ],
+        "hours_if_one_extra_minute_per_call": 35.301327742837174
+      },
+      "lookup": {
+        "called": 4757,
+        "scoped": 1921,
+        "quoted": 1353,
+        "signed": 729,
+        "delivered": 675,
+        "accepted": 495,
+        "contacted": 20196,
+        "verified": 4432,
+        "empty": 613,
+        "empty_rate": 0.613,
+        "per100_contacted": 2.450980392156863,
+        "operator_hours_per_batch": 16.85333333333333,
+        "operator_hours_per_acceptance": 34.04713804713805,
+        "units_per_acceptance": 109.38383838383838,
+        "paired_delta_per100": 0.004951475539710834,
+        "paired_mc95_per100": [
+          -0.06705873451349585,
+          0.07696168559291752
+        ],
+        "paired_empty_delta": 0.002,
+        "paired_empty_mc95": [
+          -0.010401711012438405,
+          0.014401711012438406
+        ],
+        "hours_if_one_extra_minute_per_call": 34.2073063973064
+      }
+    }
+  },
+  "memory_vs_cold": {
+    "base": {
+      "paired_delta_per100": 0.17825311942959002,
+      "paired_mc95_per100": [
+        0.06390245810606536,
+        0.29260378075311466
+      ]
+    },
+    "flat": {
+      "paired_delta_per100": 0.0,
+      "paired_mc95_per100": [
+        0.0,
+        0.0
+      ]
+    },
+    "scrambled": {
+      "paired_delta_per100": 0.06932065755595168,
+      "paired_mc95_per100": [
+        -0.03958684826402366,
+        0.178228163375927
+      ]
+    }
+  },
+  "comparison": "Policy minus saved adaptive rules. Paired 95% intervals measure simulation noise only.",
+  "limits": "New draws on the same studio profiles. Only the selected menu choices affect outcomes. Operator hours exclude model runtime and any additional review of its advice.",
+  "memory_changes": 12,
+  "contexts": 16,
+  "training_runs": 2000,
+  "training_seed": 5041,
+  "selector": "Two on-device free-form turns followed by one constrained model selection per context."
+}

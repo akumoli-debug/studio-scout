@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agent room · Memory experiment · Studio Scout</title>
+<style>
+:root {
+  --night:#101d32; --ink:#172b43; --muted:#516278; --paper:#fffdf6; --cream:#f9f3e3;
+  --line:#d9d8cc; --teal:#15635b; --gold:#ffcd71; --ochre:#865114;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--night); color-scheme:light;
+}
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; background:radial-gradient(#91abc31f 1px,transparent 1px) 0 0 / 14px 14px }
+main { margin:auto; width:min(1120px,94%); padding-bottom:30px }
+h1,h2,h3,p,ol,ul { margin:0 }
+h1,h2 { font:normal clamp(1.85rem,3.2vw,2.35rem)/1.14 Georgia,serif; letter-spacing:-.035em; margin:4px 0 9px }
+h2 { font-size:1.8rem }
+h3 { font-size:1.07rem; letter-spacing:-.02em }
+button,select { border:1px solid #abb3b2; background:var(--paper); color:inherit; border-radius:5px; padding:8px 12px;
+  cursor:pointer; font-family:inherit; font-size:.89rem; font-weight:600; line-height:1.35; min-height:42px }
+select { width:100%; min-width:0; text-overflow:ellipsis; padding-right:5px }
+button:hover:enabled,select:hover { border-color:var(--teal); color:var(--teal) }
+button:disabled { cursor:default; opacity:.42 }
+:focus-visible { outline:3px solid #348fcd; outline-offset:2px }
+[hidden] { display:none !important }
+.row { display:flex; gap:14px; align-items:center; justify-content:space-between }
+.label { font:700 .71rem/1.4 var(--mono); text-transform:uppercase; letter-spacing:.09em; color:var(--ochre) }
+header { color:#fff9e8; padding:21px 0 }
+.brand { font-size:1.26rem; font-weight:750; letter-spacing:-.04em }
+.brand span { border-left:1px solid #586578; padding-left:14px; font-weight:450; letter-spacing:-.02em }
+header .label { color:var(--gold) }
+section { background:var(--paper); border-radius:8px; overflow:hidden; box-shadow:0 5px 0 #081221; margin-bottom:20px }
+.intro { background:var(--cream); border-bottom:1px solid #cfcbbd; padding:23px 30px; gap:20px }
+.intro p { color:#415165; font-size:.94rem; max-width:72ch }
+#worldPick { flex:none; width:245px }
+#worldPick select { margin-top:5px }
+.body { padding:20px 30px }
+#assumption { font-size:.88rem; margin-bottom:11px; color:var(--muted) }
+table { width:100%; table-layout:fixed; border-collapse:collapse; font-size:.91rem; font-variant-numeric:tabular-nums; overflow-wrap:anywhere }
+th,td { border-bottom:1px solid var(--line); padding:8px 13px; text-align:center }
+th { font-weight:650 }
+tbody th { color:var(--muted); font-weight:500 }
+th:first-child { text-align:left; padding-left:0; width:27% }
+tbody tr:last-child>* { border-bottom:none }
+#score tr>:last-child { background:#e9f3ec; color:#124f49 }
+#score .primary td { font:normal 2.2rem/1.2 Georgia,serif; font-variant-numeric:tabular-nums }
+.primary th { color:var(--ink); font-weight:680 }
+#score small { display:block; font-size:.8rem; color:var(--muted); margin-top:2px }
+#interpretation { border-left:3px solid var(--teal); padding:1px 0 1px 13px; margin:18px 0 9px; color:#124f49 }
+.note { color:var(--muted); font-size:.85rem }
+details { border-top:1px solid var(--line); margin-top:17px; padding-top:13px; font-size:.89rem }
+summary { color:var(--teal); cursor:pointer; font-weight:650 }
+#totals { margin:13px 0 }
+caption { text-align:left; font-size:.88rem; color:var(--muted); margin:4px 0 }
+ul { padding-left:20px; color:var(--muted) }
+li+li { margin-top:6px }
+#switcher { width:min(51%,500px); gap:7px; flex:none }
+#switcher button { font-size:1.15rem; line-height:1 }
+#caseText { display:grid; grid-template-columns:1fr 1fr; gap:18px 28px; margin-bottom:15px; overflow-wrap:anywhere }
+#caseText p { margin-top:4px }
+#caseText .label { color:var(--muted) }
+#lesson { grid-column:1/-1; border-left:3px solid #d29632; background:#fcf3d9; padding:12px 17px }
+#lesson .label { color:var(--ochre) }
+#choices td,#choices thead th { text-align:left; vertical-align:top }
+#choices th:first-child { width:17% }
+#choices td.changed { background:#e9f3ec; color:#124f49; font-weight:650 }
+#choices .change { display:block; font:600 .7rem var(--mono); letter-spacing:.025em; text-transform:uppercase; margin:5px 0 1px }
+#choiceNote { margin:12px 0 21px }
+.transcripts { display:grid; grid-template-columns:1fr 1fr; gap:30px; border-top:1px solid var(--line); padding-top:17px; margin-top:13px }
+.transcripts article { min-width:0; overflow-wrap:anywhere }
+ol { list-style:none; padding:0 }
+ol li { display:grid; grid-template-columns:30px 1fr; gap:13px; padding:15px 0; border-bottom:1px solid #e4e6de }
+ol li:last-child { border:0 }
+ol li+li { margin:0 }
+.turn { border-radius:50%; background:#edf0eb; color:#425466; font:600 .75rem/30px var(--mono); height:30px; text-align:center }
+#withMemory .turn { background:#deeee6; color:var(--teal) }
+ol p { margin-top:4px; font-size:.93rem; white-space:pre-line }
+ol strong { font-size:.88rem }
+.reviewNote { padding:8px 12px; color:#76480f; background:#fff0ce; border-left:3px solid #d29632 }
+footer { text-align:center; color:#becbd8; font-size:.82rem }
+@media (max-width:760px) {
+  .intro { display:block }
+  #worldPick { display:block; width:100%; margin-top:12px }
+  #switcher { width:100%; margin-top:12px }
+  .body,.intro { padding:17px }
+  table { font-size:.84rem }
+  th,td { padding:8px }
+  .transcripts { grid-template-columns:1fr; gap:14px }
+  .transcripts article+article { border-top:1px solid var(--line); padding-top:16px }
+}
+@media (max-width:520px) {
+  main { width:96% }
+  header { padding:14px 3px }
+  .brand { font-size:.97rem; gap:7px; white-space:nowrap }
+  .brand span { padding-left:7px }
+  .brand svg { width:25px }
+  header .label { font-size:.6rem; text-align:right; max-width:95px }
+  #caseText { grid-template-columns:1fr; gap:10px }
+  .body,.intro { padding:14px }
+  h1 { font-size:1.7rem }
+  h2 { font-size:1.5rem }
+  #score .primary td { font-size:1.45rem }
+  #score small { font-size:.72rem }
+  table { font-size:.77rem; line-height:1.35 }
+  th,td { padding:8px 4px }
+  #choices, #choices tbody, #choices tr, #choices td, #choices th { display:block; width:100%; font-size:.9rem }
+  #choices thead { display:none }
+  #choices th:first-child { width:100%; font-weight:700; color:var(--ink); padding-top:15px }
+  #choices td { display:grid; grid-template-columns:37% 1fr; gap:0 7px; border:0 }
+  #choices td::before { content:attr(data-name); font-size:.81rem; color:var(--muted); font-weight:500 }
+  #choices td .change { grid-column:2 }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="row">
+    <div class="row brand"><svg width="34" height="29" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" shape-rendering="crispEdges">
+  <path fill="#ffcc75" d="M4 2h2V0h5v4h2V0h5v2h2v4h2v4h2v7h-2v2h-8v-2h-1v-3h-2v3h-1v2H2v-2H0v-7h2V6h2z"/>
+  <path fill="#b67637" d="M5 4h4v3H5v2H4V6h1zM15 4h4v2h1v3h-1V7h-4z"/>
+  <path fill="#203654" d="M2 11h2V9h4v2h1v4H8v2H4v-1H2zM15 11h1V9h4v2h2v5h-2v1h-4v-2h-1z"/>
+  <path fill="#fffcea" d="M3 11h3v2H5v1H3zM16 11h3v2h-1v1h-2z"/>
+  <path fill="#f4b958" d="M11 7h2v3h-2z"/>
+</svg>Studio Scout <span>Agent room</span></div>
+    <div class="label">Offline simulation</div>
+  </header>
+  <section>
+    <div class="intro row">
+      <div>
+        <div class="label">Memory experiment</div>
+        <h1>What changes when agents remember?</h1>
+        <p id="overview"></p>
+      </div>
+      <label id="worldPick"><span class="label">Market assumptions</span>
+        <select id="world"></select>
+      </label>
+    </div>
+    <div class="body">
+      <p id="assumption"></p>
+      <table id="score" aria-label="Simulated outcomes by approach">
+        <thead><tr><th scope="col">Simulated results</th><th scope="col">Original adaptive</th><th scope="col">Peer AI</th><th scope="col">Peer AI with memory</th></tr></thead>
+        <tbody id="metrics"></tbody>
+      </table>
+      <p id="interpretation" role="status"></p>
+      <p class="note">Live impact is unknown. The simulator scores the selected question, offer and price structure. It does not grade the dialogue. Hours exclude model runtime and extra human review.</p>
+      <details id="methods">
+        <summary>How the test works and where cases stopped</summary>
+        <table id="totals">
+          <caption id="batch"></caption>
+          <thead><tr><th scope="col">Stage</th><th scope="col">Original adaptive</th><th scope="col">Peer AI</th><th scope="col">With memory</th><th scope="col">Fixed plan</th></tr></thead>
+          <tbody id="stages"></tbody>
+        </table>
+        <p class="note" id="lookup"></p>
+        <ul>
+          <li id="seeds"></li>
+          <li>Each approach faces the same simulated cases within a run. The fixed plan always uses one revision, a narrow offer and a fixed fee.</li>
+          <li>The original rules match a question and offer to the studio’s concern and keep the price fixed. The two AI groups choose from the same menu. Only the memory group sees earlier simulated results.</li>
+          <li>Each AI group makes one selection per context before evaluation. These runs replay those choices. They do not measure how often the model would repeat them.</li>
+          <li>Each change compares accepted deliveries per 100 contacted with the original adaptive approach. The 95% paired intervals measure random variation across simulations. They cannot tell us whether the assumptions fit real negotiations.</li>
+          <li>Acceptance follows delivery review. A quote or a signed agreement alone does not count. An empty batch ends with zero accepted deliveries.</li>
+          <li>All prices use fictional units. A person must review outreach, rights, pricing and delivery before taking any action.</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+  <section>
+    <div class="intro row">
+      <div>
+        <div class="label" id="caseNumber"></div>
+        <h2>Compare the decisions</h2>
+        <p id="changes"></p>
+      </div>
+      <div class="row" id="switcher">
+        <button type="button" id="prev" aria-label="Previous context">←</button>
+        <select id="scenario" aria-label="Fictional studio concern and buyer need"></select>
+        <button type="button" id="next" aria-label="Next context">→</button>
+      </div>
+    </div>
+    <div class="body">
+      <div id="caseText">
+        <div><div class="label">Studio concern</div><p id="studio"></p></div>
+        <div><div class="label">Buyer need</div><p id="buyer"></p></div>
+        <div id="lesson"><div class="label">Earlier lesson given to the memory group</div><p id="history"></p></div>
+      </div>
+      <table id="choices" aria-label="Menu choices in this context">
+        <thead><tr><th scope="col">Decision</th><th scope="col">Original adaptive</th><th scope="col">Peer AI</th><th scope="col">Peer AI with memory</th></tr></thead>
+        <tbody id="actions"></tbody>
+      </table>
+      <p id="choiceNote" class="note" role="status"></p>
+      <h3>What the agents said</h3>
+      <p class="note">These are saved on-device AI conversations from fictional prompts. Agents can make mistakes. Check their statements against the selected menu choices above.</p>
+      <div class="transcripts">
+        <article><h3>Peer AI</h3><ol id="withoutMemory"></ol></article>
+        <article><h3>Peer AI with memory</h3><ol id="withMemory"></ol></article>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="intro">
+      <div class="label">Separate fictional case · Excluded from scoring</div>
+      <h2>All eight agents review one case</h2>
+      <p>A licensing desk has a budget question and a possible security concern. Coverage is unknown and authority is pending. Watch how Approach responds to the call coach’s critique.</p>
+    </div>
+    <div class="body">
+      <p class="note">All three earlier fictional cases used the standard approach on this route. Two reached a quote and signature. One delivery was accepted. The agents see these same three cases grouped by channel, concern and approach. Their replies are unverified suggestions.</p>
+      <ol id="longer"></ol>
+    </div>
+  </section>
+  <footer>Local replay only. No outreach, purchases or clearances.</footer>
+</main>
+<script id="cases" type="application/json"><!--SCOUT_JSON--></script>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const {scenarios,results,example} = JSON.parse(el('cases').textContent);
+const worlds = {
+  base:['Moderate response','The stated concern often points to the real obstacle. A relevant change can resolve some disagreements.'],
+  flat:['No behavioral effect','The selected terms can change effort, timing and cost. They do not change willingness to agree.'],
+  scrambled:['Unreliable objections','The stated concern is no more informative than a guess about the real obstacle.']
+};
+const names = ['Original adaptive','Peer AI','Peer AI with memory'];
+const fields = {question:'Question',offer:'Offer',price:'Price'};
+const format = (v,n=2) => Number.isFinite(v) ? v.toLocaleString('en-US',{minimumFractionDigits:n,maximumFractionDigits:n}) : '—';
+const signed = v => Number.isFinite(v) ? (v>0 ? '+' : '')+format(v,3) : '—';
+const two = n => String(n).padStart(2,'0');
+function node(tag,text,cls) {
+  const n = document.createElement(tag);
+  if (text != null) n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+}
+function row(target,title,values,cls) {
+  const tr = node('tr',null,cls);
+  const label = node('th',title);
+  label.scope = 'row';
+  tr.append(label,...values);
+  target.append(tr);
+}
+function delta(m,i) {
+  if (!i) return node('td','Baseline');
+  const cell = node('td',signed(m.paired_delta_per100));
+  const bounds = m.paired_mc95_per100;
+  if (Array.isArray(bounds) && bounds.length===2 && bounds.every(Number.isFinite)) {
+    cell.append(node('small',signed(bounds[0])+' to '+signed(bounds[1])));
+  }
+  return cell;
+}
+function compare() {
+  const key = el('world').value;
+  const w = results.worlds[key];
+  const methods = [w.adaptive,w.cold,w.memory];
+  el('assumption').textContent = worlds[key][1];
+  const table = el('metrics');
+  table.replaceChildren();
+  row(table,'Accepted deliveries per 100 contacted',methods.map(m=>node('td',format(m.per100_contacted))),'primary');
+  row(table,'Change vs. original (95% interval)',methods.map(delta));
+  row(table,'Empty batches',methods.map(m=>node('td',Number.isFinite(m.empty_rate) ? format(100*m.empty_rate,1)+'%' : '—')));
+  row(table,'Operator hours per acceptance',methods.map(m=>node('td',format(m.operator_hours_per_acceptance))));
+  const cold = w.cold.per100_contacted, memory = w.memory.per100_contacted;
+  const difference = memory-cold;
+  el('interpretation').textContent = ![cold,memory].every(Number.isFinite)
+    ? 'There is no comparable rate for both AI groups in this simulation.'
+    : difference === 0 ? 'Both AI groups had the same simulated acceptance rate.'
+    : 'Compared with peer AI alone, the group with memory averaged '+format(Math.abs(difference),3)+
+      (difference>0?' more':' fewer')+' accepted deliveries per 100 contacted in this simulation.';
+  const bounds = results.memory_vs_cold[key].paired_mc95_per100;
+  if (bounds) el('interpretation').textContent += ' The paired 95% simulation interval for this change is '+signed(bounds[0])+' to '+signed(bounds[1])+'.';
+  el('lookup').textContent = 'A simple comparison using the most successful historical options directly, without a language model, produced '+format(w.lookup.per100_contacted)+' accepted deliveries per 100 contacted.';
+  const stages = el('stages');
+  stages.replaceChildren();
+  const all = [...methods,w.control];
+  const labels = {contacted:'Contacted',called:'Calls',verified:'Verified',scoped:'Scoped',quoted:'Quoted',
+                  signed:'Signed',delivered:'Delivered',accepted:'Accepted',empty:'Empty batches'};
+  for (const [field,label] of Object.entries(labels)) row(stages,label,all.map(m=>node('td',format(m?.[field],0))));
+  row(stages,'Accepted per 100 contacted',all.map(m=>node('td',format(m?.per100_contacted))));
+}
+function transcript(target,messages) {
+  const list = el(target);
+  list.replaceChildren();
+  messages.forEach((m,i)=>{
+    const item = node('li');
+    const body = node('div');
+    body.append(node('strong',m.sender),node('p',m.text));
+    if (m.reads?.length) body.append(node('small','Responds to '+m.reads.map(id=>'#'+two(id)).join(', '),'note'));
+    if (m.review_note) body.append(node('p',m.review_note,'reviewNote'));
+    item.append(node('span',two(i+1),'turn'),body);
+    list.append(item);
+  });
+}
+function changes(c) {
+  return Object.keys(fields).filter(k=>c.cold.choice[k]!==c.memory.choice[k]);
+}
+function show(index) {
+  el('scenario').selectedIndex = index;
+  const c = scenarios[index];
+  el('prev').disabled = index===0;
+  el('next').disabled = index===scenarios.length-1;
+  el('caseNumber').textContent = 'Fictional context '+two(index+1)+' / '+two(scenarios.length);
+  el('studio').textContent = c.studio;
+  el('buyer').textContent = c.buyer;
+  el('history').textContent = c.lesson || 'No prior lesson was available.';
+  const changed = changes(c);
+  const table = el('actions');
+  table.replaceChildren();
+  for (const [key,label] of Object.entries(fields)) {
+    const cells = [c.original,c.cold.choice,c.memory.choice].map((choice,i)=>{
+      const cell = node('td',choice[key]);
+      cell.dataset.name = names[i];
+      if (i===2 && changed.includes(key)) {
+        cell.className = 'changed';
+        cell.append(node('span','Differs from peer AI','change'));
+      }
+      return cell;
+    });
+    row(table,label,cells);
+  }
+  el('choiceNote').textContent = (changed.length
+    ? 'The two AI groups chose differently on '+changed.length+' of 3 decisions.'
+    : 'The two AI groups chose the same question, offer and price.')+' All prices use simulated units.';
+  transcript('withoutMemory',c.cold.messages);
+  transcript('withMemory',c.memory.messages);
+}
+const {runs,studios,eligible,held,horizon_days,seed} = results;
+el('overview').textContent = format(runs,0)+' runs over the same '+studios+' studios · '+eligible+' eligible · '+held+' held back · '+horizon_days+' days per run';
+el('batch').textContent = 'Counts across all '+format(runs,0)+' simulated runs unless shown as a rate.';
+el('seeds').textContent = 'Memory comes from '+format(results.training_runs,0)+' earlier randomized batches (seed '+results.training_seed+'). Evaluation replays the same studio cohort on fresh draws (seed '+seed+'). Repeating the test adds no new studios.';
+transcript('longer',example);
+for (const [key,[label]] of Object.entries(worlds)) {
+  const data = results.worlds[key];
+  if (data?.adaptive && data.cold && data.memory) el('world').add(new Option(label,key));
+}
+el('world').onchange = compare;
+el('worldPick').hidden = !el('world').options.length;
+if (el('world').options.length) compare();
+else {
+  el('score').hidden = el('methods').hidden = true;
+  el('assumption').textContent = 'No complete simulation results are available.';
+}
+el('changes').textContent = 'AI choices differed in '+scenarios.filter(c=>changes(c).length).length+' of '+scenarios.length+' fictional contexts.';
+function short(text) {
+  return text.length>23 ? text.slice(0,22).trimEnd()+'…' : text;
+}
+scenarios.forEach((c,i)=>{
+  const label = (c.studio_label || short(c.studio))+' / '+(c.buyer_label || short(c.buyer));
+  el('scenario').add(new Option(two(i+1)+' · '+label,i));
+});
+el('scenario').onchange = () => show(el('scenario').selectedIndex);
+el('prev').onclick = () => show(el('scenario').selectedIndex-1);
+el('next').onclick = () => show(el('scenario').selectedIndex+1);
+show(0);
+</script>
+</body>
+</html>

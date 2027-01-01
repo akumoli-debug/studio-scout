@@ -1,0 +1,2009 @@
+{
+  "namespace": "simulation",
+  "version": 1,
+  "requests": [
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/253), offer Local preflight (55/190), price Two milestones (46/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/253), offer Local preflight (55/190), price Seller floor and acceptance bonus (44/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/253), offer Local preflight (55/190), price Fixed fee · 80 (38/126). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: It could take days to isolate a single scene from our tools.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/253), offer Local preflight (55/190), price Fixed fee · 80 (41/138). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/265), offer Local preflight (59/189), price Two milestones (46/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/265), offer Local preflight (59/189), price Seller floor and acceptance bonus (44/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/265), offer Local preflight (59/189), price Fixed fee · 80 (38/126). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our security policy keeps repositories inside the studio.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question One revision (61/265), offer Local preflight (59/189), price Fixed fee · 80 (41/138). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Exclusions first (52/246), offer Seller schedule (56/171), price Two milestones (46/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Exclusions first (52/246), offer Seller schedule (56/171), price Seller floor and acceptance bonus (44/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Exclusions first (52/246), offer Seller schedule (56/171), price Fixed fee · 80 (38/126). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: A contractor worked on some visual layers and we need to check the rights.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Exclusions first (52/246), offer Seller schedule (56/171), price Fixed fee · 80 (41/138). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: Our benchmark misses visual regressions that still compile.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Existing handoff (50/250), offer Reserved review window (62/209), price Two milestones (46/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: We need a compatible test harness for a precise game revision.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Existing handoff (50/250), offer Reserved review window (62/209), price Seller floor and acceptance bonus (44/134). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: We need a record of who can approve each visual layer.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Existing handoff (50/250), offer Reserved review window (62/209), price Fixed fee · 80 (38/126). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Fictional exercise. Goal: maximize independently accepted deliveries in a year. The buyer requests one revision of original art and matching source for internal AI evaluation. Prices are fictional units. A quote or signature alone is not delivery.\nStudio said: Our release deadline leaves almost no capacity this month.\nBuyer said: Our budget cannot absorb an open-ended reconstruction.\nquestion options: Confidentiality boundary | Exclusions first | Existing handoff | One revision | Smallest intact example\noffer options: As-is export | Local preflight | One revision with exclusions | Reserved review window | Seller schedule\nprice options: Capped price per lot | Credited feasibility fee | Fixed fee · 80 | Higher fixed fee · 100 | Lower fixed fee · 60 | Seller floor and acceptance bonus | Two milestones\nEarlier synthetic outcomes, uncertain and not guarantees: Simulated 365-day deliveries per trial at each stage. Highest observed rates, with other choices randomized. question Existing handoff (50/250), offer Reserved review window (62/209), price Fixed fee · 80 (41/138). Treat as uncertain.",
+      "roles": [
+        {
+          "name": "Approach",
+          "task": "Suggest a question and matching offer for the studio. Ask your colleague about one risk."
+        },
+        {
+          "name": "Commercial",
+          "task": "Respond to your colleague's concern. Challenge their proposal or suggest a fee structure suited to these constraints."
+        },
+        {
+          "name": "Review",
+          "task": "Considering both colleagues' suggestions and any past evidence, select the best question, offer and fee from the options."
+        }
+      ],
+      "options": {
+        "question": [
+          "Confidentiality boundary",
+          "Exclusions first",
+          "Existing handoff",
+          "One revision",
+          "Smallest intact example"
+        ],
+        "offer": [
+          "As-is export",
+          "Local preflight",
+          "One revision with exclusions",
+          "Reserved review window",
+          "Seller schedule"
+        ],
+        "price": [
+          "Capped price per lot",
+          "Credited feasibility fee",
+          "Fixed fee · 80",
+          "Higher fixed fee · 100",
+          "Lower fixed fee · 60",
+          "Seller floor and acceptance bonus",
+          "Two milestones"
+        ]
+      }
+    },
+    {
+      "context": "Our team is evaluating a license for source code, original artwork from one video game. Route under review: Licensing desk. Current checkpoint: outreach. Licensing authority: pending. Inventory coverage: unknown. Qualified quote recorded: False. Signature recorded: False. Prior calls raised budget for buyers and security for publishers. Neither concern is confirmed here. No contact, file transfers or commitments are authorized.\nEarlier human-reviewed cases with the same offer. Groups overlap. Pricing covers quotes only. These small groups cannot show causation. channels (desk), topics (budget), approaches (standard). Among 3 earlier cases, 2 reached a quote, 2 reached signature and 1 reached delivery acceptance.",
+      "roles": [
+        {
+          "name": "Targeting",
+          "task": "What should we verify about the Licensing desk and its mandate for this game? Ask a direct question.",
+          "reads": []
+        },
+        {
+          "name": "Evidence",
+          "task": "Which record from the title owner could help us answer the question about representation? Explain what to look for.",
+          "reads": [
+            0
+          ]
+        },
+        {
+          "name": "Rights",
+          "task": "Which third-party contributions in source code, original artwork might still need separate permission? Give one example as a possibility.",
+          "reads": [
+            1
+          ]
+        },
+        {
+          "name": "Technical",
+          "task": "How could a producer use a revision identifier to check for that dependency without sharing files?",
+          "reads": [
+            2
+          ]
+        },
+        {
+          "name": "Commercial",
+          "task": "Why should we separate preparation costs from final acceptance? Explain one practical implication of the available history.",
+          "reads": [
+            2,
+            3
+          ]
+        },
+        {
+          "name": "Approach",
+          "task": "What single question about budget would you suggest for a producer? Avoid requesting files.",
+          "reads": [
+            3,
+            4
+          ]
+        },
+        {
+          "name": "Call coach",
+          "task": "Explain a possible security objection to the proposal and suggest a way to lower the burden on the studio.",
+          "reads": [
+            5
+          ]
+        },
+        {
+          "name": "Approach",
+          "task": "Ask a different question about budget, accounting for security. Allow a rough estimate with no file transfer.",
+          "reads": [
+            5,
+            6
+          ]
+        },
+        {
+          "name": "Review",
+          "task": "What specific evidence about source code, original artwork should a human check next, and why?",
+          "reads": [
+            2,
+            4,
+            7
+          ]
+        }
+      ],
+      "options": {}
+    }
+  ],
+  "responses": [
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "What is your current process for identifying and isolating scenes? Offer: Local preflight"
+        },
+        {
+          "sender": "Commercial",
+          "text": "Local preflight is a good starting point, but we need to be mindful of the time constraints. A higher fixed fee of 100 would incentivize us to deliver quickly."
+        }
+      ],
+      "choice": {
+        "price": "Fixed fee · 80",
+        "question": "Existing handoff",
+        "offer": "Local preflight"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "Question: How much does it cost to export the original artwork? Offer: As-is export."
+        },
+        {
+          "sender": "Commercial",
+          "text": "It's unclear whether the artwork is a single scene or a composite. We need to confirm before proceeding."
+        }
+      ],
+      "choice": {
+        "price": "Lower fixed fee · 60",
+        "question": "Exclusions first",
+        "offer": "One revision with exclusions"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "What is the studio's approach to managing revisions and exclusions? Consider a higher fixed fee · 100 to account for the increased complexity."
+        },
+        {
+          "sender": "Commercial",
+          "text": "Studio's approach to revisions and exclusions is unclear. A higher fixed fee · 100 is reasonable to account for the increased complexity."
+        }
+      ],
+      "choice": {
+        "price": "Higher fixed fee · 100",
+        "question": "Exclusions first",
+        "offer": "One revision with exclusions"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "Question: How long do you think it will take to isolate a single scene? Offer: Local preflight."
+        },
+        {
+          "sender": "Commercial",
+          "text": "We're not sure how long it will take to isolate a single scene. A local preflight is not feasible."
+        }
+      ],
+      "choice": {
+        "price": "Capped price per lot",
+        "question": "Exclusions first",
+        "offer": "Local preflight"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "What is the studio's estimated time to complete the revision? What is the risk of the buyer's request for a record of who can approve each visual layer?"
+        },
+        {
+          "sender": "Commercial",
+          "text": "It's unlikely that the studio can complete the revision in days. The risk of the buyer's request is high. Offer: Smallest intact example. Price: Lower fixed fee · 60."
+        }
+      ],
+      "choice": {
+        "price": "Lower fixed fee · 60",
+        "question": "Smallest intact example",
+        "offer": "One revision with exclusions"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "Question: Is there an option for the buyer to request a revision of the source material? Offer: One revision with exclusions."
+        },
+        {
+          "sender": "Commercial",
+          "text": "One revision with exclusions is a reasonable option. However, we should also consider the buyer's need for a record of who can approve each visual layer."
+        }
+      ],
+      "choice": {
+        "price": "Fixed fee · 80",
+        "question": "Exclusions first",
+        "offer": "One revision with exclusions"
+      }
+    },
+    {
+      "messages": [
+        {
+          "sender": "Approach",
+          "text": "What is the studio's approach to exclusions? Offer: One revision with exclusions."
+        },
+        {
+          "sender": "Commercial",
+          "text": "The studio is not familiar with the buyer's requirements. A higher fixed fee is appropriate to cover the risk of an open-ended reconstruction."
+        }
+      ],
+      "choice": {
+        "price": "Higher fixed fee · 100",
+        "question": "Exclusions first",
+        "offer": "One revision with exclusions"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Is there an option for the buyer to request a smaller, intact example of the artwork? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "One revision with exclusions is a viable option. It's a cost-effective solution that meets the buyer's request for a smaller, intact example while still being feasible within the budget constraints.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "price": "Lower fixed fee · 60",
+        "offer": "One revision with exclusions",
+        "question": "Smallest intact example"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's preferred method for handling revisions? Option: One revision with exclusions. Risk: The buyer may request further revisions after receiving the initial revision.",
+          "sender": "Approach"
+        },
+        {
+          "text": "We should propose a higher fixed fee, 100, to avoid the risk of further revisions.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Higher fixed fee · 100"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Does the studio have access to a repository outside the studio? Offer: Local preflight.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Yes, we have a repository outside the studio. We can export the artwork locally and conduct a preflight.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "question": "Exclusions first",
+        "price": "Capped price per lot"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's stance on external repositories? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "External repositories are not allowed. An exclusion would be necessary.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Does the studio have access to the source code? Offer: Local preflight.",
+          "sender": "Approach"
+        },
+        {
+          "text": "No, the studio has no access to the source code. The source code is proprietary and confidential.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "question": "Exclusions first",
+        "price": "Capped price per lot"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: How will the studio ensure that each revision is reviewed by the appropriate person? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Exclusions first is the best approach. The studio can assign a specific person to each revision and provide a record of who approved each visual layer.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Does the studio have an existing handoff process for internal AI evaluations? Offer: Local preflight.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Studio does not have an existing handoff process. Offer: Local preflight.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "Local preflight",
+        "question": "Existing handoff",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's timeline for completing the revision? Consider the risk of missing the deadline.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Studio's timeline for revision is 2 weeks. This is within the 12-week deadline. Consider a 2-week fixed fee.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Will the buyer accept an exclusive review window for the revision? Offer: Reserved review window.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Offer: One revision with exclusions.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's understanding of the buyer's benchmark and what are their expectations for the revision? Risk: The buyer may not want the revision to be as detailed as they expect, which could lead to dissatisfaction and delays.",
+          "sender": "Approach"
+        },
+        {
+          "text": "I recommend an exclusions-first approach to ensure clarity and avoid misunderstandings. This will help the buyer understand what is included and what is not, reducing the risk of dissatisfaction and delays.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Does the buyer want the studio to provide a preflight review? Offer: Local preflight",
+          "sender": "Approach"
+        },
+        {
+          "text": "Local preflight is unnecessary. We should offer a preflight review at a discounted rate.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's timeline for completing the revision? What is the risk of the buyer not accepting the revision?",
+          "sender": "Approach"
+        },
+        {
+          "text": "Studio's timeline for revision completion is unclear. Risk of buyer not accepting revision is high. Offer one revision with exclusions.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Should we prioritize exclusions or the smallest intact example? Offer: Exclusions first.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Exclusions first is the best approach for this scenario. It ensures all necessary rights are checked before proceeding.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's timeline for the revision? Risk: Studio may not be able to provide the revision in time.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Revision is not part of the scope. Offer a fixed fee.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Should we provide a list of who can approve each visual layer or an existing handoff? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Exclusions first is better. Exclusions first is better because we want to maximize the number of independent approvals.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's understanding of the exclusions? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "I'll need to discuss this with the buyer. It's important to clarify the exclusions and ensure the studio understands the budget constraints.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: How much does the studio want to pay for the revision? Offer: Seller schedule.",
+          "sender": "Approach"
+        },
+        {
+          "text": "I'm concerned that the studio is requesting a Seller schedule. The buyer is unwilling to accept an open-ended reconstruction.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is your current production capacity? Offer: Reserved review window",
+          "sender": "Approach"
+        },
+        {
+          "text": "Our current capacity is limited. An offer of a reserved review window is insufficient.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Are you prepared to provide an existing handoff of the source art for AI evaluation? Offer: Reserved review window.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Reserved review window is not a feasible option. It is not possible to reserve a review window for a month-long deadline.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is the studio's availability for the revision? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Revision is not a priority. Focus on existing handoff. Offer: Reserved review window.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: How much capacity do you have left for the month? Offer: Reserved review window.",
+          "sender": "Approach"
+        },
+        {
+          "text": "You have no capacity. Offer: One revision with exclusions.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "Reserved review window",
+        "question": "Existing handoff",
+        "price": "Seller floor and acceptance bonus"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Is there an existing handoff for this project? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Yes, we have an existing handoff. We can use it for this revision.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Existing handoff",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Is there an existing handoff? Offer: Reserved review window.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Existing handoff is a good choice, but we should consider a reserved review window for a better outcome.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "Reserved review window",
+        "question": "Existing handoff",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "What is your current schedule for revisions? Offer: One revision with exclusions.",
+          "sender": "Approach"
+        },
+        {
+          "text": "We need to find a way to meet the deadline. We can't afford an open-ended reconstruction. Can you suggest a fee structure that allows us to meet this deadline?",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "One revision with exclusions",
+        "question": "Exclusions first",
+        "price": "Lower fixed fee · 60"
+      }
+    },
+    {
+      "messages": [
+        {
+          "text": "Question: Is there an existing handoff for the buyer? Offer: Reserved review window.",
+          "sender": "Approach"
+        },
+        {
+          "text": "Reserved review window is not suitable for this scenario. Consider a fixed fee of 80 units.",
+          "sender": "Commercial"
+        }
+      ],
+      "choice": {
+        "offer": "Reserved review window",
+        "question": "Existing handoff",
+        "price": "Fixed fee · 80"
+      }
+    },
+    {
+      "choice": {},
+      "messages": [
+        {
+          "sender": "Targeting",
+          "text": "How does the Licensing desk define the scope of its mandate for this game?"
+        },
+        {
+          "sender": "Evidence",
+          "text": "Look for the title owner's contract with the Licensing desk. It should define the scope of the desk's mandate for the game."
+        },
+        {
+          "sender": "Rights",
+          "text": "The source code and original artwork are licensed as a whole. There is no indication of any third-party contributions that might need separate permission."
+        },
+        {
+          "sender": "Technical",
+          "text": "Use a revision identifier to compare the source code and artwork with a previous revision."
+        },
+        {
+          "sender": "Commercial",
+          "text": "Separating preparation costs from final acceptance reduces risk of over-commitment to a deal."
+        },
+        {
+          "sender": "Approach",
+          "text": "Can you clarify the budget for this license?"
+        },
+        {
+          "sender": "Call coach",
+          "text": "One possible security objection is that the studio is concerned about the potential for misuse of the source code. To address this, you could propose a limited license with restricted access or a subscription model that requires regular audits."
+        },
+        {
+          "sender": "Approach",
+          "text": "Can you clarify the budget for this license?"
+        },
+        {
+          "sender": "Review",
+          "text": "Check for third-party contributions or licenses that might need separate permission."
+        }
+      ]
+    }
+  ]
+}

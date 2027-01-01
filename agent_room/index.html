@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Agent room · Studio Scout</title>
+<style>
+:root {
+  --night:#101d32; --ink:#172b43; --muted:#536478; --paper:#fffdf6;
+  --line:#d9d8cc; --teal:#15635b; --gold:#ffcd71; --ochre:#885113;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  color:var(--ink); background:var(--night); color-scheme:light;
+}
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; background:radial-gradient(#91abc31f 1px,transparent 1px) 0 0 / 14px 14px }
+main { margin:auto; width:min(1160px,94%); padding-bottom:32px }
+h1,h2,p,ol,ul,blockquote { margin:0 }
+h2 { font-size:1.18rem; letter-spacing:-.03em }
+button,select { border:1px solid #bbbfb9; background:var(--paper); color:inherit; border-radius:5px; padding:8px 12px;
+  cursor:pointer; font-family:inherit; font-size:.88rem; font-weight:600; line-height:1.35; min-height:38px }
+select { max-width:100%; text-overflow:ellipsis; padding-right:5px }
+button:hover:enabled,select:hover { border-color:var(--teal); color:var(--teal) }
+button:disabled { cursor:default; opacity:.42 }
+:focus-visible { outline:3px solid #348fcd; outline-offset:2px }
+[hidden] { display:none !important }
+.row { display:flex; gap:12px; align-items:center; justify-content:space-between }
+.label { font:700 .71rem/1.4 var(--mono); text-transform:uppercase; letter-spacing:.09em }
+header { color:#fff9e8; padding:21px 0 }
+.brand { font-size:1.26rem; font-weight:750; letter-spacing:-.04em }
+.brand span { border-left:1px solid #586578; padding-left:14px; font-weight:450; letter-spacing:-.02em }
+header .label { color:var(--gold) }
+#caseFile { background:var(--paper); border-radius:9px; overflow:hidden; box-shadow:0 6px 0 #081221 }
+.intro { align-items:flex-start; background:#f9f3e3; border-bottom:1px solid #cfcbbd; padding:24px 30px; gap:26px }
+.intro .label { color:var(--ochre) }
+h1 { font:normal clamp(1.75rem,3vw,2.25rem)/1.12 Georgia,serif; letter-spacing:-.035em; margin:6px 0 8px }
+#description { color:#415165; max-width:68ch; font-size:.96rem }
+.switch { flex:none; width:min(29%,295px) }
+.switch select { width:100%; margin-top:5px; min-height:43px }
+.layout { display:grid; grid-template-columns:minmax(0,1.85fr) minmax(325px,1fr) }
+.column { min-width:0; overflow-wrap:anywhere }
+.toolbar { padding:19px 28px 14px; border-bottom:1px solid var(--line) }
+#role { max-width:53% }
+#references { margin:-6px 0 12px; max-height:130px; overflow:auto }
+#references ul { list-style:none; padding:0 }
+#references button { margin-right:8px }
+#scope { color:var(--muted); font-size:.85rem; margin:4px 0 14px }
+.controls { gap:8px; flex-wrap:wrap }
+#progress { font:600 .8rem var(--mono); color:var(--muted); margin-right:auto }
+#next { background:var(--teal); color:white; border-color:var(--teal) }
+#next:hover:enabled { background:#124f4a }
+#messages { list-style:none; padding:4px 28px 22px; height:clamp(390px,54vh,660px); overflow:auto; scrollbar-color:#b7c4bf transparent }
+#messages > li { display:grid; grid-template-columns:32px 1fr; gap:13px; position:relative; padding-top:19px }
+#messages > li:not(:last-child)::before { content:""; position:absolute; width:1px; background:var(--line); top:50px; bottom:-19px; left:15px }
+.turn { border-radius:50%; background:#edf0eb; color:#425466; font:600 .77rem/32px var(--mono); height:32px; text-align:center }
+.message { padding:4px 0 16px; border-bottom:1px solid #e5e5da }
+li:last-child .message { border:0 }
+.address { justify-content:flex-start; gap:7px; flex-wrap:wrap; font-size:.91rem; font-weight:680 }
+.arrow { color:var(--muted); font-weight:400 }
+.kind { margin-left:auto; letter-spacing:.045em; color:var(--teal); padding:3px 6px; background:#e6f1ea; border-radius:3px }
+.issue .kind,.issue .turn,.flag { color:var(--ochre); background:#ffedc6 }
+.change .turn { background:var(--teal); color:white }
+.change .message p { border-left:3px solid var(--teal); padding-left:12px }
+.message p { margin:8px 0; font-size:.96rem; white-space:pre-line }
+.meta { justify-content:flex-start; gap:6px 12px; flex-wrap:wrap; color:var(--muted); font-size:.79rem }
+.link { min-height:24px; background:none; border:0; padding:0; color:var(--teal); text-underline-offset:3px; text-decoration:underline; font-size:inherit }
+details { margin-top:4px; color:var(--muted); font:.76rem/1.55 var(--mono) }
+summary { cursor:pointer; width:fit-content }
+ul { padding-left:18px; margin-top:6px }
+li:focus { outline:2px solid var(--teal); outline-offset:-2px; border-radius:4px; background:#eaf4ef }
+#empty { padding:28px; color:var(--muted) }
+aside { background:#f8f8ef; border-left:1px solid var(--line); padding:23px 26px }
+aside h2 { margin-bottom:15px }
+#status { display:inline-block; padding:5px 9px; border-radius:3px }
+.ready { color:var(--teal); background:#deeee6 }
+#plan { font-size:.94rem }
+#plan .label { color:var(--muted); margin:18px 0 4px }
+blockquote { font:1.15rem/1.42 Georgia,serif; color:#114f49; border-left:3px solid #8fb1a1; padding-left:14px }
+#plan li+li { margin-top:5px }
+.review { border-top:1px solid var(--line); padding-top:17px; margin-top:21px; font-size:.85rem; color:#425466 }
+.review strong { color:var(--ink); display:block; margin-bottom:4px }
+footer { text-align:center; color:#becbd8; font-size:.82rem; padding-top:19px }
+@media (max-width:860px) {
+  .layout { grid-template-columns:1fr }
+  aside { border:0; border-top:1px solid var(--line) }
+  .switch { width:33% }
+}
+@media (max-width:600px) {
+  main { width:96% }
+  header { padding:14px 3px }
+  .brand { font-size:1rem; gap:8px }
+  .brand span { padding-left:8px }
+  header .label { font-size:.61rem; text-align:right; max-width:85px }
+  .intro { display:block; padding:16px }
+  .switch { display:block; width:100%; margin-top:12px }
+  .switch .label { display:none }
+  .toolbar,aside { padding:15px }
+  #messages { padding:0 14px 16px; height:50vh; min-height:305px }
+  #messages > li { grid-template-columns:25px 1fr; gap:8px }
+  #messages > li:not(:last-child)::before { left:12px; top:44px }
+  .turn { height:25px; line-height:25px; font-size:.7rem }
+  .message { padding-top:0 }
+  .controls { gap:4px }
+  button { padding:8px; min-height:40px }
+  h2 { font-size:1.06rem }
+  #progress { font-size:.71rem }
+  .address { font-size:.84rem }
+}
+@media (max-width:390px) {
+  #progress { width:100% }
+  .controls button { flex:1 }
+  .brand { white-space:nowrap; font-size:.92rem }
+  .brand svg { width:26px }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="row">
+    <div class="row brand"><svg width="34" height="29" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 20" shape-rendering="crispEdges">
+  <path fill="#ffcc75" d="M4 2h2V0h5v4h2V0h5v2h2v4h2v4h2v7h-2v2h-8v-2h-1v-3h-2v3h-1v2H2v-2H0v-7h2V6h2z"/>
+  <path fill="#b67637" d="M5 4h4v3H5v2H4V6h1zM15 4h4v2h1v3h-1V7h-4z"/>
+  <path fill="#203654" d="M2 11h2V9h4v2h1v4H8v2H4v-1H2zM15 11h1V9h4v2h2v5h-2v1h-4v-2h-1z"/>
+  <path fill="#fffcea" d="M3 11h3v2H5v1H3zM16 11h3v2h-1v1h-2z"/>
+  <path fill="#f4b958" d="M11 7h2v3h-2z"/>
+</svg>
+Studio Scout <span>Agent room</span></div>
+    <div class="label">Fictional cases · Offline</div>
+  </header>
+  <div id="caseFile">
+    <section class="intro row">
+      <div>
+        <div id="caseNumber" class="label"></div>
+        <h1 id="title"></h1>
+        <p id="description"></p>
+      </div>
+      <label class="switch"><span class="label">Switch case</span>
+        <select id="scenario" aria-label="Switch case"></select>
+      </label>
+    </section>
+    <div class="layout">
+      <section class="column" aria-label="Conversation">
+        <div class="toolbar">
+          <div class="row">
+            <h2>Conversation</h2>
+            <select id="role" aria-label="See messages sent and received by one agent"></select>
+          </div>
+          <p id="scope"></p>
+          <details id="references" hidden></details>
+          <div class="row controls">
+            <span id="progress" role="status"></span>
+            <button id="replay" title="Return to the first turn">Replay</button>
+            <button id="prev" aria-label="Previous turn">Back</button>
+            <button id="next" aria-label="Next turn">Next</button>
+            <button id="end" aria-label="Show all turns">End</button>
+          </div>
+        </div>
+        <p id="empty" hidden></p>
+        <ol id="messages" aria-label="Message history" tabindex="0"></ol>
+      </section>
+      <aside class="column">
+        <h2>Shared plan</h2>
+        <div class="label" id="status"></div>
+        <div id="plan"></div>
+        <p class="review"><strong>Human review required</strong>
+          Agents can recommend a next step. Only a person can approve outreach or accept a delivery.</p>
+      </aside>
+    </div>
+  </div>
+  <footer>Local replay only. No messages leave this page. No rights are cleared.</footer>
+</main>
+<script id="cases" type="application/json">[{"title":"A publisher worries about files","description":"Pine Reel’s desk can discuss costs. The call coach brings up a security concern. Watch the proposed question change.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the licensing desk route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The research points to the studio directly. Confirm the business route. The evidence check counted 3 source pages.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Can we consider the licensing lead route for review?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"reply","text":"The route checks passed. Licensing authority is a separate check.","reply_to":4,"sources":["Route checks"]},{"id":6,"sender":"targeting","recipient":"review","topic":"route","kind":"reply","text":"Keep the licensing lead route for human review. Check the seller’s standard terms against the proposed scope and exclusions.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5"]},{"id":7,"sender":"review","recipient":"commercial","topic":"terms","kind":"ask","text":"What can we discuss without overpromising on scope or rights?","reply_to":null,"sources":[]},{"id":8,"sender":"commercial","recipient":"technical","topic":"coverage","kind":"ask","text":"Can the inventory support the proposed scope?","reply_to":null,"sources":[]},{"id":9,"sender":"technical","recipient":"commercial","topic":"coverage","kind":"reply","text":"The relevant inventory counts are positive. Exact scope still needs confirmation.","reply_to":8,"sources":["Scope register"]},{"id":10,"sender":"commercial","recipient":"authority","topic":"mandate","kind":"ask","text":"Does the authority review cover all required rights for this title?","reply_to":null,"sources":[]},{"id":11,"sender":"authority","recipient":"commercial","topic":"mandate","kind":"reply","text":"The authority review covers this title and the required rights. Legal review stays separate.","reply_to":10,"sources":["Authority review"]},{"id":12,"sender":"commercial","recipient":"review","topic":"terms","kind":"reply","text":"Separate preparation costs from license fees. We have no qualified quote yet.","reply_to":7,"sources":["Commercial milestones","Turn 9","Turn 11"]},{"id":13,"sender":"review","recipient":"approach","topic":"first question","kind":"ask","text":"What single question would help a person assess this opportunity?","reply_to":null,"sources":[]},{"id":14,"sender":"approach","recipient":"commercial","topic":"limits","kind":"ask","text":"What did you learn from Technical and Rights that should constrain my question?","reply_to":null,"sources":[]},{"id":15,"sender":"commercial","recipient":"approach","topic":"limits","kind":"reply","text":"We can discuss scope. Avoid promising a price or a transfer.","reply_to":14,"sources":["Turn 9","Turn 11"]},{"id":16,"sender":"approach","recipient":"coach","topic":"buyer concern","kind":"ask","text":"Which buyer concern should I address first?","reply_to":null,"sources":[]},{"id":17,"sender":"coach","recipient":"approach","topic":"buyer concern","kind":"reply","text":"Reviewed growth calls flagged budget. Treat that as a hypothesis for this case.","reply_to":16,"sources":["Growth call aggregates"]},{"id":18,"sender":"approach","recipient":"coach","topic":"publisher concern","kind":"share","text":"I’d start with “Could you estimate preparation and licensing separately?” Does publisher feedback change that?","reply_to":null,"sources":["Question library"]},{"id":19,"sender":"coach","recipient":"approach","topic":"publisher concern","kind":"challenge","text":"Publisher calls flagged security. Check that constraint before using this wording.","reply_to":18,"sources":["Publisher call aggregates"]},{"id":20,"sender":"approach","recipient":"review","topic":"first question","kind":"revise","text":"I’d account for security first. “Could you estimate preparation separately without transferring files?”","reply_to":13,"sources":["Question library","Turn 15","Turn 17","Turn 19"]},{"id":21,"sender":"review","recipient":"approach","topic":"next step","kind":"decision","text":"Compare the suggestion with the draft at the outreach checkpoint.","reply_to":null,"sources":["Turn 6","Turn 12","Turn 20"]}],"context":{"review":[1,6,7,12,13,20,21],"targeting":[1,2,3,4,5,6],"evidence":[2,3],"authority":[4,5,10,11],"commercial":[7,8,9,10,11,12,14,15],"technical":[8,9],"approach":[13,14,15,16,17,18,19,20,21],"coach":[16,17,18,19]},"summary":{"status":"human review","owner":"approach","next_action":"Compare the suggestion with the draft at the outreach checkpoint.","question":"Could you estimate preparation separately without transferring files?","blockers":[]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"Same deal, no security concern","description":"Only the publisher feedback changes. Compare the question about costs with the first case.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the licensing desk route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The research points to the studio directly. Confirm the business route. The evidence check counted 3 source pages.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Can we consider the licensing lead route for review?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"reply","text":"The route checks passed. Licensing authority is a separate check.","reply_to":4,"sources":["Route checks"]},{"id":6,"sender":"targeting","recipient":"review","topic":"route","kind":"reply","text":"Keep the licensing lead route for human review. Check the seller’s standard terms against the proposed scope and exclusions.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5"]},{"id":7,"sender":"review","recipient":"commercial","topic":"terms","kind":"ask","text":"What can we discuss without overpromising on scope or rights?","reply_to":null,"sources":[]},{"id":8,"sender":"commercial","recipient":"technical","topic":"coverage","kind":"ask","text":"Can the inventory support the proposed scope?","reply_to":null,"sources":[]},{"id":9,"sender":"technical","recipient":"commercial","topic":"coverage","kind":"reply","text":"The relevant inventory counts are positive. Exact scope still needs confirmation.","reply_to":8,"sources":["Scope register"]},{"id":10,"sender":"commercial","recipient":"authority","topic":"mandate","kind":"ask","text":"Does the authority review cover all required rights for this title?","reply_to":null,"sources":[]},{"id":11,"sender":"authority","recipient":"commercial","topic":"mandate","kind":"reply","text":"The authority review covers this title and the required rights. Legal review stays separate.","reply_to":10,"sources":["Authority review"]},{"id":12,"sender":"commercial","recipient":"review","topic":"terms","kind":"reply","text":"Separate preparation costs from license fees. We have no qualified quote yet.","reply_to":7,"sources":["Commercial milestones","Turn 9","Turn 11"]},{"id":13,"sender":"review","recipient":"approach","topic":"first question","kind":"ask","text":"What single question would help a person assess this opportunity?","reply_to":null,"sources":[]},{"id":14,"sender":"approach","recipient":"commercial","topic":"limits","kind":"ask","text":"What did you learn from Technical and Rights that should constrain my question?","reply_to":null,"sources":[]},{"id":15,"sender":"commercial","recipient":"approach","topic":"limits","kind":"reply","text":"We can discuss scope. Avoid promising a price or a transfer.","reply_to":14,"sources":["Turn 9","Turn 11"]},{"id":16,"sender":"approach","recipient":"coach","topic":"buyer concern","kind":"ask","text":"Which buyer concern should I address first?","reply_to":null,"sources":[]},{"id":17,"sender":"coach","recipient":"approach","topic":"buyer concern","kind":"reply","text":"Reviewed growth calls flagged budget. Treat that as a hypothesis for this case.","reply_to":16,"sources":["Growth call aggregates"]},{"id":18,"sender":"approach","recipient":"coach","topic":"publisher concern","kind":"share","text":"I’d start with “Could you estimate preparation and licensing separately?” Does publisher feedback change that?","reply_to":null,"sources":["Question library"]},{"id":19,"sender":"coach","recipient":"approach","topic":"publisher concern","kind":"reply","text":"No reviewed publisher concern changes that question.","reply_to":18,"sources":["Publisher call aggregates"]},{"id":20,"sender":"approach","recipient":"review","topic":"first question","kind":"reply","text":"My suggestion for human review is “Could you estimate preparation and licensing separately?”","reply_to":13,"sources":["Question library","Turn 15","Turn 17","Turn 19"]},{"id":21,"sender":"review","recipient":"approach","topic":"next step","kind":"decision","text":"Compare the suggestion with the draft at the outreach checkpoint.","reply_to":null,"sources":["Turn 6","Turn 12","Turn 20"]}],"context":{"review":[1,6,7,12,13,20,21],"targeting":[1,2,3,4,5,6],"evidence":[2,3],"authority":[4,5,10,11],"commercial":[7,8,9,10,11,12,14,15],"technical":[8,9],"approach":[13,14,15,16,17,18,19,20,21],"coach":[16,17,18,19]},"summary":{"status":"human review","owner":"approach","next_action":"Compare the suggestion with the draft at the outreach checkpoint.","question":"Could you estimate preparation and licensing separately?","blockers":[]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"A referral without permission","description":"A contractor worked on Pine Reel’s game. The team has no record that both sides opted in to an introduction.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the freelance introduction route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The records show a past working relationship. A new introduction still needs permission. The evidence check counted 2 source pages.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Does that past relationship include permission for a new introduction?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"hold","text":"Both sides must opt in. Verify the introduction and any fee conflicts.","reply_to":4,"sources":["Route checks"]},{"id":6,"sender":"targeting","recipient":"coach","topic":"buyer concern","kind":"ask","text":"Which buyer concern should guide the internal research?","reply_to":null,"sources":[]},{"id":7,"sender":"coach","recipient":"targeting","topic":"buyer concern","kind":"reply","text":"Reviewed growth calls flagged proof. Treat that as a hypothesis for this case.","reply_to":6,"sources":["Growth call aggregates"]},{"id":8,"sender":"targeting","recipient":"review","topic":"route","kind":"hold","text":"Keep this as internal research. Verify the referral agreement, both opt-ins and a genuine route gap. Look for a documented failure with a repeatable check.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5","Turn 7"]},{"id":9,"sender":"review","recipient":"authority","topic":"next step","kind":"hold","text":"Verify both opt-ins and resolve any fee conflicts before an introduction.","reply_to":null,"sources":["Turn 8"]}],"context":{"review":[1,8,9],"targeting":[1,2,3,4,5,6,7,8],"evidence":[2,3],"authority":[4,5,9],"commercial":[],"technical":[],"approach":[],"coach":[6,7]},"summary":{"status":"hold","owner":"authority","next_action":"Verify both opt-ins and resolve any fee conflicts before an introduction.","question":null,"blockers":["permission unconfirmed"]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"The wrong rights holder","description":"A publisher distributed the game. The authority review found no mandate to license the production data.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the publisher or label route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The records show a past working relationship. A new introduction still needs permission.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Does that past relationship include permission for a new introduction?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"hold","text":"The proposed representative lacks a mandate.","reply_to":4,"sources":["Authority review"]},{"id":6,"sender":"targeting","recipient":"review","topic":"route","kind":"hold","text":"I’m pausing this route. The proposed representative lacks a mandate.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5"]},{"id":7,"sender":"review","recipient":"authority","topic":"next step","kind":"hold","text":"The proposed representative lacks a mandate. Stop this approach.","reply_to":null,"sources":["Turn 6"]}],"context":{"review":[1,6,7],"targeting":[1,2,3,4,5,6],"evidence":[2,3],"authority":[4,5,7],"commercial":[],"technical":[],"approach":[],"coach":[]},"summary":{"status":"hold","owner":"authority","next_action":"The proposed representative lacks a mandate. Stop this approach.","question":null,"blockers":["no_mandate"]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"No matching revisions","description":"The studio can discuss pricing. The inventory has no fixes linked to both a build and a QA result.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the licensing desk route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The research points to the studio directly. Confirm the business route. The evidence check counted 3 source pages.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Can we consider the licensing lead route for review?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"reply","text":"The route checks passed. Licensing authority is a separate check.","reply_to":4,"sources":["Route checks"]},{"id":6,"sender":"targeting","recipient":"review","topic":"route","kind":"reply","text":"Keep the licensing lead route for human review. Check the seller’s standard terms against the proposed scope and exclusions.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5"]},{"id":7,"sender":"review","recipient":"commercial","topic":"terms","kind":"ask","text":"What can we discuss without overpromising on scope or rights?","reply_to":null,"sources":[]},{"id":8,"sender":"commercial","recipient":"technical","topic":"coverage","kind":"ask","text":"Can the inventory support the proposed scope?","reply_to":null,"sources":[]},{"id":9,"sender":"technical","recipient":"commercial","topic":"coverage","kind":"challenge","text":"At least one required inventory count is zero. Recheck the scope and matching revisions.","reply_to":8,"sources":["Scope register"]},{"id":10,"sender":"commercial","recipient":"authority","topic":"mandate","kind":"ask","text":"Does the authority review cover all required rights for this title?","reply_to":null,"sources":[]},{"id":11,"sender":"authority","recipient":"commercial","topic":"mandate","kind":"reply","text":"The authority review covers this title and the required rights. Legal review stays separate.","reply_to":10,"sources":["Authority review"]},{"id":12,"sender":"commercial","recipient":"review","topic":"terms","kind":"revise","text":"I’m setting pricing aside. Resolve the coverage gap first.","reply_to":7,"sources":["Commercial milestones","Turn 9","Turn 11"]},{"id":13,"sender":"review","recipient":"technical","topic":"next step","kind":"hold","text":"Reconcile the inventory with the requested scope.","reply_to":null,"sources":["Turn 6","Turn 12"]}],"context":{"review":[1,6,7,12,13],"targeting":[1,2,3,4,5,6],"evidence":[2,3],"authority":[4,5,10,11],"commercial":[7,8,9,10,11,12],"technical":[8,9,13],"approach":[],"coach":[]},"summary":{"status":"hold","owner":"technical","next_action":"Reconcile the inventory with the requested scope.","question":null,"blockers":["coverage gap"]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"A quote awaits review","description":"The desk has supplied a quote for the confirmed scope. A person still needs to review its commercial terms.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the licensing desk route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The research points to the studio directly. Confirm the business route. The evidence check counted 3 source pages.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Can we consider the licensing lead route for review?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"reply","text":"The route checks passed. Licensing authority is a separate check.","reply_to":4,"sources":["Route checks"]},{"id":6,"sender":"targeting","recipient":"review","topic":"route","kind":"reply","text":"Keep the licensing lead route for human review. Check the seller’s standard terms against the proposed scope and exclusions.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5"]},{"id":7,"sender":"review","recipient":"commercial","topic":"terms","kind":"ask","text":"What can we discuss without overpromising on scope or rights?","reply_to":null,"sources":[]},{"id":8,"sender":"commercial","recipient":"technical","topic":"coverage","kind":"ask","text":"Can the inventory support the proposed scope?","reply_to":null,"sources":[]},{"id":9,"sender":"technical","recipient":"commercial","topic":"coverage","kind":"reply","text":"A reviewed scope confirmation is recorded. The signed inventory still needs a separate check.","reply_to":8,"sources":["Scope register"]},{"id":10,"sender":"commercial","recipient":"authority","topic":"mandate","kind":"ask","text":"Does the authority review cover all required rights for this title?","reply_to":null,"sources":[]},{"id":11,"sender":"authority","recipient":"commercial","topic":"mandate","kind":"reply","text":"The authority review covers this title and the required rights. Legal review stays separate.","reply_to":10,"sources":["Authority review"]},{"id":12,"sender":"commercial","recipient":"review","topic":"terms","kind":"reply","text":"A qualified quote is recorded. Review its fees, duration and exclusions independently.","reply_to":7,"sources":["Commercial milestones","Turn 9","Turn 11"]},{"id":13,"sender":"review","recipient":"commercial","topic":"next step","kind":"decision","text":"Have a person review the commercial evidence at the terms checkpoint.","reply_to":null,"sources":["Turn 6","Turn 12"]}],"context":{"review":[1,6,7,12,13],"targeting":[1,2,3,4,5,6],"evidence":[2,3],"authority":[4,5,10,11],"commercial":[7,8,9,10,11,12,13],"technical":[8,9],"approach":[],"coach":[]},"summary":{"status":"human review","owner":"commercial","next_action":"Have a person review the commercial evidence at the terms checkpoint.","question":null,"blockers":[]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"Signed, awaiting verification","description":"The parties signed an inventory. The files have yet to be checked against it.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"targeting","topic":"route","kind":"ask","text":"Which route can we justify for this case?","reply_to":null,"sources":[]},{"id":2,"sender":"targeting","recipient":"evidence","topic":"route evidence","kind":"ask","text":"What supports the licensing desk route?","reply_to":null,"sources":[]},{"id":3,"sender":"evidence","recipient":"targeting","topic":"route evidence","kind":"reply","text":"The research points to the studio directly. Confirm the business route. The evidence check counted 3 source pages.","reply_to":2,"sources":["Channel evidence"]},{"id":4,"sender":"targeting","recipient":"authority","topic":"permission","kind":"ask","text":"Can we consider the licensing lead route for review?","reply_to":null,"sources":[]},{"id":5,"sender":"authority","recipient":"targeting","topic":"permission","kind":"reply","text":"The route checks passed. Licensing authority is a separate check.","reply_to":4,"sources":["Route checks"]},{"id":6,"sender":"targeting","recipient":"review","topic":"route","kind":"reply","text":"Keep the licensing lead route for human review. Check the seller’s standard terms against the proposed scope and exclusions.","reply_to":1,"sources":["Channel playbook","Turn 3","Turn 5"]},{"id":7,"sender":"review","recipient":"commercial","topic":"terms","kind":"ask","text":"What can we discuss without overpromising on scope or rights?","reply_to":null,"sources":[]},{"id":8,"sender":"commercial","recipient":"technical","topic":"coverage","kind":"ask","text":"Can the inventory support the proposed scope?","reply_to":null,"sources":[]},{"id":9,"sender":"technical","recipient":"commercial","topic":"coverage","kind":"reply","text":"A reviewed scope confirmation is recorded. The signed inventory still needs a separate check.","reply_to":8,"sources":["Scope register"]},{"id":10,"sender":"commercial","recipient":"authority","topic":"mandate","kind":"ask","text":"Does the authority review cover all required rights for this title?","reply_to":null,"sources":[]},{"id":11,"sender":"authority","recipient":"commercial","topic":"mandate","kind":"reply","text":"The authority review covers this title and the required rights. Legal review stays separate.","reply_to":10,"sources":["Authority review"]},{"id":12,"sender":"commercial","recipient":"review","topic":"terms","kind":"reply","text":"A signature is recorded. Delivery still needs its own evidence and review.","reply_to":7,"sources":["Commercial milestones","Turn 9","Turn 11"]},{"id":13,"sender":"review","recipient":"technical","topic":"delivery","kind":"ask","text":"What remains before a final decision?","reply_to":null,"sources":[]},{"id":14,"sender":"technical","recipient":"review","topic":"delivery","kind":"hold","text":"The signed inventory still needs a local file check by an independent verifier.","reply_to":13,"sources":["Package check"]},{"id":15,"sender":"review","recipient":"technical","topic":"next step","kind":"hold","text":"Have a separate verifier compare local files to the signed inventory.","reply_to":null,"sources":["Turn 6","Turn 12","Turn 14"]}],"context":{"review":[1,6,7,12,13,14,15],"targeting":[1,2,3,4,5,6],"evidence":[2,3],"authority":[4,5,10,11],"commercial":[7,8,9,10,11,12],"technical":[8,9,13,14,15],"approach":[],"coach":[]},"summary":{"status":"hold","owner":"technical","next_action":"Have a separate verifier compare local files to the signed inventory.","question":null,"blockers":["package verification"]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}},{"title":"The studio opts out","description":"A withdrawal stops the workflow immediately. No other agent needs the studio’s details.","report":{"namespace":"simulation","agents":{"review":"Review","targeting":"Targeting","evidence":"Evidence","authority":"Rights","commercial":"Commercial","technical":"Technical","approach":"Approach","coach":"Call coach"},"messages":[{"id":1,"sender":"review","recipient":"authority","topic":"next step","kind":"hold","text":"Contact is blocked. Respect the suppression across every route.","reply_to":null,"sources":[]}],"context":{"review":[1],"targeting":[],"evidence":[],"authority":[1],"commercial":[],"technical":[],"approach":[],"coach":[]},"summary":{"status":"hold","owner":"authority","next_action":"Contact is blocked. Respect the suppression across every route.","question":null,"blockers":["suppressed"]},"human_review_only":true,"approved_for_contact":false,"clearance_granted":false,"sending_enabled":false,"purchase_enabled":false,"automatic_activation":false}}]</script>
+<script>
+'use strict';
+const cases = JSON.parse(document.getElementById('cases').textContent);
+const el = id => document.getElementById(id);
+const two = n => String(n).padStart(2,'0');
+const readable = s => String(s).replace(/[_-]+/g,' ').replace(/^./,x => x.toUpperCase());
+const kinds = {ask:'Question',reply:'Reply',challenge:'Challenge',revise:'Revision',decision:'Decision',hold:'Hold',share:'Context'};
+let turns, agents, plan, step;
+
+function node(tag, text, cls) {
+  const n = document.createElement(tag);
+  if (text != null) n.textContent = text;
+  if (cls) n.className = cls;
+  return n;
+}
+function jump(id) {
+  if (!el('turn-'+id)) {
+    el('role').value = '';
+    render();
+  }
+  const item = el('turn-'+id);
+  item.focus({preventScroll:true});
+  item.scrollIntoView({block:'nearest'});
+}
+function turnLink(id, label) {
+  const b = node('button',label + two(id),'link');
+  b.onclick = () => jump(id);
+  return b;
+}
+function message(m) {
+  const item = node('li');
+  item.tabIndex = -1;
+  item.id = 'turn-'+m.id;
+  if (['hold','challenge'].includes(m.kind)) item.className = 'issue';
+  if (m.kind === 'revise') item.className = 'change';
+  const body = node('div', null, 'message');
+  const address = node('div', null, 'row address');
+  address.append(node('span',agents[m.sender]),node('span','→','arrow'),node('span',agents[m.recipient]),
+    node('span',kinds[m.kind],'kind label'));
+  const meta = node('div', null, 'row meta');
+  meta.append(node('span',readable(m.topic)));
+  if (m.reply_to != null) meta.append(turnLink(m.reply_to,'In reply to #'));
+  body.append(address,node('p',m.text),meta);
+  if (m.sources.length) {
+    const sources = node('details');
+    sources.append(node('summary',m.sources.length + (m.sources.length===1 ? ' source' : ' sources')));
+    const list = node('ul');
+    for (const s of m.sources) {
+      const source = node('li');
+      const ref = s.match(/^Turn (\d+)$/);
+      if (ref) source.append(turnLink(Number(ref[1]),'See turn #'));
+      else source.textContent = s;
+      list.append(source);
+    }
+    sources.append(list);
+    body.append(sources);
+  }
+  item.append(node('span',two(m.id),'turn'),body);
+  return item;
+}
+function updatePlan(history) {
+  const panel = el('plan');
+  panel.replaceChildren();
+  const field = (label, content) => panel.append(node('p',label,'label'),content);
+  const done = step === turns.length;
+  const revision = history.slice().reverse().find(m => m.kind === 'revise');
+  el('status').textContent = done ? readable(plan.status) : 'Under discussion';
+  el('status').className = 'label ' + (done && !plan.blockers.length && turns.at(-1).kind !== 'hold' ? 'ready' : 'flag');
+  if (done) {
+    field('Next step',node('p',plan.next_action));
+    field('Owner',node('p',agents[plan.owner] || readable(plan.owner)));
+    if (plan.question) field('Proposed question',node('blockquote',plan.question));
+    if (plan.blockers.length) {
+      const list = node('ul');
+      for (const b of plan.blockers) list.append(node('li',readable(b)));
+      field('Open issues',list);
+    }
+  } else if (!revision) {
+    field('Current topic',node('p',readable(history.at(-1).topic)));
+    field('Last update',node('p',history.at(-1).text));
+  }
+  if (revision) {
+    const reason = done && plan.question && revision.text.includes(plan.question)
+      ? revision.text.split('“')[0].trim() : revision.text;
+    field('Latest revision',node('p',reason));
+    panel.append(turnLink(revision.id,'See turn #'));
+  }
+}
+function context(role, visible) {
+  const incoming = visible.filter(m => m.recipient===role).length;
+  el('scope').textContent = role
+    ? agents[role] + ' · ' + incoming + ' received · ' + (visible.length-incoming) + ' sent · Case plan stays visible'
+    : 'Select an agent to see only what they sent and received.';
+  const refs = el('references');
+  refs.replaceChildren();
+  refs.hidden = true;
+  if (!role) return;
+  const sources = new Map();
+  for (const m of visible) {
+    for (const s of m.sources) if (!sources.has(s)) sources.set(s,m.id);
+  }
+  if (!sources.size) return;
+  const list = node('ul');
+  for (const [source,id] of sources) {
+    const item = node('li');
+    item.append(turnLink(id,'#'),node('span',source));
+    list.append(item);
+  }
+  refs.append(node('summary','Sources in this agent’s messages (' + sources.size + ')'),list);
+  refs.hidden = false;
+}
+function render(scrollToEnd=false) {
+  const history = turns.slice(0,step);
+  const role = el('role').value;
+  const visible = role ? history.filter(m => m.sender===role || m.recipient===role) : history;
+  context(role, visible);
+  el('progress').textContent = 'Turn ' + two(step) + ' / ' + two(turns.length);
+  el('prev').disabled = el('replay').disabled = step===1;
+  el('end').disabled = el('next').disabled = step===turns.length;
+  const log = el('messages');
+  log.replaceChildren(...visible.map(message));
+  log.hidden = !!role && !visible.length;
+  el('empty').hidden = !log.hidden;
+  if (log.hidden) el('empty').textContent = agents[role] + ' has no messages through turn ' + step + '.';
+  log.scrollTop = scrollToEnd ? log.scrollHeight : 0;
+  updatePlan(history);
+}
+function choose() {
+  const i = Number(el('scenario').value);
+  const c = cases[i];
+  turns = c.report.messages;
+  agents = c.report.agents;
+  plan = c.report.summary;
+  step = turns.length;
+  el('caseNumber').textContent = 'Case ' + two(i+1) + ' / ' + two(cases.length);
+  el('title').textContent = c.title;
+  el('description').textContent = c.description;
+  el('role').replaceChildren(new Option('All agents',''));
+  for (const [id,name] of Object.entries(agents)) el('role').add(new Option(name,id));
+  render();
+}
+cases.forEach((c,i) => el('scenario').add(new Option(two(i+1) + ' · ' + c.title,i)));
+el('scenario').onchange = choose;
+el('role').onchange = () => render();
+el('replay').onclick = () => {step=1; render()};
+el('next').onclick = () => {step++; render(true)};
+el('prev').onclick = () => {step--; render(true)};
+el('end').onclick = () => {step=turns.length; render(true)};
+choose();
+</script>
+</body>
+</html>

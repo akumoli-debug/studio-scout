@@ -1,6 +1,65 @@
 # Studio Scout | Offline validation
 
-The original demo passed 64 tests. The audited snapshot passed 212. The local baseline before connecting the channels passed 237. The connected workflow passed 281. The rights-holder study passed 308, the commercial study passed 325, the buyer study passed 342 and the reuse study passed 371. The shared-blocker study passed 406. The research queue passed 415. The current offline suite passes **438 tests**. No live provider, outreach, export, purchase or legal approval was used.
+The original demo passed 64 tests. The audited snapshot passed 212. The local baseline before connecting the channels passed 237. The connected workflow passed 281. The rights-holder study passed 308, the commercial study passed 325, the buyer study passed 342 and the reuse study passed 371. The shared-blocker study passed 406. The research queue passed 415. The five-studio review and pilot passed 438. The structured conversation suite passed 458. The current offline suite passes **503 tests**. No live provider, outreach, export, purchase or legal approval was used.
+
+## Hybrid offer review
+
+[Interactive results](agent_room/hybrid/index.html) · [Recorded model exchanges](agent_room/hybrid/recording.json) · [Full counts and intervals](agent_room/hybrid/results.json) · [Replay instructions](agent_room/README.md#repeat-the-hybrid-experiment)
+
+An empty batch means **zero accepted deliveries by day 365** across the same 30 profiles. Five stayed on hold. Every workflow in a comparison saw the same simulated opportunities, timing, approvals and constraints. These are repeated draws on 25 eligible profiles. No field results were collected.
+
+**First test.** The commercial agent saw aggregate outcomes from 2,000 earlier randomized batches (seed 5041). A reviewer selected checks and proposed an offer in each of 16 fictional conversations. The choices were frozen before two 2,000-batch runs (6041 and 6042). The simulator changed an offer only when two simulated scope observations agreed with the alternative. This is a proxy for human corroboration.
+
+| Initial experiment under moderate assumptions | Empty batches | Accepted deliveries | Hours per acceptance |
+| --- | ---: | ---: | ---: |
+| Original adaptive rules | 55.15% | 2,360 | 29.52 |
+| Preparation and AI-selected checks | 50.15% | 2,743 | 28.95 |
+| Also allow corroborated offer changes | 50.15% | 2,739 | 29.10 |
+| Preparation and all three checks without AI | 48.05% | 2,885 | 28.14 |
+
+The reviewer picked local preflight and omitted the itemized quote all 16 times. Of 6,222 simulated challenges, 230 changed the offer. Those changes produced four fewer acceptances in total. The reviewer also called every claim contradicted. It correctly classified 5 of 16, misclassified all five unknowns and flagged all six supported claims. The recorded exchanges and the original miss remain in the demo.
+
+**Follow-up.** We chose the full workflow after looking at the first test and ran two new 5,000-batch waves (6141 and 6142). Preparation permits a second equivalent example and a voluntary fee indication. All three checks stay in place. They cover a passing example, an itemized quote and the buyer’s evidence packet. AI can raise concerns only. Each task review and each different offer after scope costs three simulated operator minutes. Model runtime is excluded.
+
+| Follow-up under moderate assumptions | Empty batches | Qualified quotes | Signed | Accepted | Accepted per 100 contacted | Hours per acceptance |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original adaptive rules | 54.65% | 16,130 | 8,913 | 6,009 | 3.00 | 29.09 |
+| Full workflow without AI | 47.80% | 18,131 | 10,813 | 7,264 | 3.62 | 28.01 |
+| Full workflow with advisory AI | 47.80% | 18,131 | 10,813 | 7,264 | 3.62 | 28.29 |
+
+Each row uses the same 200,448 simulated contacts. The advisory workflow cleared the target in both waves. Empty shares were 48.14% and 47.46%, with upper 95% Wilson bounds of 49.53% and 48.85%. The combined interval was 46.82% to 48.78%. The intervals capture simulation noise only. Under moderate assumptions a check addresses the real constraint 70% of the time and a match resolves 30% of remaining disagreements. A mismatch costs 2% of successes.
+
+**Limits.** With half the matching work duplicated, 50.59% of batches remained empty. With no incremental response to the extra work, 54.65% remained empty. Neither passed. The advisory model had no path to change outcomes by design and added about 17 minutes per accepted delivery under moderate assumptions. This experiment cannot establish that the warnings improve human decisions. A useful next measurement is how many warnings an independent reviewer can verify and act on before a quote, alongside time spent and final acceptances.
+
+## Free-form discussions and cross-case memory
+
+[Compare the recorded conversations](agent_room/experiment/index.html) · [Method and commands](agent_room/README.md) · [Results](agent_room/experiment/results.json)
+
+**Keep the existing commercial policy as the default.** Under the moderate simulation, memory helped the language model but the original rules produced more accepted deliveries with fewer modeled hours. The on-device discussion remains optional and advisory.
+
+| Decision method | Quotes | Signed | Accepted | Accepted per 100 contacted | Empty batches | Hours per acceptance |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Original adaptive rules | 1,549 | 855 | 578 | 2.86 | 56.1% | 30.10 |
+| Peer AI without memory | 1,289 | 701 | 468 | 2.32 | 62.5% | 35.48 |
+| Peer AI with memory | 1,330 | 751 | 504 | 2.50 | 60.7% | 33.52 |
+| Historical winners without AI | 1,437 | 809 | 537 | 2.66 | 58.6% | 31.82 |
+| Fixed plan | 1,387 | 704 | 476 | 2.36 | 62.5% | 34.33 |
+
+All rows use the same 20,196 simulated contacts and 4,757 simulated calls across 1,000 paired batches of the same 30 profiles. Five remained on hold. Earlier simulated outcomes came from 2,000 randomized batches on those same profiles with a different seed. Hours exclude model runtime and extra review of AI output. No real contact, acceptance or time saving was observed.
+
+Memory changed 12 of 16 selections. It added 0.178 accepted deliveries per 100 contacts versus AI alone (paired 95% simulation interval +0.064 to +0.293). It lost 0.366 versus the original adaptive policy (−0.476 to −0.256). With uninformative objections, the memory advantage over AI alone fell to +0.069 (−0.040 to +0.178). With no behavioral effect, every method produced 476 acceptances.
+
+**Where the model lost ground.** In this simulator the old rules explicitly match the question and offer to the reported concern. The AI with memory picked the corresponding offer in six of 16 contexts and used the same generic offer in nine. An exploratory check substituted one AI choice at a time into the original rules while keeping the other two fixed. Changing just the offer reduced accepted deliveries from 578 to 539, changing just the question to 561 and changing just the price to 562. These effects interact and should not be added. The simulator favors matching its own categories. This exercise cannot establish that those categories predict real decisions.
+
+**Review risks.** One generated response asserted an outside repository existed without supporting evidence. In a separate eight-agent rehearsal the rights agent asserted a bundled license despite pending authority, and the approach agent repeated its question after a critique. The replay preserves both failures. Generated messages are never credited as evidence. Only current, feedback-permitted human reviews can contribute to operator memory. New source checks, file verification, opt-outs and revocations can invalidate it.
+
+The 21 added tests use fictional cases and local stubs. The separate on-device run produced 32 scored conversations with two free-form replies and a constrained selection each, plus the nine-turn rehearsal. The saved replay reproduced byte for byte. Both desktop and mobile browser checks covered all contexts and three market assumptions.
+
+## Agent conversations
+
+[Replay eight fictional cases](agent_room/README.md) or inspect the [20 conversation tests](tests/test_agent_room.py). Each of the 15 routes preserved the existing outreach review fingerprint on its fictional case. The tests also cover challenges, revised questions, conflicting rights, opt-outs, changed approvals, file verification and the final human decision.
+
+A separate offline check ran all 450 combinations of 30 saved profiles and 15 routes. Five excluded studios accounted for 75 holds. Research did not support 325 other combinations. The remaining 50 lacked verified permission. No conversation cleared contact. These are checks of the workflow, with no measured change in licensing results or staff time.
 
 ## Five new studios and a working code-and-tickets pilot
 

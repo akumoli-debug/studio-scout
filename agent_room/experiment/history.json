@@ -1,0 +1,327 @@
+{
+  "namespace": "simulation",
+  "synthetic": true,
+  "human_review_only": true,
+  "sending_enabled": false,
+  "purchase_enabled": false,
+  "approved_for_contact": false,
+  "clearance_granted": false,
+  "automatic_activation": false,
+  "seed": 5041,
+  "runs": 2000,
+  "horizon_days": 365,
+  "studios": 30,
+  "eligible": 25,
+  "studios_seen": 25,
+  "contacted": 39894,
+  "called": 9609,
+  "questions": 5113,
+  "scoped": 3723,
+  "accepted": 970,
+  "counts": {
+    "question": {
+      "isolation": {
+        "revision": {
+          "n": 253,
+          "accepted": 61
+        },
+        "isolation": {
+          "n": 295,
+          "accepted": 60
+        },
+        "security": {
+          "n": 292,
+          "accepted": 43
+        },
+        "authority": {
+          "n": 248,
+          "accepted": 48
+        },
+        "timing": {
+          "n": 234,
+          "accepted": 43
+        }
+      },
+      "security": {
+        "revision": {
+          "n": 265,
+          "accepted": 61
+        },
+        "isolation": {
+          "n": 265,
+          "accepted": 41
+        },
+        "security": {
+          "n": 233,
+          "accepted": 53
+        },
+        "authority": {
+          "n": 257,
+          "accepted": 44
+        },
+        "timing": {
+          "n": 266,
+          "accepted": 52
+        }
+      },
+      "authority": {
+        "revision": {
+          "n": 241,
+          "accepted": 40
+        },
+        "isolation": {
+          "n": 240,
+          "accepted": 41
+        },
+        "security": {
+          "n": 254,
+          "accepted": 50
+        },
+        "authority": {
+          "n": 246,
+          "accepted": 52
+        },
+        "timing": {
+          "n": 254,
+          "accepted": 43
+        }
+      },
+      "timing": {
+        "revision": {
+          "n": 223,
+          "accepted": 44
+        },
+        "isolation": {
+          "n": 263,
+          "accepted": 49
+        },
+        "security": {
+          "n": 269,
+          "accepted": 50
+        },
+        "authority": {
+          "n": 265,
+          "accepted": 45
+        },
+        "timing": {
+          "n": 250,
+          "accepted": 50
+        }
+      }
+    },
+    "offer": {
+      "isolation": {
+        "narrow": {
+          "n": 213,
+          "accepted": 60
+        },
+        "isolation": {
+          "n": 170,
+          "accepted": 48
+        },
+        "security": {
+          "n": 190,
+          "accepted": 55
+        },
+        "authority": {
+          "n": 183,
+          "accepted": 46
+        },
+        "timing": {
+          "n": 203,
+          "accepted": 46
+        }
+      },
+      "security": {
+        "narrow": {
+          "n": 190,
+          "accepted": 47
+        },
+        "isolation": {
+          "n": 179,
+          "accepted": 47
+        },
+        "security": {
+          "n": 189,
+          "accepted": 59
+        },
+        "authority": {
+          "n": 190,
+          "accepted": 54
+        },
+        "timing": {
+          "n": 189,
+          "accepted": 44
+        }
+      },
+      "authority": {
+        "narrow": {
+          "n": 194,
+          "accepted": 42
+        },
+        "isolation": {
+          "n": 194,
+          "accepted": 41
+        },
+        "security": {
+          "n": 160,
+          "accepted": 41
+        },
+        "authority": {
+          "n": 171,
+          "accepted": 56
+        },
+        "timing": {
+          "n": 179,
+          "accepted": 46
+        }
+      },
+      "timing": {
+        "narrow": {
+          "n": 194,
+          "accepted": 45
+        },
+        "isolation": {
+          "n": 169,
+          "accepted": 38
+        },
+        "security": {
+          "n": 172,
+          "accepted": 40
+        },
+        "authority": {
+          "n": 185,
+          "accepted": 53
+        },
+        "timing": {
+          "n": 209,
+          "accepted": 62
+        }
+      }
+    },
+    "price": {
+      "proof": {
+        "fixed": {
+          "n": 115,
+          "accepted": 31
+        },
+        "low": {
+          "n": 123,
+          "accepted": 30
+        },
+        "high": {
+          "n": 154,
+          "accepted": 37
+        },
+        "credit": {
+          "n": 137,
+          "accepted": 29
+        },
+        "milestone": {
+          "n": 134,
+          "accepted": 46
+        },
+        "unit": {
+          "n": 137,
+          "accepted": 27
+        },
+        "floor": {
+          "n": 134,
+          "accepted": 38
+        }
+      },
+      "adoption": {
+        "fixed": {
+          "n": 135,
+          "accepted": 36
+        },
+        "low": {
+          "n": 160,
+          "accepted": 45
+        },
+        "high": {
+          "n": 148,
+          "accepted": 36
+        },
+        "credit": {
+          "n": 130,
+          "accepted": 40
+        },
+        "milestone": {
+          "n": 139,
+          "accepted": 36
+        },
+        "unit": {
+          "n": 127,
+          "accepted": 28
+        },
+        "floor": {
+          "n": 134,
+          "accepted": 44
+        }
+      },
+      "authority": {
+        "fixed": {
+          "n": 126,
+          "accepted": 38
+        },
+        "low": {
+          "n": 127,
+          "accepted": 36
+        },
+        "high": {
+          "n": 143,
+          "accepted": 39
+        },
+        "credit": {
+          "n": 107,
+          "accepted": 28
+        },
+        "milestone": {
+          "n": 118,
+          "accepted": 27
+        },
+        "unit": {
+          "n": 135,
+          "accepted": 30
+        },
+        "floor": {
+          "n": 142,
+          "accepted": 40
+        }
+      },
+      "budget": {
+        "fixed": {
+          "n": 138,
+          "accepted": 41
+        },
+        "low": {
+          "n": 129,
+          "accepted": 35
+        },
+        "high": {
+          "n": 139,
+          "accepted": 35
+        },
+        "credit": {
+          "n": 138,
+          "accepted": 33
+        },
+        "milestone": {
+          "n": 128,
+          "accepted": 30
+        },
+        "unit": {
+          "n": 138,
+          "accepted": 26
+        },
+        "floor": {
+          "n": 108,
+          "accepted": 29
+        }
+      }
+    }
+  },
+  "sample": "Randomized simulation on the same studio profiles as evaluation, with independent draws.",
+  "denominator": "Questions after fit and authority. Offers and prices after scope. One arm per call."
+}
